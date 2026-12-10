@@ -1,0 +1,100 @@
+{
+  "id": "expansion-1",
+  "version": 1,
+  "title": "Astronomy & Economics",
+  "questions": [
+    {
+      "id": "sci-astro-001",
+      "category": "Science",
+      "subcategory": "Astronomy",
+      "difficulty": 1,
+      "tags": [
+        "planets",
+        "astronomy",
+        "galileo"
+      ],
+      "text": "This planet's moon Io is the most volcanically active body in the solar system. Galileo discovered its four largest moons in 1610. Its Great Red Spot is a storm wider than Earth. For 10 points, name this largest planet in our solar system.",
+      "answer": "Jupiter",
+      "accept": []
+    },
+    {
+      "id": "sci-astro-002",
+      "category": "Science",
+      "subcategory": "Astronomy",
+      "difficulty": 2,
+      "tags": [
+        "astronomy",
+        "scientists",
+        "expanding universe"
+      ],
+      "text": "This astronomer used Cepheid variable stars to show that the Andromeda “nebula” lies far outside the Milky Way. He sorted galaxies with a tuning-fork diagram. His namesake law relates how fast galaxies recede to how far away they are. For 10 points, name this American astronomer, namesake of a space telescope launched in 1990.",
+      "answer": "Edwin Hubble",
+      "accept": [
+        "Hubble"
+      ]
+    },
+    {
+      "id": "sci-astro-003",
+      "category": "Science",
+      "subcategory": "Astronomy",
+      "difficulty": 2,
+      "tags": [
+        "astronomy",
+        "stars",
+        "expanding universe",
+        "china"
+      ],
+      "text": "Type Ia examples of these events are used as standard candles, and they led to the discovery that the universe's expansion is speeding up. One recorded by Chinese astronomers in 1054 left behind the Crab Nebula. For 10 points, name these enormous explosions of stars.",
+      "answer": "Supernova",
+      "accept": [
+        "supernovae",
+        "supernovas"
+      ]
+    },
+    {
+      "id": "soc-econ-001",
+      "category": "Social Science",
+      "subcategory": "Economics",
+      "difficulty": 1,
+      "tags": [
+        "economics",
+        "scotland",
+        "enlightenment"
+      ],
+      "text": "This thinker wrote The Theory of Moral Sentiments. In his best-known book, he used a pin factory to illustrate the division of labor and described an “invisible hand” guiding markets. For 10 points, name this Scottish author of The Wealth of Nations.",
+      "answer": "Adam Smith",
+      "accept": [
+        "Smith"
+      ]
+    },
+    {
+      "id": "soc-econ-002",
+      "category": "Social Science",
+      "subcategory": "Economics",
+      "difficulty": 2,
+      "tags": [
+        "economics",
+        "great depression",
+        "england"
+      ],
+      "text": "This economist attacked the Treaty of Versailles in The Economic Consequences of the Peace. He led the British delegation at the Bretton Woods conference. His General Theory argued that government spending can lift demand during a slump. For 10 points, name this British economist.",
+      "answer": "John Maynard Keynes",
+      "accept": [
+        "Keynes"
+      ]
+    },
+    {
+      "id": "soc-econ-003",
+      "category": "Social Science",
+      "subcategory": "Economics",
+      "difficulty": 1,
+      "tags": [
+        "economics",
+        "money"
+      ],
+      "text": "Milton Friedman called this phenomenon “always and everywhere a monetary phenomenon.” The Phillips curve links lower unemployment with higher levels of it. Paul Volcker raised interest rates sharply around 1980 to bring it down. For 10 points, name this general rise in prices, often measured by the Consumer Price Index.",
+      "answer": "Inflation",
+      "accept": []
+    }
+  ]
+}

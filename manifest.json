@@ -1,0 +1,18 @@
+{
+  "packs": [
+    {
+      "id": "core",
+      "version": 1,
+      "url": "packs/core.json",
+      "count": 44,
+      "sha256": "6fbcfd3aaaaf3d7ee1fa274e1e55d0b42caeb6d1323e9144b38ba7e919dc54b5"
+    },
+    {
+      "id": "expansion-1",
+      "version": 1,
+      "url": "packs/expansion-1.json",
+      "count": 6,
+      "sha256": "2fe6972492980267d2689bc278e3a6fe1bee5bea412dbf486fd71ed5d0ba43b5"
+    }
+  ]
+}
