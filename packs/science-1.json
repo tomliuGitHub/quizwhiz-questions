@@ -1,0 +1,891 @@
+{
+  "id": "science-1",
+  "version": 2,
+  "title": "Science Mix",
+  "questions": [
+    {
+      "id": "sci-bio-101",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 1,
+      "tags": [
+        "cell biology",
+        "genetics",
+        "biochemistry"
+      ],
+      "text": "Antibiotics such as streptomycin and tetracycline work by targeting the bacterial version of this structure. Its key chemical reaction is catalyzed by RNA rather than protein, making it a ribozyme. Transfer RNAs bind to its A, P, and E sites. For 10 points, name this cellular structure, made of a large and a small subunit, that translates messenger RNA into proteins.",
+      "answer": "Ribosome",
+      "accept": [
+        "ribosomes"
+      ]
+    },
+    {
+      "id": "sci-bio-102",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 1,
+      "tags": [
+        "genetics",
+        "scientists",
+        "plants"
+      ],
+      "text": "This scientist's work was rediscovered in 1900 by Hugo de Vries and Carl Correns. He published Experiments on Plant Hybridization in 1866 while living at an Augustinian abbey in Brno. His results led to the laws of segregation and independent assortment. For 10 points, name this monk who studied inheritance in pea plants and is called the father of genetics.",
+      "answer": "Gregor Mendel",
+      "accept": [
+        "Mendel"
+      ]
+    },
+    {
+      "id": "sci-bio-103",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 1,
+      "tags": [
+        "medicine",
+        "scientists",
+        "scotland"
+      ],
+      "text": "Years before his most famous discovery, this scientist found the antibacterial enzyme lysozyme. He shared a 1945 Nobel Prize with Howard Florey and Ernst Chain. In 1928, at Saint Mary's Hospital in London, he noticed that a mold had killed the Staphylococcus bacteria on a culture plate. For 10 points, name this Scottish scientist who discovered penicillin.",
+      "answer": "Alexander Fleming",
+      "accept": [
+        "Fleming"
+      ]
+    },
+    {
+      "id": "sci-bio-104",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 2,
+      "tags": [
+        "biochemistry",
+        "energy",
+        "cell biology"
+      ],
+      "text": "Intermediates of this process include alpha-ketoglutarate, succinate, fumarate, and malate. It begins when acetyl coenzyme A combines with oxaloacetate, and in eukaryotes it takes place in the mitochondrial matrix. A German-born British biochemist worked it out in 1937 and later won a Nobel Prize for it. For 10 points, name this cycle of cellular respiration that breaks down acetyl groups into carbon dioxide.",
+      "answer": "Krebs cycle",
+      "accept": [
+        "citric acid cycle",
+        "tricarboxylic acid cycle",
+        "TCA cycle",
+        "Szent-Gyorgyi-Krebs cycle"
+      ]
+    },
+    {
+      "id": "sci-bio-105",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 2,
+      "tags": [
+        "biochemistry",
+        "medicine",
+        "proteins"
+      ],
+      "text": "Max Perutz shared a Nobel Prize for determining this molecule's structure using X-ray crystallography. The Bohr effect describes how it releases its cargo more readily in acidic conditions. Sickle cell disease results from a single change, valine replacing glutamic acid, in one of its beta chains. For 10 points, name this iron-containing protein in red blood cells that carries oxygen.",
+      "answer": "Hemoglobin",
+      "accept": [
+        "haemoglobin"
+      ]
+    },
+    {
+      "id": "sci-bio-106",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 2,
+      "tags": [
+        "genetics",
+        "cell biology",
+        "reproduction"
+      ],
+      "text": "Errors called nondisjunction during this process can produce an extra chromosome, as in Down syndrome. During its first prophase, homologous chromosomes pair up and exchange segments at points called chiasmata in a process called crossing over. It involves two rounds of division. For 10 points, name this type of cell division that produces four haploid cells such as eggs and sperm.",
+      "answer": "Meiosis",
+      "accept": []
+    },
+    {
+      "id": "sci-bio-107",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 2,
+      "tags": [
+        "cell biology",
+        "italy",
+        "proteins"
+      ],
+      "text": "This structure was first described in 1898 by an Italian scientist using his black reaction silver stain. It has a cis face that receives material and a trans face that ships it out. It adds sugar chains to proteins and, in plants, helps build cell wall polysaccharides. For 10 points, name this stack of flattened membrane sacs that modifies, sorts, and packages proteins arriving from the endoplasmic reticulum.",
+      "answer": "Golgi apparatus",
+      "accept": [
+        "Golgi",
+        "Golgi body",
+        "Golgi complex"
+      ]
+    },
+    {
+      "id": "sci-bio-108",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 3,
+      "tags": [
+        "genetics",
+        "women in science",
+        "plants",
+        "scientists"
+      ],
+      "text": "In 1931, this scientist and Harriet Creighton showed that genetic crossing over involves a physical exchange of chromosome segments. Her most famous findings were long ignored before she won the 1983 Nobel Prize in Physiology or Medicine unshared. She discovered transposable elements, or jumping genes, by studying color patterns in kernels. For 10 points, name this American geneticist who studied maize.",
+      "answer": "Barbara McClintock",
+      "accept": [
+        "McClintock"
+      ]
+    },
+    {
+      "id": "sci-bio-109",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 1,
+      "tags": [
+        "medicine",
+        "biochemistry",
+        "canada",
+        "proteins"
+      ],
+      "text": "Frederick Sanger won his first Nobel Prize for determining this molecule's amino acid sequence, the first protein ever sequenced. Frederick Banting and Charles Best isolated it in Toronto in 1921. It is made by beta cells in the islets of Langerhans in the pancreas. For 10 points, name this hormone that lowers blood sugar and is injected by people with type one diabetes.",
+      "answer": "Insulin",
+      "accept": []
+    },
+    {
+      "id": "sci-chem-101",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 1,
+      "tags": [
+        "women in science",
+        "scientists",
+        "elements",
+        "france"
+      ],
+      "text": "This scientist named one of her discoveries after her native Poland. She was the first person to win two Nobel Prizes, one in Physics in 1903 and one in Chemistry in 1911. With her husband Pierre she discovered polonium and radium. For 10 points, name this Warsaw-born scientist, a pioneer in the study of radioactivity.",
+      "answer": "Marie Curie",
+      "accept": [
+        "Curie",
+        "Maria Sklodowska-Curie",
+        "Marie Sklodowska-Curie",
+        "Madame Curie"
+      ]
+    },
+    {
+      "id": "sci-chem-102",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 1,
+      "tags": [
+        "elements",
+        "reactions",
+        "england"
+      ],
+      "text": "Carl Wilhelm Scheele discovered this element independently and called it fire air. Antoine Lavoisier gave it a name meaning acid former. In 1774, Joseph Priestley isolated it by heating mercuric oxide and called it dephlogisticated air. For 10 points, name this element with atomic number eight, which makes up about a fifth of Earth's atmosphere.",
+      "answer": "Oxygen",
+      "accept": []
+    },
+    {
+      "id": "sci-chem-103",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 2,
+      "tags": [
+        "elements",
+        "scientists",
+        "italy"
+      ],
+      "text": "Jean Perrin won a Nobel Prize partly for measuring this quantity by studying Brownian motion. Since 2019 it has been defined as an exact value. It is named for an Italian scientist who proposed that equal volumes of gases at the same temperature and pressure hold equal numbers of molecules. For 10 points, name this number, about six times ten to the twenty-third, of particles in one mole.",
+      "answer": "Avogadro's number",
+      "accept": [
+        "Avogadro constant",
+        "Avogadro's constant",
+        "Avogadro"
+      ]
+    },
+    {
+      "id": "sci-chem-104",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 1,
+      "tags": [
+        "elements",
+        "periodic table",
+        "england"
+      ],
+      "text": "In 1962, Neil Bartlett made the first compound of one of these elements, xenon hexafluoroplatinate. William Ramsay won a Nobel Prize for discovering several of them in the 1890s. They make up the rightmost column of the periodic table, and their full outer electron shells make them very unreactive. For 10 points, name this family of elements that includes neon and argon.",
+      "answer": "Noble gases",
+      "accept": [
+        "inert gases",
+        "group eighteen",
+        "rare gases"
+      ]
+    },
+    {
+      "id": "sci-chem-105",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 2,
+      "tags": [
+        "reactions",
+        "france",
+        "equilibrium"
+      ],
+      "text": "This principle explains why the Haber process for making ammonia is run at high pressure. Its namesake was a French chemist who stated it in 1884. It predicts that adding a reactant pushes a reaction toward its products, and that heating an exothermic reaction pushes it back toward its reactants. For 10 points, name this principle that a system at equilibrium shifts to counteract any change imposed on it.",
+      "answer": "Le Chatelier's principle",
+      "accept": [
+        "Le Chatelier",
+        "Chatelier's principle",
+        "equilibrium law"
+      ]
+    },
+    {
+      "id": "sci-chem-106",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 2,
+      "tags": [
+        "reactions",
+        "industry",
+        "germany",
+        "world war i"
+      ],
+      "text": "The chemist this process is named for also directed the first large chlorine gas attack of World War One. Carl Bosch scaled it up for industry, and both men won Nobel Prizes. It uses an iron catalyst, high pressure, and high temperature to combine nitrogen from the air with hydrogen. For 10 points, name this industrial process that makes ammonia for fertilizer.",
+      "answer": "Haber process",
+      "accept": [
+        "Haber-Bosch process",
+        "Haber-Bosch"
+      ]
+    },
+    {
+      "id": "sci-chem-107",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 2,
+      "tags": [
+        "organic chemistry",
+        "germany",
+        "dreams"
+      ],
+      "text": "Michael Faraday first isolated this compound in 1825 from the oily residue of illuminating gas. August Kekule said he figured out its structure after dreaming of a snake biting its own tail. It is a known human carcinogen and the simplest aromatic hydrocarbon. For 10 points, name this compound whose six carbon atoms form a flat ring.",
+      "answer": "Benzene",
+      "accept": []
+    },
+    {
+      "id": "sci-chem-108",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 3,
+      "tags": [
+        "periodic table",
+        "scientists",
+        "bonding"
+      ],
+      "text": "Robert Mulliken proposed defining this quantity as the average of an atom's ionization energy and electron affinity. The most widely used scale for it was created by Linus Pauling, and gives cesium and francium the lowest values. Differences in it determine whether a bond is polar. For 10 points, name this measure of how strongly an atom attracts shared electrons, which is highest for fluorine.",
+      "answer": "Electronegativity",
+      "accept": []
+    },
+    {
+      "id": "sci-chem-109",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 3,
+      "tags": [
+        "organic chemistry",
+        "france",
+        "medicine"
+      ],
+      "text": "Lord Kelvin coined the name for this property. In 1848, Louis Pasteur separated two kinds of crystals of a tartaric acid salt by hand, discovering it. The thalidomide disaster highlighted how molecules with this property can have very different effects in the body. For 10 points, name this property of molecules that cannot be superimposed on their mirror images, much like left and right hands.",
+      "answer": "Chirality",
+      "accept": [
+        "chiral",
+        "handedness",
+        "optical isomerism"
+      ]
+    },
+    {
+      "id": "sci-phys-101",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 1,
+      "tags": [
+        "relativity",
+        "scientists",
+        "germany",
+        "quantum mechanics"
+      ],
+      "text": "This scientist explained Brownian motion as evidence for atoms in one of four papers he published in his miracle year of 1905. He won the 1921 Nobel Prize for explaining the photoelectric effect. His general theory of relativity describes gravity as the curvature of spacetime. For 10 points, name this German-born physicist who showed that energy equals mass times the speed of light squared.",
+      "answer": "Albert Einstein",
+      "accept": [
+        "Einstein"
+      ]
+    },
+    {
+      "id": "sci-phys-102",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 1,
+      "tags": [
+        "optics",
+        "relativity",
+        "constants"
+      ],
+      "text": "In 1676, Ole Roemer first estimated this quantity by timing eclipses of Jupiter's moon Io. Hippolyte Fizeau measured it with a spinning toothed wheel, and since 1983 the meter has been defined using it. Special relativity states that it is the same for all observers. For 10 points, name this speed, about three hundred thousand kilometers per second, at which light travels in a vacuum.",
+      "answer": "Speed of light",
+      "accept": [
+        "c",
+        "light speed",
+        "speed of light in a vacuum"
+      ]
+    },
+    {
+      "id": "sci-phys-103",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 1,
+      "tags": [
+        "galileo",
+        "scientists",
+        "italy",
+        "gravity"
+      ],
+      "text": "This scientist's last book, Two New Sciences, described his experiments rolling balls down inclined planes. Legend says he timed a swinging cathedral lamp with his pulse to study pendulums. He was tried by the Inquisition in 1633 for defending the idea that Earth moves around the Sun. For 10 points, name this Italian scientist who used a telescope to discover four moons of Jupiter.",
+      "answer": "Galileo Galilei",
+      "accept": [
+        "Galileo"
+      ]
+    },
+    {
+      "id": "sci-phys-104",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 1,
+      "tags": [
+        "waves",
+        "sound",
+        "astronomy"
+      ],
+      "text": "In 1845, Buys Ballot tested this effect by having musicians play from a moving train. It was proposed in 1842 by an Austrian physicist to explain the colors of double stars. Astronomers use it to measure redshift and the speed of stars toward or away from Earth. For 10 points, name this change in a wave's frequency caused by motion, heard when an ambulance siren passes by.",
+      "answer": "Doppler effect",
+      "accept": [
+        "Doppler shift",
+        "Doppler"
+      ]
+    },
+    {
+      "id": "sci-phys-105",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 2,
+      "tags": [
+        "electromagnetism",
+        "scientists",
+        "england"
+      ],
+      "text": "This scientist discovered benzene and diamagnetism, and the rotation of polarized light by a magnetic field is named for him. He began as a bookbinder's apprentice before becoming an assistant to Humphry Davy, and he started the Christmas Lectures at the Royal Institution. In 1831 he discovered electromagnetic induction. For 10 points, name this English scientist who built the first electric motor and dynamo.",
+      "answer": "Michael Faraday",
+      "accept": [
+        "Faraday"
+      ]
+    },
+    {
+      "id": "sci-phys-106",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 2,
+      "tags": [
+        "quantum mechanics",
+        "germany",
+        "scientists"
+      ],
+      "text": "Its namesake illustrated this principle with a thought experiment involving a gamma ray microscope. Earle Kennard gave it a precise mathematical form in 1927, in terms of standard deviations and the reduced Planck constant. It says that the more precisely a particle's position is known, the less precisely its momentum can be known. For 10 points, name this principle of quantum mechanics stated by Werner Heisenberg.",
+      "answer": "Uncertainty principle",
+      "accept": [
+        "Heisenberg uncertainty principle",
+        "Heisenberg's uncertainty principle",
+        "indeterminacy principle"
+      ]
+    },
+    {
+      "id": "sci-phys-107",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 2,
+      "tags": [
+        "world war ii",
+        "germany",
+        "women in science",
+        "nuclear physics"
+      ],
+      "text": "Otto Frisch borrowed this process's name from biology, after he and Lise Meitner explained it in early 1939. Otto Hahn and Fritz Strassmann found barium after bombarding uranium with neutrons, the first evidence of it. Enrico Fermi's team achieved the first sustained chain reaction of it in Chicago in 1942. For 10 points, name this nuclear process in which a heavy nucleus splits in two.",
+      "answer": "Nuclear fission",
+      "accept": [
+        "fission"
+      ]
+    },
+    {
+      "id": "sci-phys-108",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 3,
+      "tags": [
+        "fluids",
+        "switzerland",
+        "scientists"
+      ],
+      "text": "The Pitot tube and the Venturi meter both use this principle to measure how fast a fluid is moving. It was published in the 1738 book Hydrodynamica. It states that along a streamline, the pressure plus the kinetic energy per unit volume plus the potential energy per unit volume stays constant. For 10 points, name this principle that faster-moving fluids have lower pressure, named for a Swiss scientist.",
+      "answer": "Bernoulli's principle",
+      "accept": [
+        "Bernoulli's equation",
+        "Bernoulli effect",
+        "Bernoulli"
+      ]
+    },
+    {
+      "id": "sci-phys-109",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 3,
+      "tags": [
+        "netherlands",
+        "quantum mechanics",
+        "magnetism"
+      ],
+      "text": "BCS theory explains this phenomenon through electrons that form Cooper pairs. The Meissner effect, in which magnetic fields are expelled from a material, is a sign of it. Heike Kamerlingh Onnes discovered it in 1911 while cooling mercury with liquid helium. For 10 points, name this phenomenon in which a material conducts electricity with zero resistance, used in the magnets of MRI machines.",
+      "answer": "Superconductivity",
+      "accept": [
+        "superconductor",
+        "superconductors",
+        "superconducting"
+      ]
+    },
+    {
+      "id": "sci-astro-101",
+      "category": "Science",
+      "subcategory": "Astronomy",
+      "difficulty": 1,
+      "tags": [
+        "planets",
+        "astronomy",
+        "galileo"
+      ],
+      "text": "The Huygens probe landed in 2005 on this planet's largest moon, which Christiaan Huygens had discovered in 1655. Galileo saw strange bulges on either side of it that he described as ears. Its average density is less than that of water, and the Cassini Division is a gap in its most famous feature. For 10 points, name this sixth planet from the Sun, known for its bright rings.",
+      "answer": "Saturn",
+      "accept": []
+    },
+    {
+      "id": "sci-astro-102",
+      "category": "Science",
+      "subcategory": "Astronomy",
+      "difficulty": 1,
+      "tags": [
+        "planets",
+        "astronomy",
+        "volcanoes"
+      ],
+      "text": "In 1877, Asaph Hall discovered this planet's two small moons, Phobos and Deimos. The canyon system Valles Marineris stretches across it, and it has the tallest volcano in the solar system, Olympus Mons. Iron oxide in its soil gives it its color. For 10 points, name this fourth planet from the Sun, often called the Red Planet.",
+      "answer": "Mars",
+      "accept": []
+    },
+    {
+      "id": "sci-astro-103",
+      "category": "Science",
+      "subcategory": "Astronomy",
+      "difficulty": 1,
+      "tags": [
+        "comets",
+        "astronomy",
+        "england",
+        "newton"
+      ],
+      "text": "Mark Twain was born and died in years when this object appeared. It appears in the Bayeux Tapestry, which shows events of 1066, and the Giotto probe photographed it in 1986. An English astronomer used Newton's laws to predict that it would return in 1758, and it did. For 10 points, name this comet that is visible from Earth about every seventy-six years.",
+      "answer": "Halley's Comet",
+      "accept": [
+        "Comet Halley",
+        "Halley"
+      ]
+    },
+    {
+      "id": "sci-astro-104",
+      "category": "Science",
+      "subcategory": "Astronomy",
+      "difficulty": 2,
+      "tags": [
+        "astronomy",
+        "planets",
+        "scientists",
+        "germany"
+      ],
+      "text": "This scientist tried to explain planetary distances with nested Platonic solids in his Mysterium Cosmographicum. He completed the Rudolphine Tables after working as an assistant to Tycho Brahe in Prague. His book Astronomia Nova showed that planets move faster when nearer the Sun. For 10 points, name this German astronomer whose three laws of planetary motion state that orbits are ellipses.",
+      "answer": "Johannes Kepler",
+      "accept": [
+        "Kepler"
+      ]
+    },
+    {
+      "id": "sci-astro-105",
+      "category": "Science",
+      "subcategory": "Astronomy",
+      "difficulty": 1,
+      "tags": [
+        "astronomy",
+        "renaissance",
+        "poland",
+        "scientists"
+      ],
+      "text": "This scientist served as a church canon in Frombork. His ideas first circulated in a short handwritten work known as the Commentariolus. Legend says he received a printed copy of his most famous book, On the Revolutions of the Heavenly Spheres, on his deathbed in 1543. For 10 points, name this Polish astronomer who argued that Earth and the other planets orbit the Sun.",
+      "answer": "Nicolaus Copernicus",
+      "accept": [
+        "Copernicus"
+      ]
+    },
+    {
+      "id": "sci-astro-106",
+      "category": "Science",
+      "subcategory": "Astronomy",
+      "difficulty": 3,
+      "tags": [
+        "stars",
+        "women in science",
+        "expanding universe",
+        "astronomy"
+      ],
+      "text": "John Goodricke discovered in 1784 that the prototype of these stars changes in brightness. Polaris is one of them. Henrietta Swan Leavitt found that their pulsation periods are linked to their true brightness, which let Edwin Hubble use them to prove that Andromeda lies outside the Milky Way. For 10 points, name these pulsating variable stars that astronomers use as standard candles to measure distance.",
+      "answer": "Cepheid variables",
+      "accept": [
+        "Cepheids",
+        "Cepheid",
+        "Cepheid variable stars",
+        "Cepheid variable"
+      ]
+    },
+    {
+      "id": "sci-astro-107",
+      "category": "Science",
+      "subcategory": "Astronomy",
+      "difficulty": 2,
+      "tags": [
+        "galaxies",
+        "astronomy",
+        "expanding universe"
+      ],
+      "text": "Around 964, the Persian astronomer al-Sufi described this object as a little cloud. Its satellites include Messier thirty-two and Messier one hundred ten, and it is expected to collide with our own galaxy in about four and a half billion years. At about two and a half million light years away, it is the most distant object easily seen with the naked eye. For 10 points, name this nearest large spiral galaxy to the Milky Way.",
+      "answer": "Andromeda Galaxy",
+      "accept": [
+        "Andromeda",
+        "Messier 31",
+        "M31"
+      ]
+    },
+    {
+      "id": "sci-astro-108",
+      "category": "Science",
+      "subcategory": "Astronomy",
+      "difficulty": 2,
+      "tags": [
+        "stars",
+        "women in science",
+        "astronomy"
+      ],
+      "text": "In 2017, a merger of two of these objects was detected in both gravitational waves and light. Jocelyn Bell Burnell discovered the rapidly spinning kind in 1967, and one sits at the center of the Crab Nebula. They are left behind when a massive star's core collapses in a supernova. For 10 points, name these extremely dense stellar remnants, about the size of a city, made mostly of particles with no electric charge.",
+      "answer": "Neutron stars",
+      "accept": [
+        "neutron star",
+        "pulsar",
+        "pulsars"
+      ]
+    },
+    {
+      "id": "sci-earth-101",
+      "category": "Science",
+      "subcategory": "Earth Science",
+      "difficulty": 1,
+      "tags": [
+        "geology",
+        "germany",
+        "oceans"
+      ],
+      "text": "Fred Vine and Drummond Matthews supported this theory by finding matching stripes of magnetic reversals on both sides of an ocean ridge. Harry Hess added the idea of seafloor spreading. Alfred Wegener proposed an early version in 1912, arguing that the continents were once joined in a supercontinent called Pangaea. For 10 points, name this theory that Earth's outer shell is broken into moving pieces.",
+      "answer": "Plate tectonics",
+      "accept": [
+        "continental drift",
+        "tectonics",
+        "plate tectonic theory"
+      ]
+    },
+    {
+      "id": "sci-earth-102",
+      "category": "Science",
+      "subcategory": "Earth Science",
+      "difficulty": 1,
+      "tags": [
+        "minerals",
+        "geology",
+        "germany"
+      ],
+      "text": "This scale was devised by a German mineralogist in 1812. It is ordinal, so the gap between its top two minerals is much larger than the gap between its bottom two. It places quartz at seven and corundum at nine. For 10 points, name this scale of mineral hardness that runs from talc at one to diamond at ten.",
+      "answer": "Mohs scale",
+      "accept": [
+        "Mohs hardness scale",
+        "Mohs scale of mineral hardness",
+        "Mohs"
+      ]
+    },
+    {
+      "id": "sci-earth-103",
+      "category": "Science",
+      "subcategory": "Earth Science",
+      "difficulty": 1,
+      "tags": [
+        "geology",
+        "volcanoes",
+        "rocks"
+      ],
+      "text": "Bowen's reaction series describes the order in which minerals crystallize as these rocks form. Those that cool slowly underground, like granite, are intrusive and have large crystals. Basalt, pumice, and obsidian are extrusive examples of them. For 10 points, name this class of rocks formed when magma or lava cools and hardens, which is contrasted with sedimentary and metamorphic rocks.",
+      "answer": "Igneous rocks",
+      "accept": [
+        "igneous",
+        "igneous rock"
+      ]
+    },
+    {
+      "id": "sci-earth-104",
+      "category": "Science",
+      "subcategory": "Earth Science",
+      "difficulty": 2,
+      "tags": [
+        "atmosphere",
+        "environment",
+        "antarctica"
+      ],
+      "text": "A thinning of this feature over Antarctica was reported in 1985 by Joe Farman, Brian Gardiner, and Jonathan Shanklin. Paul Crutzen, Mario Molina, and Sherwood Rowland won a Nobel Prize for showing how chlorofluorocarbons destroy it, leading to the Montreal Protocol. It is measured in Dobson units. For 10 points, name this region of the stratosphere that absorbs most of the Sun's ultraviolet radiation.",
+      "answer": "Ozone layer",
+      "accept": [
+        "ozone",
+        "ozonosphere",
+        "ozone shield"
+      ]
+    },
+    {
+      "id": "sci-earth-105",
+      "category": "Science",
+      "subcategory": "Earth Science",
+      "difficulty": 2,
+      "tags": [
+        "atmosphere",
+        "france",
+        "rotation"
+      ],
+      "text": "A French scientist described this effect in an 1835 paper on rotating systems such as water wheels. It is zero at the equator and strongest at the poles. It is why hurricanes spin counterclockwise in the Northern Hemisphere. For 10 points, name this apparent force caused by Earth's rotation, which deflects moving air and water to the right in the Northern Hemisphere.",
+      "answer": "Coriolis effect",
+      "accept": [
+        "Coriolis force",
+        "Coriolis"
+      ]
+    },
+    {
+      "id": "sci-earth-106",
+      "category": "Science",
+      "subcategory": "Earth Science",
+      "difficulty": 2,
+      "tags": [
+        "climate",
+        "oceans",
+        "latin america"
+      ],
+      "text": "Jacob Bjerknes linked this phenomenon to the Southern Oscillation, an atmospheric seesaw described by Gilbert Walker. It weakens the trade winds and the upwelling of cold, nutrient-rich water. Peruvian fishermen named it after the Christ child because it often appears around Christmas. For 10 points, name this periodic warming of the eastern tropical Pacific Ocean, whose cold counterpart is La Nina.",
+      "answer": "El Nino",
+      "accept": [
+        "El Niño",
+        "El Nino Southern Oscillation",
+        "ENSO"
+      ]
+    },
+    {
+      "id": "sci-earth-108",
+      "category": "Science",
+      "subcategory": "Earth Science",
+      "difficulty": 3,
+      "tags": [
+        "geology",
+        "earthquakes",
+        "croatia"
+      ],
+      "text": "In the early 1960s, an American project tried to drill through the ocean floor to reach this feature. It was discovered in 1909 by a Croatian seismologist who noticed that some earthquake waves arrived sooner than expected, because they had sped up below it. For 10 points, name this boundary between Earth's crust and mantle.",
+      "answer": "Mohorovicic discontinuity",
+      "accept": [
+        "Moho",
+        "Mohorovičić discontinuity",
+        "crust-mantle boundary"
+      ]
+    },
+    {
+      "id": "sci-earth-109",
+      "category": "Science",
+      "subcategory": "Earth Science",
+      "difficulty": 3,
+      "tags": [
+        "climate",
+        "ice ages",
+        "serbia"
+      ],
+      "text": "A 1976 paper by James Hays, John Imbrie, and Nicholas Shackleton called these phenomena the pacemaker of the ice ages. They include changes in the eccentricity of Earth's orbit, in its axial tilt, and in the precession of its axis. For 10 points, name these long-term changes in Earth's orbit and orientation that affect climate, named for a Serbian scientist.",
+      "answer": "Milankovitch cycles",
+      "accept": [
+        "Milankovitch",
+        "Milankovic cycles",
+        "orbital forcing"
+      ]
+    },
+    {
+      "id": "sci-math-101",
+      "category": "Science",
+      "subcategory": "Math",
+      "difficulty": 1,
+      "tags": [
+        "geometry",
+        "ancient greece",
+        "presidents"
+      ],
+      "text": "The Babylonian tablet Plimpton three twenty-two lists number triples that fit this result. James Garfield published a proof of it using a trapezoid, and it is Proposition forty-seven of the first book of Euclid's Elements. It is named for a Greek philosopher from Samos. For 10 points, name this theorem stating that, in a right triangle, the squares of the two legs add up to the square of the hypotenuse.",
+      "answer": "Pythagorean theorem",
+      "accept": [
+        "Pythagoras's theorem",
+        "Pythagoras theorem",
+        "Pythagoras"
+      ]
+    },
+    {
+      "id": "sci-math-102",
+      "category": "Science",
+      "subcategory": "Math",
+      "difficulty": 1,
+      "tags": [
+        "geometry",
+        "ancient greece",
+        "constants"
+      ],
+      "text": "Ferdinand von Lindemann proved this number is transcendental in 1882, showing that squaring the circle is impossible. Johann Lambert proved it is irrational. Archimedes used a ninety-six sided polygon to show it lies between three and ten seventy-firsts and three and one seventh. For 10 points, name this constant, about three point one four, equal to a circle's circumference divided by its diameter.",
+      "answer": "Pi",
+      "accept": []
+    },
+    {
+      "id": "sci-math-103",
+      "category": "Science",
+      "subcategory": "Math",
+      "difficulty": 1,
+      "tags": [
+        "geometry",
+        "ancient greece",
+        "egypt"
+      ],
+      "text": "This mathematician supposedly told a king that there is no royal road to geometry. His fifth postulate, about parallel lines, was later replaced to create new geometries, such as hyperbolic geometry. He worked in Alexandria. For 10 points, name this Greek mathematician whose thirteen-book Elements was the standard geometry textbook for over two thousand years.",
+      "answer": "Euclid",
+      "accept": [
+        "Euclid of Alexandria"
+      ]
+    },
+    {
+      "id": "sci-math-104",
+      "category": "Science",
+      "subcategory": "Math",
+      "difficulty": 1,
+      "tags": [
+        "italy",
+        "medieval",
+        "sequences"
+      ],
+      "text": "Indian scholars such as Pingala and Hemachandra described this sequence centuries before it became famous in Europe. The ratios of its consecutive terms approach the golden ratio. It appeared in a puzzle about breeding rabbits in Leonardo of Pisa's 1202 book Liber Abaci. For 10 points, name this sequence in which each number is the sum of the two before it, beginning one, one, two, three, five.",
+      "answer": "Fibonacci sequence",
+      "accept": [
+        "Fibonacci numbers",
+        "Fibonacci"
+      ]
+    },
+    {
+      "id": "sci-math-105",
+      "category": "Science",
+      "subcategory": "Math",
+      "difficulty": 2,
+      "tags": [
+        "number theory",
+        "ancient greece"
+      ],
+      "text": "Jacques Hadamard and Charles de la Vallee Poussin independently proved in 1896 a theorem about how these numbers are distributed. The Riemann hypothesis concerns them, and Eratosthenes devised a sieve for finding them. Euclid proved there are infinitely many of them. For 10 points, name these whole numbers greater than one, such as two, three, five, and seven, whose only divisors are one and themselves.",
+      "answer": "Prime numbers",
+      "accept": [
+        "primes",
+        "prime"
+      ]
+    },
+    {
+      "id": "sci-math-106",
+      "category": "Science",
+      "subcategory": "Math",
+      "difficulty": 2,
+      "tags": [
+        "germany",
+        "scientists",
+        "number theory"
+      ],
+      "text": "This mathematician wrote Disquisitiones Arithmeticae in 1801, the same year he calculated the orbit of the dwarf planet Ceres. As a teenager he showed how to construct a regular seventeen-sided polygon with compass and straightedge. Legend says that as a schoolboy he quickly summed the numbers from one to one hundred. For 10 points, name this German called the Prince of Mathematicians.",
+      "answer": "Carl Friedrich Gauss",
+      "accept": [
+        "Gauss"
+      ]
+    },
+    {
+      "id": "sci-math-107",
+      "category": "Science",
+      "subcategory": "Math",
+      "difficulty": 2,
+      "tags": [
+        "switzerland",
+        "russia",
+        "scientists",
+        "graph theory"
+      ],
+      "text": "This mathematician solved the Basel problem by showing that the sum of the reciprocals of the squares equals pi squared over six. He founded graph theory with his solution to the Seven Bridges of Konigsberg problem. He worked in Saint Petersburg and Berlin and kept publishing even after going blind. For 10 points, name this Swiss mathematician whose identity links e, i, pi, one, and zero.",
+      "answer": "Leonhard Euler",
+      "accept": [
+        "Euler"
+      ]
+    },
+    {
+      "id": "sci-math-108",
+      "category": "Science",
+      "subcategory": "Math",
+      "difficulty": 3,
+      "tags": [
+        "number theory",
+        "france",
+        "england"
+      ],
+      "text": "Andrew Wiles proved this result by establishing a case of the modularity theorem for elliptic curves, fixing a gap with help from Richard Taylor. Its namesake wrote in the margin of his copy of Diophantus's Arithmetica that he had a marvelous proof that the margin was too narrow to contain. For 10 points, name this theorem that no three positive integers satisfy a to the n plus b to the n equals c to the n for n greater than two.",
+      "answer": "Fermat's Last Theorem",
+      "accept": [
+        "Fermat's Last",
+        "Fermat's theorem"
+      ]
+    },
+    {
+      "id": "sci-math-109",
+      "category": "Science",
+      "subcategory": "Math",
+      "difficulty": 3,
+      "tags": [
+        "logic",
+        "austria",
+        "scientists"
+      ],
+      "text": "These results dealt a blow to David Hilbert's program to put all of mathematics on a complete and consistent foundation. The second of them shows that such a system cannot prove its own consistency. The first, published in 1931, says that any consistent formal system strong enough for basic arithmetic contains true statements it cannot prove. For 10 points, name these theorems of an Austrian logician.",
+      "answer": "Godel's incompleteness theorems",
+      "accept": [
+        "Gödel's incompleteness theorems",
+        "incompleteness theorems",
+        "Godel's theorem",
+        "Gödel's theorem",
+        "incompleteness theorem"
+      ]
+    }
+  ]
+}

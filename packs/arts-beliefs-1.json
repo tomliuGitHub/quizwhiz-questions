@@ -1,0 +1,817 @@
+{
+  "id": "arts-beliefs-1",
+  "version": 1,
+  "title": "Arts, Myth & Thought",
+  "questions": [
+    {
+      "id": "fa-music-101",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 1,
+      "tags": [
+        "composers",
+        "baroque",
+        "germany",
+        "christianity"
+      ],
+      "text": "Felix Mendelssohn revived this composer's reputation by conducting his Saint Matthew Passion in 1829. He spent his last decades as cantor of the Saint Thomas Church in Leipzig. He dedicated six concertos to the Margrave of Brandenburg, and his Well-Tempered Clavier contains preludes and fugues in all twenty-four keys. For 10 points, name this German Baroque composer of the Mass in B minor.",
+      "answer": "Johann Sebastian Bach",
+      "accept": [
+        "Bach",
+        "J. S. Bach"
+      ]
+    },
+    {
+      "id": "fa-music-102",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 1,
+      "tags": [
+        "composers",
+        "russia",
+        "ballet",
+        "napoleon"
+      ],
+      "text": "The wealthy widow Nadezhda von Meck supported this composer for years on the condition that the two never meet. His Sixth Symphony, the Pathétique, premiered just days before his death. One of his overtures, which calls for cannon fire, celebrates Russia's defeat of Napoleon's invasion. For 10 points, name this Russian composer of the ballets Swan Lake and The Nutcracker.",
+      "answer": "Pyotr Ilyich Tchaikovsky",
+      "accept": [
+        "Tchaikovsky",
+        "Peter Tchaikovsky"
+      ]
+    },
+    {
+      "id": "fa-music-103",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 1,
+      "tags": [
+        "composers",
+        "poland",
+        "piano",
+        "romanticism"
+      ],
+      "text": "After this composer died in Paris, his heart was carried back to Warsaw and placed in a pillar of the Church of the Holy Cross. He spent a difficult winter on Majorca with his lover, the novelist George Sand. One of his études is nicknamed the Revolutionary. For 10 points, name this Polish composer of nocturnes, mazurkas and polonaises for solo piano.",
+      "answer": "Frédéric Chopin",
+      "accept": [
+        "Chopin",
+        "Frederic Chopin"
+      ]
+    },
+    {
+      "id": "fa-music-104",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 2,
+      "tags": [
+        "baroque",
+        "italy",
+        "concertos",
+        "composers"
+      ],
+      "text": "This work was published in Amsterdam in 1725 as the first part of a collection called The Contest Between Harmony and Invention. Each of its parts comes with a sonnet describing the scene, and in one slow movement the viola imitates a barking dog. Its composer was known as the Red Priest. For 10 points, name this set of four violin concertos by Antonio Vivaldi, each depicting a time of the year.",
+      "answer": "The Four Seasons",
+      "accept": [
+        "Four Seasons",
+        "Le quattro stagioni"
+      ]
+    },
+    {
+      "id": "fa-music-105",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 2,
+      "tags": [
+        "composers",
+        "austria",
+        "symphonies",
+        "classical era"
+      ],
+      "text": "This composer wrote the melody of the Emperor's Hymn, which is now used for the national anthem of Germany. In his Farewell Symphony, the musicians leave the stage one by one as a hint to their prince that they wanted to go home. He served the Esterházy family for decades. For 10 points, name this Austrian composer of the Surprise Symphony, often called the father of the symphony.",
+      "answer": "Franz Joseph Haydn",
+      "accept": [
+        "Haydn",
+        "Joseph Haydn"
+      ]
+    },
+    {
+      "id": "fa-music-106",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 3,
+      "tags": [
+        "musical forms",
+        "symphonies",
+        "classical era"
+      ],
+      "text": "In this structure, the first section is often marked to be repeated, and in major-key works its second group of themes usually appears in the dominant key. Its final section brings that second group back in the home key, and it may end with a coda. For 10 points, name this musical form made of an exposition, a development and a recapitulation, used in the first movements of most Classical symphonies.",
+      "answer": "Sonata form",
+      "accept": [
+        "sonata-allegro form",
+        "first-movement form"
+      ]
+    },
+    {
+      "id": "fa-music-107",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 2,
+      "tags": [
+        "composers",
+        "jazz age",
+        "20th century",
+        "united states"
+      ],
+      "text": "Taxi horns are heard in one orchestral piece by this composer about an American visiting France. His brother Ira wrote the lyrics for most of his songs. One of his works premiered in 1924 with Paul Whiteman's band and opens with a famous clarinet glissando. For 10 points, name this American composer of Rhapsody in Blue and the opera Porgy and Bess.",
+      "answer": "George Gershwin",
+      "accept": [
+        "Gershwin"
+      ]
+    },
+    {
+      "id": "fa-paint-101",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 1,
+      "tags": [
+        "painters",
+        "impressionism",
+        "france"
+      ],
+      "text": "This artist painted dozens of views of the facade of Rouen Cathedral at different times of day, as well as a series of haystacks. A critic mocked the title of his painting of the harbor of Le Havre, Impression, Sunrise, giving a name to his movement. For 10 points, name this French Impressionist who painted water lilies in his garden at Giverny.",
+      "answer": "Claude Monet",
+      "accept": [
+        "Monet"
+      ]
+    },
+    {
+      "id": "fa-paint-102",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 1,
+      "tags": [
+        "paintings",
+        "spain",
+        "spanish civil war",
+        "20th century"
+      ],
+      "text": "This painting was first shown at the Spanish pavilion of the 1937 Paris International Exposition, and it now hangs in the Reina Sofia museum in Madrid. Painted only in black, white and gray, it shows a screaming horse, a bull, and a mother wailing over her dead child. For 10 points, name this Pablo Picasso mural protesting the bombing of a Basque town during the Spanish Civil War.",
+      "answer": "Guernica",
+      "accept": []
+    },
+    {
+      "id": "fa-paint-103",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 1,
+      "tags": [
+        "renaissance",
+        "italy",
+        "frescoes",
+        "christianity"
+      ],
+      "text": "Pope Julius the Second commissioned this work, which was painted between 1508 and 1512. Prophets and sibyls sit around its edges, and nude youths called ignudi frame nine scenes from the Book of Genesis. Its most famous panel shows God's finger nearly touching that of Adam. For 10 points, name this vault in the Vatican painted by Michelangelo.",
+      "answer": "Sistine Chapel ceiling",
+      "accept": [
+        "Sistine Chapel",
+        "Sistine ceiling"
+      ]
+    },
+    {
+      "id": "fa-paint-104",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 2,
+      "tags": [
+        "painters",
+        "netherlands",
+        "dutch golden age",
+        "baroque"
+      ],
+      "text": "This painter showed a public dissection in The Anatomy Lesson of Doctor Nicolaes Tulp. He declared bankruptcy in 1656, years after the death of his wife Saskia, and he painted dozens of searching self-portraits. For 10 points, name this Dutch Golden Age artist whose group portrait of an Amsterdam militia company is known as The Night Watch.",
+      "answer": "Rembrandt",
+      "accept": [
+        "Rembrandt van Rijn"
+      ]
+    },
+    {
+      "id": "fa-paint-105",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 2,
+      "tags": [
+        "painters",
+        "netherlands",
+        "dutch golden age"
+      ],
+      "text": "The forger Han van Meegeren sold a fake painting in this artist's style to Hermann Göring. Only about three dozen works are confidently attributed to this painter, including The Art of Painting and a cityscape of his hometown, View of Delft. For 10 points, name this Dutch artist of quiet domestic interiors such as The Milkmaid and Girl with a Pearl Earring.",
+      "answer": "Johannes Vermeer",
+      "accept": [
+        "Vermeer",
+        "Jan Vermeer"
+      ]
+    },
+    {
+      "id": "fa-paint-106",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 2,
+      "tags": [
+        "paintings",
+        "renaissance",
+        "italy",
+        "greek myth"
+      ],
+      "text": "In this painting, a woman on the right, often identified as one of the Hours, rushes forward holding a cloak covered in flowers. At the left, the west wind Zephyr blows the central figure toward shore. It hangs in the Uffizi Gallery in Florence. For 10 points, name this Sandro Botticelli painting in which the goddess of love arrives from the sea standing on a scallop shell.",
+      "answer": "The Birth of Venus",
+      "accept": [
+        "Birth of Venus"
+      ]
+    },
+    {
+      "id": "fa-paint-107",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 3,
+      "tags": [
+        "paintings",
+        "spain",
+        "baroque"
+      ],
+      "text": "Pablo Picasso painted dozens of variations on this work in 1957. In it, a mirror on the back wall reflects King Philip the Fourth and Queen Mariana, and the artist stands at a large canvas wearing the red cross of the Order of Santiago. For 10 points, name this 1656 painting by Diego Velázquez that shows the young Infanta Margarita surrounded by her attendants.",
+      "answer": "Las Meninas",
+      "accept": [
+        "The Maids of Honour",
+        "The Maids of Honor"
+      ]
+    },
+    {
+      "id": "fa-arch-101",
+      "category": "Fine Arts",
+      "subcategory": "Architecture & Sculpture",
+      "difficulty": 1,
+      "tags": [
+        "ancient greece",
+        "athens",
+        "temples",
+        "architecture"
+      ],
+      "text": "Much of this building was wrecked in 1687, when a Venetian shell struck gunpowder that the Ottomans had stored inside. Many of its sculptures were removed by Lord Elgin and are now in the British Museum. Phidias oversaw its decoration, including a huge gold and ivory statue of its goddess. For 10 points, name this Doric temple to Athena on the Acropolis of Athens.",
+      "answer": "Parthenon",
+      "accept": []
+    },
+    {
+      "id": "fa-arch-102",
+      "category": "Fine Arts",
+      "subcategory": "Architecture & Sculpture",
+      "difficulty": 1,
+      "tags": [
+        "france",
+        "paris",
+        "19th century",
+        "engineering"
+      ],
+      "text": "Guy de Maupassant was among the artists who signed a public letter protesting the construction of this structure. Its designer's firm also built the iron framework inside the Statue of Liberty. It was the tallest man-made structure in the world until the Chrysler Building surpassed it in 1930. For 10 points, name this wrought iron tower built in Paris for the World's Fair of 1889.",
+      "answer": "Eiffel Tower",
+      "accept": []
+    },
+    {
+      "id": "fa-arch-103",
+      "category": "Fine Arts",
+      "subcategory": "Architecture & Sculpture",
+      "difficulty": 1,
+      "tags": [
+        "architects",
+        "united states",
+        "20th century",
+        "architecture"
+      ],
+      "text": "This architect named his Wisconsin home and studio Taliesin and later built a winter version in Arizona. His Robie House in Chicago is a key example of his low, horizontal Prairie style. He designed a spiral museum in New York for the Guggenheim collection. For 10 points, name this American architect of Fallingwater, a house built over a waterfall in Pennsylvania.",
+      "answer": "Frank Lloyd Wright",
+      "accept": [
+        "Wright"
+      ]
+    },
+    {
+      "id": "fa-arch-104",
+      "category": "Fine Arts",
+      "subcategory": "Architecture & Sculpture",
+      "difficulty": 2,
+      "tags": [
+        "byzantine empire",
+        "istanbul",
+        "christianity",
+        "islam"
+      ],
+      "text": "An earlier church on this site burned during the Nika riots. Anthemius of Tralles and Isidore of Miletus designed this building, whose huge dome rests on four curved triangles called pendentives. After the Ottoman conquest of 1453, minarets were added to it. For 10 points, name this great church built by the emperor Justinian in Constantinople, now Istanbul.",
+      "answer": "Hagia Sophia",
+      "accept": [
+        "Ayasofya"
+      ]
+    },
+    {
+      "id": "fa-arch-105",
+      "category": "Fine Arts",
+      "subcategory": "Architecture & Sculpture",
+      "difficulty": 2,
+      "tags": [
+        "sculptors",
+        "france",
+        "dante"
+      ],
+      "text": "The sculptor Camille Claudel was this artist's student and lover. He made a monument to six leaders who offered their lives to save their city, The Burghers of Calais. His most famous figure, a seated nude resting his chin on his hand, was first designed to sit above The Gates of Hell, inspired by Dante. For 10 points, name this French sculptor of The Thinker and The Kiss.",
+      "answer": "Auguste Rodin",
+      "accept": [
+        "Rodin"
+      ]
+    },
+    {
+      "id": "fa-arch-106",
+      "category": "Fine Arts",
+      "subcategory": "Architecture & Sculpture",
+      "difficulty": 2,
+      "tags": [
+        "gothic",
+        "medieval",
+        "cathedrals",
+        "architecture"
+      ],
+      "text": "Notre-Dame de Paris was among the first buildings to use these structures on a large scale. Each one is a half-arch that spans the side aisle, carrying the sideways thrust of a high stone vault out to a heavy outer pier. For 10 points, name these external supports that let Gothic cathedrals have thin, high walls filled with stained glass.",
+      "answer": "Flying buttress",
+      "accept": [
+        "flying buttresses"
+      ]
+    },
+    {
+      "id": "fa-arch-107",
+      "category": "Fine Arts",
+      "subcategory": "Architecture & Sculpture",
+      "difficulty": 3,
+      "tags": [
+        "sculptors",
+        "architects",
+        "baroque",
+        "rome"
+      ],
+      "text": "This artist carved a nymph turning into a laurel tree in his Apollo and Daphne. He designed the Fountain of the Four Rivers in the Piazza Navona, and he feuded with his rival Francesco Borromini. His Ecstasy of Saint Teresa fills the Cornaro Chapel. For 10 points, name this Italian Baroque sculptor who designed the curving colonnade around Saint Peter's Square.",
+      "answer": "Gian Lorenzo Bernini",
+      "accept": [
+        "Bernini"
+      ]
+    },
+    {
+      "id": "fa-opera-101",
+      "category": "Fine Arts",
+      "subcategory": "Opera",
+      "difficulty": 1,
+      "tags": [
+        "composers",
+        "italy",
+        "opera"
+      ],
+      "text": "During Italy's unification, patriots wrote this composer's surname on walls as a coded tribute to King Victor Emmanuel. He wrote a Requiem in memory of the novelist Alessandro Manzoni. His opera Nabucco features the chorus of Hebrew slaves, and his Rigoletto contains the aria La donna è mobile. For 10 points, name this Italian composer of La traviata and Aida.",
+      "answer": "Giuseppe Verdi",
+      "accept": [
+        "Verdi"
+      ]
+    },
+    {
+      "id": "fa-opera-102",
+      "category": "Fine Arts",
+      "subcategory": "Opera",
+      "difficulty": 1,
+      "tags": [
+        "composers",
+        "germany",
+        "opera",
+        "norse myth"
+      ],
+      "text": "This composer built a festival theater in Bayreuth to stage his own works. A chord from his opera Tristan and Isolde is famous for its unresolved harmony. He used recurring musical themes called leitmotifs throughout a four-opera cycle about a cursed ring, which includes the Ride of the Valkyries. For 10 points, name this German composer of The Ring of the Nibelung.",
+      "answer": "Richard Wagner",
+      "accept": [
+        "Wagner"
+      ]
+    },
+    {
+      "id": "fa-opera-103",
+      "category": "Fine Arts",
+      "subcategory": "Opera",
+      "difficulty": 1,
+      "tags": [
+        "opera",
+        "france",
+        "spain"
+      ],
+      "text": "This opera is based on a novella by Prosper Mérimée. Its title character sings a Habanera comparing love to a rebellious bird, and the bullfighter Escamillo boasts in the Toreador Song. It ends when the soldier Don José stabs the title character outside the bullring. For 10 points, name this Georges Bizet opera about a fiery Gypsy woman who works in a cigarette factory in Seville.",
+      "answer": "Carmen",
+      "accept": []
+    },
+    {
+      "id": "fa-opera-104",
+      "category": "Fine Arts",
+      "subcategory": "Opera",
+      "difficulty": 2,
+      "tags": [
+        "opera",
+        "italy",
+        "paris"
+      ],
+      "text": "Arturo Toscanini conducted the 1896 premiere of this opera in Turin. Its first act takes place on Christmas Eve, when a poet takes the hand of his neighbor in the dark and sings Che gelida manina. In its last act, the seamstress Mimì dies of tuberculosis. For 10 points, name this Giacomo Puccini opera about poor young artists in Paris, the model for the musical Rent.",
+      "answer": "La bohème",
+      "accept": [
+        "La Boheme",
+        "Boheme"
+      ]
+    },
+    {
+      "id": "fa-opera-105",
+      "category": "Fine Arts",
+      "subcategory": "Opera",
+      "difficulty": 2,
+      "tags": [
+        "opera",
+        "austria",
+        "freemasonry"
+      ],
+      "text": "Emanuel Schikaneder wrote the libretto of this opera and played the bird catcher Papageno at its 1791 premiere. It is full of Masonic symbolism, and the wise priest Sarastro leads Prince Tamino through trials to win Pamina. Her mother, the Queen of the Night, sings an aria of vengeance that climbs to a high F. For 10 points, name this Mozart opera named for an enchanted instrument.",
+      "answer": "The Magic Flute",
+      "accept": [
+        "Magic Flute",
+        "Die Zauberflöte"
+      ]
+    },
+    {
+      "id": "fa-opera-106",
+      "category": "Fine Arts",
+      "subcategory": "Opera",
+      "difficulty": 2,
+      "tags": [
+        "opera",
+        "italy",
+        "japan"
+      ],
+      "text": "This opera's 1904 premiere at La Scala was a failure, and its composer revised it heavily. In it, the American consul Sharpless tries to warn the heroine, while her maid Suzuki keeps watch with her. The heroine sings Un bel dì, sure that her husband, the naval officer Pinkerton, will return. For 10 points, name this Puccini opera about a young geisha in Nagasaki.",
+      "answer": "Madama Butterfly",
+      "accept": [
+        "Madame Butterfly"
+      ]
+    },
+    {
+      "id": "fa-opera-107",
+      "category": "Fine Arts",
+      "subcategory": "Opera",
+      "difficulty": 3,
+      "tags": [
+        "composers",
+        "italy",
+        "baroque",
+        "greek myth"
+      ],
+      "text": "This composer became music director at Saint Mark's Basilica in Venice in 1613. Late in life, he wrote operas about the homecoming of Ulysses and the coronation of Poppea. His Vespers of 1610 is a landmark of sacred music. For 10 points, name this Italian composer whose Orfeo, written in 1607 for the court at Mantua, is the earliest opera still regularly performed today.",
+      "answer": "Claudio Monteverdi",
+      "accept": [
+        "Monteverdi"
+      ]
+    },
+    {
+      "id": "rel-myth-101",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "greek myth",
+        "gods",
+        "titans"
+      ],
+      "text": "As a baby, this god was hidden in a cave on Crete and nursed by the goat Amalthea, while his mother Rhea gave his father a stone wrapped in swaddling clothes to swallow. He later freed his swallowed siblings and overthrew the Titans. For 10 points, name this king of the Olympian gods, a sky god who wields the thunderbolt.",
+      "answer": "Zeus",
+      "accept": []
+    },
+    {
+      "id": "rel-myth-102",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "greek myth",
+        "titans",
+        "fire"
+      ],
+      "text": "At Mecone, this figure tricked Zeus into choosing bones wrapped in fat as the gods' share of sacrifices. Aeschylus is credited with a tragedy showing him bound, and Mary Shelley's Frankenstein calls its scientist a modern version of him. He was chained to a rock in the Caucasus, where an eagle ate his liver every day. For 10 points, name this Titan who stole fire for humanity.",
+      "answer": "Prometheus",
+      "accept": []
+    },
+    {
+      "id": "rel-myth-103",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "greek myth",
+        "monsters"
+      ],
+      "text": "Pegasus and Chrysaor sprang from this figure's neck at her death. Her two sisters, Stheno and Euryale, were immortal, but she was not. Her slayer avoided her gaze by watching her reflection in a polished shield, and Athena later placed her head on her aegis. For 10 points, name this Gorgon with snakes for hair whose look turned people to stone, beheaded by Perseus.",
+      "answer": "Medusa",
+      "accept": []
+    },
+    {
+      "id": "rel-myth-104",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 2,
+      "tags": [
+        "egyptian myth",
+        "gods",
+        "afterlife",
+        "egypt"
+      ],
+      "text": "This god helped embalm the body of Osiris, and priests sometimes wore his mask while preparing mummies. In the Book of the Dead, he weighs a dead person's heart against the feather of Ma'at while Thoth records the result. For 10 points, name this Egyptian god of embalming and cemeteries, who is shown with the head of a jackal.",
+      "answer": "Anubis",
+      "accept": [
+        "Anpu",
+        "Inpu"
+      ]
+    },
+    {
+      "id": "rel-myth-105",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 2,
+      "tags": [
+        "norse myth",
+        "gods",
+        "tricksters"
+      ],
+      "text": "This god gave birth to the eight-legged horse Sleipnir after turning himself into a mare. With the giantess Angrboda he fathered the wolf Fenrir, the World Serpent, and Hel. He guided the blind god Höd to throw mistletoe at Baldr, and was then bound under a snake dripping venom while his wife Sigyn held a bowl to catch it. For 10 points, name this Norse trickster god.",
+      "answer": "Loki",
+      "accept": []
+    },
+    {
+      "id": "rel-myth-106",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 2,
+      "tags": [
+        "mesopotamia",
+        "epics",
+        "flood myths"
+      ],
+      "text": "This hero and his companion kill the forest guardian Humbaba, and later the Bull of Heaven, which the goddess Ishtar sends after he rejects her. He seeks immortality from the flood survivor Utnapishtim, but a snake steals the plant of youth he finds. For 10 points, name this king of Uruk, friend of the wild man Enkidu and hero of an ancient Mesopotamian epic.",
+      "answer": "Gilgamesh",
+      "accept": []
+    },
+    {
+      "id": "rel-myth-107",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 3,
+      "tags": [
+        "aztec",
+        "mesoamerica",
+        "gods",
+        "latin america"
+      ],
+      "text": "In one myth, this god went down to the underworld Mictlan to collect the bones of earlier humans, then bled onto them to create the people of the present age. He was a frequent rival of the god Tezcatlipoca, and he took the form of Ehecatl as a wind god. A temple at Teotihuacan honors him. For 10 points, name this Aztec god whose name means feathered serpent.",
+      "answer": "Quetzalcoatl",
+      "accept": []
+    },
+    {
+      "id": "rel-rel-101",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 1,
+      "tags": [
+        "islam",
+        "pilgrimage",
+        "mecca"
+      ],
+      "text": "During this event, people walk seven times between the hills of Safa and Marwa, recalling Hagar's search for water. Its high point is a day of standing on the plain of Arafat, followed by the stoning of pillars at Mina. It takes place in the month of Dhu al-Hijjah. For 10 points, name this pilgrimage to Mecca, one of the Five Pillars of Islam.",
+      "answer": "Hajj",
+      "accept": [
+        "the Hajj"
+      ]
+    },
+    {
+      "id": "rel-rel-102",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 1,
+      "tags": [
+        "judaism",
+        "holidays",
+        "egypt",
+        "exodus"
+      ],
+      "text": "During this holiday, the youngest child at the table traditionally asks the Four Questions, and a piece of matzah called the afikoman is hidden for children to find. A cup of wine is set out for the prophet Elijah. Its ritual meal, the Seder, follows a text called the Haggadah. For 10 points, name this spring Jewish holiday that remembers the Exodus from Egypt.",
+      "answer": "Passover",
+      "accept": [
+        "Pesach"
+      ]
+    },
+    {
+      "id": "rel-rel-103",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 1,
+      "tags": [
+        "hinduism",
+        "holidays",
+        "india"
+      ],
+      "text": "Jains celebrate this festival as the anniversary of Mahavira's final liberation, and Sikhs mark the release of Guru Hargobind from prison at the same time. Many Hindus pray to the goddess Lakshmi on it, and it recalls Rama's return to Ayodhya after defeating Ravana. For 10 points, name this autumn Hindu festival of lights, celebrated with small clay oil lamps and fireworks.",
+      "answer": "Diwali",
+      "accept": [
+        "Deepavali",
+        "Divali"
+      ]
+    },
+    {
+      "id": "rel-rel-104",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 2,
+      "tags": [
+        "sikhism",
+        "india",
+        "religious founders"
+      ],
+      "text": "This man traveled widely with the Muslim musician Mardana and is said to have declared, there is no Hindu and no Muslim. He settled at Kartarpur and chose Angad as his successor. His hymn Japji Sahib opens the Guru Granth Sahib. For 10 points, name this man born in 1469 in the Punjab, the first of the ten Gurus and the founder of Sikhism.",
+      "answer": "Guru Nanak",
+      "accept": [
+        "Nanak",
+        "Guru Nanak Dev"
+      ]
+    },
+    {
+      "id": "rel-rel-105",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 2,
+      "tags": [
+        "judaism",
+        "archaeology",
+        "bible"
+      ],
+      "text": "One item in this collection, engraved on metal, lists hidden treasure. Many scholars link these texts to a Jewish sect called the Essenes, and the largest of them is a nearly complete copy of the Book of Isaiah. A Bedouin shepherd found the first of them in 1947 in caves near Qumran. For 10 points, name these ancient manuscripts found near a famous salt lake.",
+      "answer": "Dead Sea Scrolls",
+      "accept": [
+        "Qumran scrolls"
+      ]
+    },
+    {
+      "id": "rel-rel-106",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 2,
+      "tags": [
+        "persia",
+        "iran",
+        "india",
+        "religious founders"
+      ],
+      "text": "Followers of this religion traditionally left their dead on Towers of Silence to be eaten by vultures. Its scripture, the Avesta, includes hymns called the Gathas, and it describes a struggle between good and the destructive spirit Angra Mainyu. Its believers in India are called Parsis. For 10 points, name this ancient Persian religion that worships Ahura Mazda and keeps sacred fires burning in its temples.",
+      "answer": "Zoroastrianism",
+      "accept": [
+        "Mazdaism"
+      ]
+    },
+    {
+      "id": "rel-rel-107",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 3,
+      "tags": [
+        "christianity",
+        "roman empire",
+        "councils",
+        "emperors"
+      ],
+      "text": "The young deacon Athanasius attended this meeting, which also set rules for calculating the date of Easter. It declared that the Son is of the same substance as the Father, rejecting the teaching of Arius. For 10 points, name this gathering of bishops called by the emperor Constantine in 325, which produced the first version of the Nicene Creed.",
+      "answer": "First Council of Nicaea",
+      "accept": [
+        "Council of Nicaea",
+        "Nicaea",
+        "Nicene Council"
+      ]
+    },
+    {
+      "id": "phil-phil-101",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 1,
+      "tags": [
+        "ancient greece",
+        "athens",
+        "philosophers"
+      ],
+      "text": "When the oracle at Delphi said that no one was wiser than this man, he concluded that his wisdom lay in knowing that he knew nothing. He compared himself to a gadfly stinging the city into action. Convicted of impiety and corrupting the young, he drank hemlock. For 10 points, name this Athenian philosopher who wrote nothing himself and is known mainly through the dialogues of his student Plato.",
+      "answer": "Socrates",
+      "accept": []
+    },
+    {
+      "id": "phil-phil-102",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 1,
+      "tags": [
+        "philosophers",
+        "france",
+        "rationalism",
+        "mathematics"
+      ],
+      "text": "This thinker proposed that the pineal gland was where the soul meets the body. He died in Stockholm after moving there to teach Queen Christina of Sweden. In his Meditations, he imagines an evil demon deceiving him about everything. For 10 points, name this French philosopher and mathematician who wrote, I think, therefore I am.",
+      "answer": "René Descartes",
+      "accept": [
+        "Descartes",
+        "Rene Descartes"
+      ]
+    },
+    {
+      "id": "phil-phil-103",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 1,
+      "tags": [
+        "ancient greece",
+        "plato",
+        "philosophers"
+      ],
+      "text": "In this story, a freed man is dazzled by sunlight, which stands for the Form of the Good, and when he returns, the others want to kill him. Before that, he and the others had been chained underground since childhood, watching shadows cast on a wall by objects carried in front of a fire. For 10 points, name this allegory from Book Seven of Plato's Republic.",
+      "answer": "Allegory of the Cave",
+      "accept": [
+        "Plato's cave",
+        "the cave",
+        "parable of the cave"
+      ]
+    },
+    {
+      "id": "phil-phil-104",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 2,
+      "tags": [
+        "philosophers",
+        "germany",
+        "enlightenment",
+        "ethics"
+      ],
+      "text": "This philosopher compared his own work to a Copernican revolution and asked how synthetic a priori judgments are possible. He argued that we can never know things in themselves. He spent his entire life in and around Königsberg. For 10 points, name this German author of the Critique of Pure Reason, whose ethics are built on the categorical imperative.",
+      "answer": "Immanuel Kant",
+      "accept": [
+        "Kant"
+      ]
+    },
+    {
+      "id": "phil-phil-105",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 2,
+      "tags": [
+        "china",
+        "philosophers",
+        "ethics"
+      ],
+      "text": "This thinker taught that a ruler should govern by virtue rather than by force, and that the ideal person, the junzi, practices humaneness and ritual propriety. Born in the state of Lu, he said one should not impose on others what one does not want for oneself. For 10 points, name this Chinese teacher whose sayings were collected by his followers in the Analects.",
+      "answer": "Confucius",
+      "accept": [
+        "Kongzi",
+        "Kong Fuzi",
+        "Kong Qiu"
+      ]
+    },
+    {
+      "id": "phil-phil-106",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 2,
+      "tags": [
+        "philosophers",
+        "germany",
+        "19th century"
+      ],
+      "text": "This philosopher's first book contrasted the Apollonian and Dionysian forces in Greek tragedy. He proposed the thought experiment of eternal recurrence and contrasted master morality with slave morality. In The Gay Science, a madman announces that God is dead. For 10 points, name this German philosopher who introduced the overman in Thus Spoke Zarathustra.",
+      "answer": "Friedrich Nietzsche",
+      "accept": [
+        "Nietzsche"
+      ]
+    },
+    {
+      "id": "phil-phil-107",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 3,
+      "tags": [
+        "philosophers",
+        "netherlands",
+        "rationalism",
+        "judaism"
+      ],
+      "text": "In 1656, the Portuguese Jewish community of Amsterdam expelled this thinker with a harsh writ of excommunication. He earned money grinding lenses and wrote a Theological-Political Treatise defending freedom of thought. For 10 points, name this Dutch philosopher who identified God with Nature and set out his Ethics in geometric order, like a book of Euclid.",
+      "answer": "Baruch Spinoza",
+      "accept": [
+        "Spinoza",
+        "Benedict de Spinoza",
+        "Benedict Spinoza"
+      ]
+    }
+  ]
+}

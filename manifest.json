@@ -1,6 +1,13 @@
 {
   "packs": [
     {
+      "id": "arts-beliefs-1",
+      "version": 1,
+      "url": "packs/arts-beliefs-1.json",
+      "count": 49,
+      "sha256": "5eabfb43ee51fb7a147d856f051df2510b57458c4bc995d95529d6dfd5108e97"
+    },
+    {
       "id": "core",
       "version": 1,
       "url": "packs/core.json",
@@ -13,6 +20,34 @@
       "url": "packs/expansion-1.json",
       "count": 6,
       "sha256": "2fe6972492980267d2689bc278e3a6fe1bee5bea412dbf486fd71ed5d0ba43b5"
+    },
+    {
+      "id": "geo-social-1",
+      "version": 2,
+      "url": "packs/geo-social-1.json",
+      "count": 52,
+      "sha256": "9b5cc93a95741df8e2232ba80230f5dccf858357499d01cb4f9ede49fe1a8bfe"
+    },
+    {
+      "id": "history-1",
+      "version": 1,
+      "url": "packs/history-1.json",
+      "count": 52,
+      "sha256": "3eff6bb783407f724b3710d69b4fe479f6a972b3b6f0e0e5976b8fdd13c4901a"
+    },
+    {
+      "id": "literature-1",
+      "version": 1,
+      "url": "packs/literature-1.json",
+      "count": 50,
+      "sha256": "41f0de37c998715931304f3372ec20fb03748809c16efdebbd0a57a46fd1d240"
+    },
+    {
+      "id": "science-1",
+      "version": 2,
+      "url": "packs/science-1.json",
+      "count": 52,
+      "sha256": "8c40dfbcf936f8d60d33f758ff116d780246941531b0d863a4e01ca38fd84c20"
     }
   ]
 }

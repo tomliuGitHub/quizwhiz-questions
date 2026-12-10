@@ -1,0 +1,811 @@
+{
+  "id": "geo-social-1",
+  "version": 2,
+  "title": "Geography & Society",
+  "questions": [
+    {
+      "id": "geo-phys-101",
+      "category": "Geography",
+      "subcategory": "Physical Geography",
+      "difficulty": 1,
+      "tags": [
+        "oceans",
+        "pacific",
+        "exploration"
+      ],
+      "text": "Jacques Piccard and Don Walsh reached the deepest point of this feature in the bathyscaphe Trieste in nineteen sixty. In twenty twelve, film director James Cameron made a solo dive to the bottom of it. It lies east of Guam, where one oceanic plate subducts beneath another. For 10 points, name this western Pacific trench whose Challenger Deep is the deepest known point in Earth's oceans.",
+      "answer": "Mariana Trench",
+      "accept": [
+        "Marianas Trench"
+      ]
+    },
+    {
+      "id": "geo-phys-102",
+      "category": "Geography",
+      "subcategory": "Physical Geography",
+      "difficulty": 1,
+      "tags": [
+        "deserts",
+        "africa"
+      ],
+      "text": "The highest point of this region is Emi Koussi, a volcano in the Tibesti Mountains of Chad. A dry, dusty wind called the harmattan blows from it across West Africa every winter. The semi-arid Sahel stretches along its southern edge. For 10 points, name this largest hot desert in the world, which covers much of North Africa.",
+      "answer": "Sahara",
+      "accept": [
+        "Sahara Desert"
+      ]
+    },
+    {
+      "id": "geo-phys-103",
+      "category": "Geography",
+      "subcategory": "Physical Geography",
+      "difficulty": 1,
+      "tags": [
+        "rivers",
+        "latin america",
+        "exploration"
+      ],
+      "text": "A tidal bore called the pororoca surges up this river from the Atlantic. The Spanish explorer Francisco de Orellana became the first European to travel down its length in the early fifteen forties. The Rio Negro joins it near the city of Manaus. For 10 points, name this South American river, which carries more water than any other river on Earth.",
+      "answer": "Amazon River",
+      "accept": [
+        "Amazon"
+      ]
+    },
+    {
+      "id": "geo-phys-104",
+      "category": "Geography",
+      "subcategory": "Physical Geography",
+      "difficulty": 1,
+      "tags": [
+        "oceans",
+        "australia",
+        "coral reefs"
+      ],
+      "text": "This feature has suffered several mass coral bleaching events linked to warming seas. In seventeen seventy, James Cook's ship Endeavour ran aground on part of it. It is made up of nearly three thousand individual reefs stretching along the coast of Queensland in the Coral Sea. For 10 points, name this largest coral reef system in the world, located off northeastern Australia.",
+      "answer": "Great Barrier Reef",
+      "accept": []
+    },
+    {
+      "id": "geo-phys-105",
+      "category": "Geography",
+      "subcategory": "Physical Geography",
+      "difficulty": 2,
+      "tags": [
+        "mountains",
+        "volcanoes",
+        "africa"
+      ],
+      "text": "Hans Meyer and Ludwig Purtscheller made the first recorded climb to the top of this mountain in eighteen eighty-nine. Its highest summit, Uhuru Peak, sits on the rim of its Kibo cone, and its shrinking glaciers are often cited in studies of climate change. For 10 points, name this dormant volcano in northern Tanzania, the highest mountain in Africa.",
+      "answer": "Mount Kilimanjaro",
+      "accept": [
+        "Kilimanjaro"
+      ]
+    },
+    {
+      "id": "geo-phys-106",
+      "category": "Geography",
+      "subcategory": "Physical Geography",
+      "difficulty": 2,
+      "tags": [
+        "volcanoes",
+        "earthquakes",
+        "pacific"
+      ],
+      "text": "This feature includes Mount Fuji, Mount Pinatubo, and the volcanoes of the Cascade Range. It is lined by deep ocean trenches where plates subduct, and most of the world's earthquakes occur along it. It is a horseshoe-shaped belt running from the Andes north to Alaska and down through Japan to New Zealand. For 10 points, name this zone of volcanoes encircling the Pacific Ocean.",
+      "answer": "Ring of Fire",
+      "accept": [
+        "Pacific Ring of Fire",
+        "Circum-Pacific Belt"
+      ]
+    },
+    {
+      "id": "geo-phys-107",
+      "category": "Geography",
+      "subcategory": "Physical Geography",
+      "difficulty": 3,
+      "tags": [
+        "oceans",
+        "atlantic",
+        "benjamin franklin"
+      ],
+      "text": "The pilot Antón de Alaminos noted the strength of this feature during Juan Ponce de León's voyage of fifteen thirteen. Benjamin Franklin later published a chart of it to help mail ships cross the Atlantic faster. It flows north from the Florida Straits and leaves the American coast near Cape Hatteras, continuing as the North Atlantic Drift. For 10 points, name this warm ocean current that helps keep western Europe mild.",
+      "answer": "Gulf Stream",
+      "accept": []
+    },
+    {
+      "id": "geo-phys-108",
+      "category": "Geography",
+      "subcategory": "Physical Geography",
+      "difficulty": 2,
+      "tags": [
+        "lakes",
+        "middle east",
+        "judaism"
+      ],
+      "text": "Ancient scrolls were discovered in caves at Qumran near the northwestern shore of this body of water. The Jordan River flows into it, but it has no outlet, and its surface is the lowest point on land, more than four hundred meters below sea level. Its extreme saltiness lets swimmers float with ease. For 10 points, name this salt lake bordering Israel and Jordan.",
+      "answer": "Dead Sea",
+      "accept": []
+    },
+    {
+      "id": "geo-phys-109",
+      "category": "Geography",
+      "subcategory": "Physical Geography",
+      "difficulty": 3,
+      "tags": [
+        "glaciers",
+        "europe",
+        "coastlines"
+      ],
+      "text": "Milford Sound in New Zealand is actually an example of this landform, despite its name. Norway's longest example of this landform stretches more than two hundred kilometers inland. These features form when glaciers carve deep U-shaped valleys that are later flooded by the sea as the ice retreats. For 10 points, name these long, narrow, steep-sided inlets common along the coasts of Norway and Chile.",
+      "answer": "Fjord",
+      "accept": [
+        "fjords",
+        "fiord"
+      ]
+    },
+    {
+      "id": "geo-world-101",
+      "category": "Geography",
+      "subcategory": "World Geography",
+      "difficulty": 1,
+      "tags": [
+        "europe",
+        "mountains",
+        "languages"
+      ],
+      "text": "Romansh is one of the four national languages of this country, along with German, French, and Italian. It is divided into twenty-six cantons, and its federal city is Bern. The Matterhorn rises on its border with Italy, and Geneva hosts many international organizations. For 10 points, name this landlocked Alpine country famous for its long tradition of neutrality.",
+      "answer": "Switzerland",
+      "accept": []
+    },
+    {
+      "id": "geo-world-102",
+      "category": "Geography",
+      "subcategory": "World Geography",
+      "difficulty": 1,
+      "tags": [
+        "italy",
+        "cities",
+        "renaissance"
+      ],
+      "text": "This city's leaders, called doges, ruled a powerful maritime republic for about a thousand years. Its Rialto Bridge crosses its main waterway, and Saint Mark's Basilica stands on its most famous square. It is built on more than one hundred islands in a lagoon at the head of the Adriatic Sea. For 10 points, name this northern Italian city famous for its canals and gondolas.",
+      "answer": "Venice",
+      "accept": [
+        "Venezia"
+      ]
+    },
+    {
+      "id": "geo-world-103",
+      "category": "Geography",
+      "subcategory": "World Geography",
+      "difficulty": 1,
+      "tags": [
+        "canals",
+        "latin america",
+        "france"
+      ],
+      "text": "Ships using this waterway are raised and lowered by the Miraflores and Gatun locks, and much of its route crosses the artificial Gatun Lake. A French company led by Ferdinand de Lesseps abandoned an effort to build it after disease killed thousands of workers. The United States completed it in nineteen fourteen and handed it over in nineteen ninety-nine. For 10 points, name this canal linking the Atlantic and Pacific Oceans.",
+      "answer": "Panama Canal",
+      "accept": []
+    },
+    {
+      "id": "geo-world-104",
+      "category": "Geography",
+      "subcategory": "World Geography",
+      "difficulty": 1,
+      "tags": [
+        "mongolia",
+        "asia",
+        "deserts"
+      ],
+      "text": "Wrestling, archery, and horse racing are the three main contests of this country's Naadam festival. Many of its people traditionally live in round felt tents called gers. Its capital is Ulaanbaatar, and the Gobi Desert covers its south. For 10 points, name this landlocked Asian country between Russia and China, the homeland of Genghis Khan.",
+      "answer": "Mongolia",
+      "accept": []
+    },
+    {
+      "id": "geo-world-105",
+      "category": "Geography",
+      "subcategory": "World Geography",
+      "difficulty": 2,
+      "tags": [
+        "cities",
+        "byzantine empire",
+        "asia",
+        "europe"
+      ],
+      "text": "This city's Topkapi Palace was the main residence of Ottoman sultans for centuries. Its harbor, the Golden Horn, was once closed off by a great chain, and its Hagia Sophia was built under Justinian. Once called Byzantium and then Constantinople, it straddles the Bosporus between Europe and Asia. For 10 points, name this largest city of Turkey, which is not the country's capital.",
+      "answer": "Istanbul",
+      "accept": []
+    },
+    {
+      "id": "geo-world-106",
+      "category": "Geography",
+      "subcategory": "World Geography",
+      "difficulty": 2,
+      "tags": [
+        "australia",
+        "capitals",
+        "cities"
+      ],
+      "text": "The American architects Walter Burley Griffin and Marion Mahony Griffin won the competition to design this city, and its central artificial lake is named for Walter. It was chosen as a compromise between two larger rival cities, Sydney and Melbourne. For 10 points, name this planned city in its own federal territory, the capital of Australia.",
+      "answer": "Canberra",
+      "accept": []
+    },
+    {
+      "id": "geo-world-107",
+      "category": "Geography",
+      "subcategory": "World Geography",
+      "difficulty": 2,
+      "tags": [
+        "asia",
+        "rivers",
+        "india"
+      ],
+      "text": "This country shares the Sundarbans, the world's largest mangrove forest, with India. Much of its land lies in the delta formed by the Ganges and Brahmaputra rivers, making it very prone to flooding. Once known as East Pakistan, it won independence in nineteen seventy-one. For 10 points, name this densely populated South Asian country whose capital is Dhaka.",
+      "answer": "Bangladesh",
+      "accept": []
+    },
+    {
+      "id": "geo-world-108",
+      "category": "Geography",
+      "subcategory": "World Geography",
+      "difficulty": 3,
+      "tags": [
+        "japan",
+        "islands",
+        "asia"
+      ],
+      "text": "The indigenous Ainu people have lived for centuries on this island. The undersea Seikan Tunnel connects it to Honshu, and its largest city, Sapporo, hosted the nineteen seventy-two Winter Olympics. It is known for heavy snow, dairy farming, and drift ice in the Sea of Okhotsk. For 10 points, name this northernmost of Japan's four main islands.",
+      "answer": "Hokkaido",
+      "accept": []
+    },
+    {
+      "id": "geo-world-109",
+      "category": "Geography",
+      "subcategory": "World Geography",
+      "difficulty": 3,
+      "tags": [
+        "africa",
+        "cities",
+        "islam",
+        "mali empire"
+      ],
+      "text": "The Djinguereber Mosque in this city was built during the reign of Mansa Musa. Along with the Sankore Mosque, it made this city a famous center of Islamic learning, and its many manuscripts drew scholars from across the Muslim world. It lies on the southern edge of the Sahara near the Niger River. For 10 points, name this city in Mali whose name became a byword for a faraway place.",
+      "answer": "Timbuktu",
+      "accept": [
+        "Tombouctou"
+      ]
+    },
+    {
+      "id": "geo-us-101",
+      "category": "Geography",
+      "subcategory": "US Geography",
+      "difficulty": 1,
+      "tags": [
+        "rivers",
+        "united states",
+        "mark twain"
+      ],
+      "text": "This river begins at Lake Itasca in northern Minnesota. The Missouri River joins it just north of Saint Louis, and the Ohio River joins it at Cairo, Illinois. Mark Twain worked as a steamboat pilot on it before writing about it in his books. For 10 points, name this river that flows south past Memphis and New Orleans to the Gulf of Mexico.",
+      "answer": "Mississippi River",
+      "accept": [
+        "Mississippi"
+      ]
+    },
+    {
+      "id": "geo-us-102",
+      "category": "Geography",
+      "subcategory": "US Geography",
+      "difficulty": 1,
+      "tags": [
+        "national parks",
+        "volcanoes",
+        "united states"
+      ],
+      "text": "This place sits atop a huge volcanic caldera, and its Grand Prismatic Spring is famous for its bands of color. President Ulysses S. Grant signed the law creating it in eighteen seventy-two. Its geyser Old Faithful erupts at fairly regular intervals. For 10 points, name this park, mostly in Wyoming, which was the world's first national park.",
+      "answer": "Yellowstone National Park",
+      "accept": [
+        "Yellowstone"
+      ]
+    },
+    {
+      "id": "geo-us-103",
+      "category": "Geography",
+      "subcategory": "US Geography",
+      "difficulty": 1,
+      "tags": [
+        "national parks",
+        "rivers",
+        "united states",
+        "exploration"
+      ],
+      "text": "The ancient Vishnu Schist is exposed at the bottom of this feature. John Wesley Powell led a famous boat expedition through it in eighteen sixty-nine. It is more than a mile deep in places, and its North and South Rims are separated by miles of colorful rock layers. For 10 points, name this canyon in northern Arizona, carved by the Colorado River.",
+      "answer": "Grand Canyon",
+      "accept": []
+    },
+    {
+      "id": "geo-us-104",
+      "category": "Geography",
+      "subcategory": "US Geography",
+      "difficulty": 1,
+      "tags": [
+        "united states",
+        "russia",
+        "mountains"
+      ],
+      "text": "This place's capital, Juneau, cannot be reached by road from the rest of the continent. Its peak Denali is the highest mountain in North America. Secretary of State William Seward arranged its purchase from Russia in eighteen sixty-seven, a deal critics mocked as Seward's Folly. For 10 points, name this largest US state by area.",
+      "answer": "Alaska",
+      "accept": []
+    },
+    {
+      "id": "geo-us-105",
+      "category": "Geography",
+      "subcategory": "US Geography",
+      "difficulty": 2,
+      "tags": [
+        "lakes",
+        "united states",
+        "sculpture"
+      ],
+      "text": "Robert Smithson's earthwork Spiral Jetty juts into this body of water. Antelope Island is the largest island in it, and it is a remnant of the ice age Lake Bonneville. Because it has no outlet, it is much saltier than the ocean, and brine shrimp thrive in it. For 10 points, name this lake northwest of the capital of Utah.",
+      "answer": "Great Salt Lake",
+      "accept": []
+    },
+    {
+      "id": "geo-us-106",
+      "category": "Geography",
+      "subcategory": "US Geography",
+      "difficulty": 2,
+      "tags": [
+        "bays",
+        "united states",
+        "estuaries"
+      ],
+      "text": "The Susquehanna River supplies about half of the fresh water flowing into this body of water. The Delmarva Peninsula separates it from the Atlantic Ocean, and the Naval Academy at Annapolis sits on its shore. It is famous for blue crabs and oysters. For 10 points, name this largest estuary in the United States, bordered by Maryland and Virginia.",
+      "answer": "Chesapeake Bay",
+      "accept": [
+        "Chesapeake"
+      ]
+    },
+    {
+      "id": "geo-us-107",
+      "category": "Geography",
+      "subcategory": "US Geography",
+      "difficulty": 2,
+      "tags": [
+        "mountains",
+        "united states",
+        "westward expansion"
+      ],
+      "text": "Mount Mitchell in North Carolina's Black Mountains is the highest peak of this range. Daniel Boone helped open a road through its Cumberland Gap, and it includes the Great Smoky Mountains and the Blue Ridge. A long hiking trail named for it runs from Springer Mountain in Georgia to Mount Katahdin in Maine. For 10 points, name this mountain range of the eastern United States.",
+      "answer": "Appalachian Mountains",
+      "accept": [
+        "Appalachians"
+      ]
+    },
+    {
+      "id": "geo-us-108",
+      "category": "Geography",
+      "subcategory": "US Geography",
+      "difficulty": 3,
+      "tags": [
+        "deserts",
+        "national parks",
+        "united states"
+      ],
+      "text": "Rocks called sailing stones leave long tracks across this place's Racetrack Playa. A temperature of one hundred thirty-four degrees Fahrenheit was recorded at its Furnace Creek in nineteen thirteen. Its Badwater Basin, two hundred eighty-two feet below sea level, is the lowest point in North America. For 10 points, name this extremely hot desert valley in eastern California.",
+      "answer": "Death Valley",
+      "accept": []
+    },
+    {
+      "id": "geo-us-109",
+      "category": "Geography",
+      "subcategory": "US Geography",
+      "difficulty": 3,
+      "tags": [
+        "rivers",
+        "united states",
+        "westward expansion"
+      ],
+      "text": "This river forms at Three Forks, Montana, where the Jefferson, Madison, and Gallatin Rivers meet. Lewis and Clark traveled up it at the start of their expedition, and the Platte and Yellowstone are among its tributaries. Kansas City and Omaha lie on its banks. For 10 points, name this longest river in the United States, which joins the Mississippi near Saint Louis.",
+      "answer": "Missouri River",
+      "accept": [
+        "Missouri"
+      ]
+    },
+    {
+      "id": "soc-econ-101",
+      "category": "Social Science",
+      "subcategory": "Economics",
+      "difficulty": 1,
+      "tags": [
+        "economics",
+        "choices"
+      ],
+      "text": "The Austrian economist Friedrich von Wieser is credited with naming this concept. It explains why attending college costs a student more than tuition, since the student also gives up wages from a job. On a production possibilities frontier, it is shown by the slope of the curve. For 10 points, name this economic idea, the value of the next best alternative given up when making a choice.",
+      "answer": "Opportunity cost",
+      "accept": []
+    },
+    {
+      "id": "soc-econ-102",
+      "category": "Social Science",
+      "subcategory": "Economics",
+      "difficulty": 1,
+      "tags": [
+        "economics",
+        "germany",
+        "communism",
+        "philosophers"
+      ],
+      "text": "This thinker argued that capitalists profit by taking surplus value from the labor of workers. He spent decades writing in the reading room of the British Museum and is buried in London's Highgate Cemetery. With Friedrich Engels, he wrote The Communist Manifesto. For 10 points, name this German author of Das Kapital.",
+      "answer": "Karl Marx",
+      "accept": [
+        "Marx"
+      ]
+    },
+    {
+      "id": "soc-econ-103",
+      "category": "Social Science",
+      "subcategory": "Economics",
+      "difficulty": 1,
+      "tags": [
+        "economics",
+        "money"
+      ],
+      "text": "Simon Kuznets developed early methods for measuring this quantity for the United States government in the nineteen thirties. Under the expenditure approach, it equals consumption plus investment plus government spending plus net exports. Two quarters of decline in it are often used as a rough sign of recession. For 10 points, name this measure of the market value of all final goods and services produced in a country.",
+      "answer": "Gross domestic product",
+      "accept": [
+        "GDP"
+      ]
+    },
+    {
+      "id": "soc-econ-104",
+      "category": "Social Science",
+      "subcategory": "Economics",
+      "difficulty": 1,
+      "tags": [
+        "economics",
+        "business",
+        "law"
+      ],
+      "text": "Lizzie Magie's board game The Landlord's Game was meant to criticize this situation, and a later version of it is named for this situation. The Sherman Antitrust Act of eighteen ninety targeted firms like Standard Oil that tried to create it. A firm in this situation can set prices because it has no competitors. For 10 points, name this market structure in which one seller controls an entire market.",
+      "answer": "Monopoly",
+      "accept": [
+        "monopolies"
+      ]
+    },
+    {
+      "id": "soc-econ-105",
+      "category": "Social Science",
+      "subcategory": "Economics",
+      "difficulty": 2,
+      "tags": [
+        "economics",
+        "money",
+        "great depression"
+      ],
+      "text": "With Anna Schwartz, this economist wrote A Monetary History of the United States, which blamed the Federal Reserve for deepening the Great Depression. He won the Nobel Prize in nineteen seventy-six and wrote Capitalism and Freedom. A leader of the Chicago school, he championed monetarism. For 10 points, name this American economist who said inflation is always and everywhere a monetary phenomenon.",
+      "answer": "Milton Friedman",
+      "accept": [
+        "Friedman"
+      ]
+    },
+    {
+      "id": "soc-econ-106",
+      "category": "Social Science",
+      "subcategory": "Economics",
+      "difficulty": 2,
+      "tags": [
+        "economics",
+        "trade",
+        "england"
+      ],
+      "text": "In explaining this concept, an economist used the example of England and Portugal trading cloth and wine. That economist, David Ricardo, showed that Portugal benefits from trade even though it can make both goods more efficiently. It depends on which country has the lower opportunity cost. For 10 points, name this principle that countries gain by specializing in what they produce relatively most efficiently.",
+      "answer": "Comparative advantage",
+      "accept": []
+    },
+    {
+      "id": "soc-econ-107",
+      "category": "Social Science",
+      "subcategory": "Economics",
+      "difficulty": 2,
+      "tags": [
+        "economics",
+        "money",
+        "presidents",
+        "united states"
+      ],
+      "text": "Paul Volcker and Alan Greenspan both led this institution. It was created by an act signed by Woodrow Wilson in nineteen thirteen, and it is made up of twelve regional banks overseen by a board of governors in Washington. Its open market committee sets a target for interest rates. For 10 points, name this central bank of the United States.",
+      "answer": "Federal Reserve",
+      "accept": [
+        "the Fed",
+        "Federal Reserve System"
+      ]
+    },
+    {
+      "id": "soc-econ-108",
+      "category": "Social Science",
+      "subcategory": "Economics",
+      "difficulty": 3,
+      "tags": [
+        "economics",
+        "environment",
+        "nobel laureates"
+      ],
+      "text": "William Forster Lloyd described this problem in eighteen thirty-three using the example of cattle overgrazing shared pasture. Garrett Hardin popularized it in a nineteen sixty-eight essay in the journal Science. Elinor Ostrom won a Nobel Prize partly for showing that communities can often avoid it. For 10 points, name this situation in which individuals acting in self-interest deplete a shared resource.",
+      "answer": "Tragedy of the commons",
+      "accept": []
+    },
+    {
+      "id": "soc-econ-109",
+      "category": "Social Science",
+      "subcategory": "Economics",
+      "difficulty": 3,
+      "tags": [
+        "economics",
+        "united states",
+        "social class"
+      ],
+      "text": "This economist described the instinct of workmanship and criticized absentee owners and business leaders in his later works. Goods for which demand rises as price rises, such as luxury watches, are named for him. In his eighteen ninety-nine book The Theory of the Leisure Class, he coined the phrase conspicuous consumption. For 10 points, name this Norwegian-American economist and social critic.",
+      "answer": "Thorstein Veblen",
+      "accept": [
+        "Veblen"
+      ]
+    },
+    {
+      "id": "soc-psych-101",
+      "category": "Social Science",
+      "subcategory": "Psychology",
+      "difficulty": 1,
+      "tags": [
+        "psychology",
+        "austria",
+        "dreams"
+      ],
+      "text": "This thinker treated a patient called the Rat Man and wrote about slips of the tongue in The Psychopathology of Everyday Life. He described the Oedipus complex and divided the mind into the id, ego, and superego. He published The Interpretation of Dreams in eighteen ninety-nine. For 10 points, name this Viennese founder of psychoanalysis.",
+      "answer": "Sigmund Freud",
+      "accept": [
+        "Freud"
+      ]
+    },
+    {
+      "id": "soc-psych-102",
+      "category": "Social Science",
+      "subcategory": "Psychology",
+      "difficulty": 1,
+      "tags": [
+        "psychology",
+        "russia",
+        "nobel laureates",
+        "learning"
+      ],
+      "text": "This scientist won the nineteen-oh-four Nobel Prize in Medicine for his work on digestion. While measuring saliva in his research animals, he noticed they began to drool before food arrived. He went on to show that a neutral stimulus paired with food could trigger salivation on its own. For 10 points, name this Russian physiologist whose experiments with dogs demonstrated classical conditioning.",
+      "answer": "Ivan Pavlov",
+      "accept": [
+        "Pavlov"
+      ]
+    },
+    {
+      "id": "soc-psych-103",
+      "category": "Social Science",
+      "subcategory": "Psychology",
+      "difficulty": 1,
+      "tags": [
+        "psychology",
+        "motivation"
+      ],
+      "text": "This idea was introduced in the nineteen forty-three paper A Theory of Human Motivation. Its lowest level consists of physiological needs like food and water, followed by safety, love and belonging, and esteem. It is usually drawn as a pyramid with self-actualization at the top. For 10 points, name this theory stating that basic needs must be met before higher ones, proposed by a humanistic psychologist.",
+      "answer": "Maslow's hierarchy of needs",
+      "accept": [
+        "hierarchy of needs",
+        "Maslow's hierarchy"
+      ]
+    },
+    {
+      "id": "soc-psych-104",
+      "category": "Social Science",
+      "subcategory": "Psychology",
+      "difficulty": 2,
+      "tags": [
+        "psychology",
+        "experiments",
+        "obedience"
+      ],
+      "text": "This psychologist's small-world experiment, which mailed letters across the United States, helped inspire the phrase six degrees of separation. In his most famous study at Yale in the early nineteen sixties, subjects playing teachers were told to give what they believed were increasingly painful electric shocks to a learner. For 10 points, name this American psychologist known for his experiments on obedience to authority.",
+      "answer": "Stanley Milgram",
+      "accept": [
+        "Milgram"
+      ]
+    },
+    {
+      "id": "soc-psych-105",
+      "category": "Social Science",
+      "subcategory": "Psychology",
+      "difficulty": 2,
+      "tags": [
+        "psychology",
+        "learning",
+        "behaviorism"
+      ],
+      "text": "This psychologist described a utopian community built on behavioral principles in his novel Walden Two, and later wrote Beyond Freedom and Dignity. He studied schedules of reinforcement using pigeons and rats placed in an operant conditioning chamber. For 10 points, name this Harvard behaviorist who developed the theory of operant conditioning.",
+      "answer": "B. F. Skinner",
+      "accept": [
+        "Skinner",
+        "Burrhus Frederic Skinner"
+      ]
+    },
+    {
+      "id": "soc-psych-106",
+      "category": "Social Science",
+      "subcategory": "Psychology",
+      "difficulty": 2,
+      "tags": [
+        "psychology",
+        "experiments",
+        "social psychology"
+      ],
+      "text": "The book When Prophecy Fails studied this effect in members of a group who expected a flood to end the world. In a famous experiment, subjects paid one dollar to say a dull task was fun later rated it more enjoyable than subjects paid twenty dollars. For 10 points, name this mental discomfort caused by holding conflicting beliefs or actions, described by Leon Festinger.",
+      "answer": "Cognitive dissonance",
+      "accept": []
+    },
+    {
+      "id": "soc-psych-107",
+      "category": "Social Science",
+      "subcategory": "Psychology",
+      "difficulty": 2,
+      "tags": [
+        "psychology",
+        "children",
+        "switzerland"
+      ],
+      "text": "This psychologist tested children's understanding of conservation by pouring equal amounts of water into glasses of different shapes. He argued that infants develop object permanence during the sensorimotor stage. His four stages of development end with the concrete operational and formal operational stages. For 10 points, name this Swiss psychologist known for his theory of cognitive development in children.",
+      "answer": "Jean Piaget",
+      "accept": [
+        "Piaget"
+      ]
+    },
+    {
+      "id": "soc-psych-108",
+      "category": "Social Science",
+      "subcategory": "Psychology",
+      "difficulty": 3,
+      "tags": [
+        "psychology",
+        "switzerland",
+        "dreams"
+      ],
+      "text": "This thinker's long friendship with Sigmund Freud ended around nineteen thirteen, after which he wrote the private journal known as the Red Book. He introduced the terms introvert and extravert, and he described archetypes such as the shadow and the anima. For 10 points, name this Swiss psychiatrist who proposed the collective unconscious and founded analytical psychology.",
+      "answer": "Carl Jung",
+      "accept": [
+        "Jung"
+      ]
+    },
+    {
+      "id": "soc-psych-109",
+      "category": "Social Science",
+      "subcategory": "Psychology",
+      "difficulty": 3,
+      "tags": [
+        "psychology",
+        "brain",
+        "19th century"
+      ],
+      "text": "The physician John Harlow wrote about the changes in this man's personality, and his skull is displayed at a Harvard medical museum. Friends said that after his accident he was no longer himself. In eighteen forty-eight, while he was working as a railroad construction foreman in Vermont, an explosion drove an iron tamping rod through his left frontal lobe. For 10 points, name this man whose survival became a famous case in brain science.",
+      "answer": "Phineas Gage",
+      "accept": [
+        "Gage"
+      ]
+    },
+    {
+      "id": "soc-gov-101",
+      "category": "Social Science",
+      "subcategory": "Government",
+      "difficulty": 1,
+      "tags": [
+        "elections",
+        "presidents",
+        "constitution"
+      ],
+      "text": "The Twelfth Amendment changed how this body votes for president and vice president. Maine and Nebraska are the only states that can split their votes in it. It has five hundred thirty-eight members, so a candidate needs two hundred seventy votes to win. For 10 points, name this body of electors that formally chooses the president of the United States.",
+      "answer": "Electoral College",
+      "accept": []
+    },
+    {
+      "id": "soc-gov-102",
+      "category": "Social Science",
+      "subcategory": "Government",
+      "difficulty": 1,
+      "tags": [
+        "constitution",
+        "presidents",
+        "congress"
+      ],
+      "text": "Franklin Roosevelt used this power more than six hundred times, the most of any president. A pocket version of it occurs when Congress adjourns and prevents a bill from being returned. Congress can override it with a two-thirds vote of both houses. For 10 points, name this power of the president to reject a bill, whose name is Latin for I forbid.",
+      "answer": "Veto",
+      "accept": [
+        "vetoes",
+        "presidential veto"
+      ]
+    },
+    {
+      "id": "soc-gov-104",
+      "category": "Social Science",
+      "subcategory": "Government",
+      "difficulty": 2,
+      "tags": [
+        "congress",
+        "civil rights",
+        "film"
+      ],
+      "text": "Strom Thurmond set the individual record for this tactic by speaking for over twenty-four hours against the Civil Rights Act of nineteen fifty-seven. Since nineteen seventy-five, ending one usually requires a cloture vote of sixty senators. Jimmy Stewart's character uses one in the film Mr. Smith Goes to Washington. For 10 points, name this tactic of prolonging debate to block a vote in the Senate.",
+      "answer": "Filibuster",
+      "accept": [
+        "filibusters"
+      ]
+    },
+    {
+      "id": "soc-gov-105",
+      "category": "Social Science",
+      "subcategory": "Government",
+      "difficulty": 2,
+      "tags": [
+        "enlightenment",
+        "england",
+        "philosophers",
+        "founding fathers"
+      ],
+      "text": "This philosopher described the mind at birth as a blank slate in An Essay Concerning Human Understanding. In his Two Treatises of Government, he argued that people have natural rights to life, liberty, and property, and that they may overthrow a government that violates them. For 10 points, name this English thinker whose ideas strongly influenced the Declaration of Independence.",
+      "answer": "John Locke",
+      "accept": [
+        "Locke"
+      ]
+    },
+    {
+      "id": "soc-gov-107",
+      "category": "Social Science",
+      "subcategory": "Government",
+      "difficulty": 2,
+      "tags": [
+        "elections",
+        "congress",
+        "law"
+      ],
+      "text": "Tactics for this practice include packing, which concentrates opposing voters into a few districts, and cracking, which spreads them thinly across many. Its name comes from an eighteen twelve Massachusetts state senate district said to look like a salamander, which was named for the governor who signed it into law. For 10 points, name this practice of drawing electoral district lines to favor one party.",
+      "answer": "Gerrymandering",
+      "accept": [
+        "gerrymander"
+      ]
+    },
+    {
+      "id": "soc-gov-108",
+      "category": "Social Science",
+      "subcategory": "Government",
+      "difficulty": 3,
+      "tags": [
+        "england",
+        "philosophers",
+        "social contract"
+      ],
+      "text": "This philosopher wrote his most famous work while in exile in Paris during the English Civil War. That book's frontispiece shows a giant crowned king whose body is made up of many tiny people. He argued that without a strong ruler, life in the state of nature would be solitary, poor, nasty, brutish, and short. For 10 points, name this English philosopher who wrote Leviathan.",
+      "answer": "Thomas Hobbes",
+      "accept": [
+        "Hobbes"
+      ]
+    },
+    {
+      "id": "soc-gov-109",
+      "category": "Social Science",
+      "subcategory": "Government",
+      "difficulty": 3,
+      "tags": [
+        "france",
+        "enlightenment",
+        "philosophers"
+      ],
+      "text": "This writer satirized French society through the eyes of two foreign visitors in his Persian Letters. In a seventeen forty-eight work, he praised the English constitution and argued that legislative, executive, and judicial powers should be held by separate bodies. For 10 points, name this French Enlightenment thinker who wrote The Spirit of the Laws and inspired the idea of the separation of powers.",
+      "answer": "Montesquieu",
+      "accept": [
+        "Baron de Montesquieu",
+        "Charles de Secondat"
+      ]
+    }
+  ]
+}

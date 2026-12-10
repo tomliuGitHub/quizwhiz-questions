@@ -1,0 +1,898 @@
+{
+  "id": "history-1",
+  "version": 1,
+  "title": "History Mix",
+  "questions": [
+    {
+      "id": "hist-am-101",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "american revolution",
+        "founding documents",
+        "presidents"
+      ],
+      "text": "A committee that included John Adams and Benjamin Franklin made edits to this document, most of which was drafted by Thomas Jefferson. Its long list of grievances is aimed at King George the Third. John Hancock signed it first, with a famously large signature. For 10 points, name this document adopted by the Continental Congress on July fourth, seventeen seventy-six, which proclaims that all men are created equal.",
+      "answer": "Declaration of Independence",
+      "accept": [
+        "The Declaration of Independence"
+      ]
+    },
+    {
+      "id": "hist-am-102",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "civil war",
+        "battles",
+        "speeches"
+      ],
+      "text": "On the second day of this battle, Joshua Chamberlain's Twentieth Maine regiment held the Union left flank at Little Round Top. Its final day featured a failed Confederate assault known as Pickett's Charge. George Meade's Union army defeated Robert E. Lee here in July of eighteen sixty-three. For 10 points, name this Pennsylvania battle, the site of a cemetery where Abraham Lincoln later gave a famous short address.",
+      "answer": "Battle of Gettysburg",
+      "accept": [
+        "Gettysburg"
+      ]
+    },
+    {
+      "id": "hist-am-103",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 2,
+      "tags": [
+        "westward expansion",
+        "exploration",
+        "presidents"
+      ],
+      "text": "This group spent the winter of eighteen oh five at Fort Clatsop, near the mouth of the Columbia River. A Shoshone woman who served as an interpreter traveled with it, carrying her infant son. Commissioned by Thomas Jefferson, it was officially called the Corps of Discovery. For 10 points, name this expedition that explored the newly purchased western lands and reached the Pacific Ocean, led by two army officers.",
+      "answer": "Lewis and Clark Expedition",
+      "accept": [
+        "Lewis and Clark",
+        "Corps of Discovery Expedition"
+      ]
+    },
+    {
+      "id": "hist-am-104",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 2,
+      "tags": [
+        "supreme court",
+        "law",
+        "presidents"
+      ],
+      "text": "This case arose after Secretary of State James Madison refused to deliver a commission signed in the last days of John Adams's presidency. In it, part of Section Thirteen of the Judiciary Act of seventeen eighty-nine was ruled unconstitutional. Chief Justice John Marshall's opinion in this eighteen oh three case declared that it is emphatically the province and duty of the judicial department to say what the law is. For 10 points, name this Supreme Court case that established judicial review.",
+      "answer": "Marbury v. Madison",
+      "accept": [
+        "Marbury versus Madison",
+        "Marbury"
+      ]
+    },
+    {
+      "id": "hist-am-105",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "slavery",
+        "civil war",
+        "women in history"
+      ],
+      "text": "During the Civil War, this person helped lead the Combahee River Raid in South Carolina, which freed more than seven hundred enslaved people. Born Araminta Ross in Maryland, this person escaped slavery in eighteen forty-nine. Then this person returned south again and again to guide others to freedom, earning the nickname Moses. For 10 points, name this most famous conductor of the Underground Railroad.",
+      "answer": "Harriet Tubman",
+      "accept": [
+        "Tubman"
+      ]
+    },
+    {
+      "id": "hist-am-106",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "civil rights",
+        "supreme court",
+        "law"
+      ],
+      "text": "Psychologists Kenneth and Mamie Clark's doll experiments were cited in the decision of this case. Thurgood Marshall argued it for the NAACP, and Chief Justice Earl Warren wrote its unanimous opinion. It began when a Topeka, Kansas family challenged school segregation. For 10 points, name this nineteen fifty-four Supreme Court case that overturned Plessy versus Ferguson's doctrine of separate but equal in public schools.",
+      "answer": "Brown v. Board of Education",
+      "accept": [
+        "Brown versus Board of Education",
+        "Brown v. Board",
+        "Brown versus Board of Education of Topeka"
+      ]
+    },
+    {
+      "id": "hist-am-107",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "cold war",
+        "presidents",
+        "cuba"
+      ],
+      "text": "As part of a secret deal ending this event, the United States agreed to remove its Jupiter missiles from Turkey. It began after photographs taken by a U-2 spy plane revealed Soviet launch sites under construction. John F. Kennedy responded with a naval quarantine, and Nikita Khrushchev eventually agreed to withdraw the weapons. For 10 points, name this thirteen-day standoff of October nineteen sixty-two over nuclear missiles on a Caribbean island.",
+      "answer": "Cuban Missile Crisis",
+      "accept": [
+        "October Crisis",
+        "Missile Crisis"
+      ]
+    },
+    {
+      "id": "hist-am-108",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 2,
+      "tags": [
+        "women in history",
+        "protest",
+        "new york"
+      ],
+      "text": "Frederick Douglass spoke in favor of a controversial resolution calling for women's right to vote at this event. Its Declaration of Sentiments was modeled on the Declaration of Independence, stating that all men and women are created equal. It was organized by Elizabeth Cady Stanton and Lucretia Mott. For 10 points, name this eighteen forty-eight gathering in upstate New York, considered the start of the American women's rights movement.",
+      "answer": "Seneca Falls Convention",
+      "accept": [
+        "Seneca Falls"
+      ]
+    },
+    {
+      "id": "hist-am-109",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 2,
+      "tags": [
+        "scandals",
+        "presidents",
+        "oil"
+      ],
+      "text": "This scandal led Albert Fall to become the first former cabinet member sent to prison. Fall had secretly leased federal oil reserves to the businessmen Harry Sinclair and Edward Doheny in exchange for bribes. It was named for a rock formation in Wyoming above one of those naval oil reserves. For 10 points, name this bribery scandal that tarnished the administration of Warren G. Harding in the nineteen twenties.",
+      "answer": "Teapot Dome scandal",
+      "accept": [
+        "Teapot Dome"
+      ]
+    },
+    {
+      "id": "hist-am-110",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 2,
+      "tags": [
+        "founding documents",
+        "constitution",
+        "new york"
+      ],
+      "text": "The tenth of these writings argues that a large republic best controls the dangers of faction, and the fifty-first states that if men were angels, no government would be necessary. They were written by Alexander Hamilton, James Madison, and John Jay under the pen name Publius. For 10 points, name this series of eighty-five essays urging New Yorkers to ratify the United States Constitution.",
+      "answer": "The Federalist Papers",
+      "accept": [
+        "Federalist Papers",
+        "The Federalist",
+        "Federalist essays"
+      ]
+    },
+    {
+      "id": "hist-am-111",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 2,
+      "tags": [
+        "native americans",
+        "presidents",
+        "westward expansion"
+      ],
+      "text": "The Treaty of New Echota, signed by a small faction without the approval of Chief John Ross, was used to justify this event. It went ahead despite the Supreme Court's ruling in Worcester versus Georgia. Thousands died during this forced march, carried out under the Indian Removal Act signed by Andrew Jackson. For 10 points, name this removal of the Cherokee from their southeastern homeland to Indian Territory in the late eighteen thirties.",
+      "answer": "Trail of Tears",
+      "accept": [
+        "Cherokee removal"
+      ]
+    },
+    {
+      "id": "hist-am-112",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 3,
+      "tags": [
+        "westward expansion",
+        "law",
+        "civil war"
+      ],
+      "text": "This law was passed in the same year as the Morrill Land-Grant Act and the Pacific Railway Act, after Southern members had left Congress. Under it, a settler paid a small filing fee, then had to live on and farm the land for five years to gain full title. For 10 points, name this eighteen sixty-two law signed by Abraham Lincoln that offered one hundred sixty acres of western public land to settlers.",
+      "answer": "Homestead Act",
+      "accept": [
+        "Homestead Act of 1862"
+      ]
+    },
+    {
+      "id": "hist-am-113",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 3,
+      "tags": [
+        "labor",
+        "strikes",
+        "presidents"
+      ],
+      "text": "In a case arising from this event, the Supreme Court upheld a federal injunction against its leader. It began when a company cut wages in its company town near Chicago but did not lower rents. Eugene Debs's American Railway Union then refused to handle trains carrying the company's sleeping cars, and Grover Cleveland sent federal troops to break it. For 10 points, name this eighteen ninety-four railroad labor action.",
+      "answer": "Pullman Strike",
+      "accept": [
+        "Pullman boycott"
+      ]
+    },
+    {
+      "id": "hist-eu-101",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 1,
+      "tags": [
+        "england",
+        "medieval",
+        "norman conquest",
+        "battles"
+      ],
+      "text": "Just days before this battle, the losing king had defeated Harald Hardrada at Stamford Bridge. According to tradition, that king was killed by an arrow in the eye, a scene often linked to the Bayeux Tapestry. In this battle, William, Duke of Normandy, defeated Harold Godwinson. For 10 points, name this battle of ten sixty-six that began the Norman Conquest of England.",
+      "answer": "Battle of Hastings",
+      "accept": [
+        "Hastings"
+      ]
+    },
+    {
+      "id": "hist-eu-102",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 3,
+      "tags": [
+        "thirty years war",
+        "treaties",
+        "germany"
+      ],
+      "text": "Negotiations for this settlement were held in the Westphalian cities of Münster and Osnabrück. It also ended the Eighty Years' War and formally recognized the independence of the Dutch Republic and the Swiss Confederation. It is often cited as the origin of the modern idea of state sovereignty. For 10 points, name this group of sixteen forty-eight treaties that ended the Thirty Years' War.",
+      "answer": "Peace of Westphalia",
+      "accept": [
+        "Treaty of Westphalia",
+        "Treaties of Westphalia",
+        "Westphalian peace"
+      ]
+    },
+    {
+      "id": "hist-eu-103",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 1,
+      "tags": [
+        "germany",
+        "unification",
+        "prussia"
+      ],
+      "text": "This statesman edited the Ems Dispatch to provoke France into war, and later created one of the first systems of state health and accident insurance. He declared that the great questions of the day would be decided not by speeches but by blood and iron. Wilhelm the Second dismissed him in eighteen ninety. For 10 points, name this Iron Chancellor of Prussia who unified Germany in eighteen seventy-one.",
+      "answer": "Otto von Bismarck",
+      "accept": [
+        "Bismarck"
+      ]
+    },
+    {
+      "id": "hist-eu-104",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 2,
+      "tags": [
+        "napoleon",
+        "austria",
+        "treaties",
+        "diplomacy"
+      ],
+      "text": "Talleyrand skillfully represented the defeated side at this gathering, and Lord Castlereagh represented Britain. Its work was interrupted by a ruler's escape from Elba and return to power for the Hundred Days. It was hosted by the Austrian foreign minister Klemens von Metternich, and it sought a balance of power. For 10 points, name this eighteen fourteen to eighteen fifteen meeting of diplomats that redrew the map of Europe after Napoleon's defeat.",
+      "answer": "Congress of Vienna",
+      "accept": [
+        "Vienna Congress"
+      ]
+    },
+    {
+      "id": "hist-eu-105",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 1,
+      "tags": [
+        "medieval",
+        "disease",
+        "italy"
+      ],
+      "text": "Giovanni Boccaccio's Decameron is framed by young people fleeing this event in Florence. It reached Europe in thirteen forty-seven on ships arriving in Sicily, and groups of flagellants whipped themselves in response to it. Caused by the bacterium Yersinia pestis and spread by fleas on rats, it killed about a third of Europe's population. For 10 points, name this fourteenth-century pandemic.",
+      "answer": "Black Death",
+      "accept": [
+        "bubonic plague",
+        "the plague",
+        "Great Mortality",
+        "Black Plague",
+        "pestilence"
+      ]
+    },
+    {
+      "id": "hist-eu-106",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 1,
+      "tags": [
+        "england",
+        "spain",
+        "elizabeth i",
+        "wars"
+      ],
+      "text": "English fireships scattered this force off Gravelines, and storms wrecked many of its ships as it sailed home around Scotland and Ireland. It was commanded by the Duke of Medina Sidonia. As England braced for invasion, Elizabeth the First told her troops at Tilbury that she had the heart and stomach of a king. For 10 points, name this fleet sent by Philip the Second of Spain to invade England in fifteen eighty-eight.",
+      "answer": "Spanish Armada",
+      "accept": [
+        "Armada",
+        "Invincible Armada"
+      ]
+    },
+    {
+      "id": "hist-eu-107",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 2,
+      "tags": [
+        "england",
+        "revolutions",
+        "law"
+      ],
+      "text": "This event was triggered in part by the birth of a Catholic heir, James Francis Edward Stuart. A group of nobles called the Immortal Seven invited a Dutch prince to invade. It ended with the passage of the English Bill of Rights and the joint rule of William the Third and Mary the Second. For 10 points, name this nearly bloodless sixteen eighty-eight overthrow of King James the Second.",
+      "answer": "Glorious Revolution",
+      "accept": [
+        "Revolution of 1688",
+        "Bloodless Revolution"
+      ]
+    },
+    {
+      "id": "hist-eu-108",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 2,
+      "tags": [
+        "russia",
+        "emperors",
+        "modernization"
+      ],
+      "text": "This ruler traveled through Western Europe in the Grand Embassy, working incognito in a Dutch shipyard. He created the Table of Ranks and imposed a tax on beards. He defeated Charles the Twelfth of Sweden at the Battle of Poltava during the Great Northern War. For 10 points, name this Russian tsar who westernized his country and founded a city on the Baltic Sea in seventeen oh three that became his new capital.",
+      "answer": "Peter the Great",
+      "accept": [
+        "Peter the First",
+        "Peter I"
+      ]
+    },
+    {
+      "id": "hist-eu-109",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 2,
+      "tags": [
+        "medieval",
+        "emperors",
+        "france",
+        "germany"
+      ],
+      "text": "This ruler's biography was written by his courtier Einhard, and his rear guard was ambushed at Roncevaux Pass, an event retold in the Song of Roland. Alcuin of York led a revival of learning at his court in Aachen. For 10 points, name this king of the Franks who was crowned emperor by Pope Leo the Third on Christmas Day in the year eight hundred.",
+      "answer": "Charlemagne",
+      "accept": [
+        "Charles the Great"
+      ]
+    },
+    {
+      "id": "hist-eu-110",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 1,
+      "tags": [
+        "world war i",
+        "treaties",
+        "france",
+        "germany"
+      ],
+      "text": "Article two thirty-one of this document, the so-called war guilt clause, required one country to accept responsibility for the war. The United States Senate never ratified it. It was negotiated by the Big Four, including Woodrow Wilson, David Lloyd George, and Georges Clemenceau. For 10 points, name this nineteen nineteen peace treaty signed in the Hall of Mirrors that imposed reparations on Germany after World War One.",
+      "answer": "Treaty of Versailles",
+      "accept": [
+        "Versailles Treaty",
+        "Versailles"
+      ]
+    },
+    {
+      "id": "hist-eu-111",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 2,
+      "tags": [
+        "russia",
+        "communism",
+        "revolutions"
+      ],
+      "text": "A blank shot from the cruiser Aurora is said to have signaled the start of this event. Although named for one month, by the modern Gregorian calendar it took place in November. During it, forces of the Military Revolutionary Committee stormed the Winter Palace in Petrograd and overthrew Alexander Kerensky's Provisional Government. For 10 points, name this nineteen seventeen seizure of power by Lenin's Bolsheviks.",
+      "answer": "October Revolution",
+      "accept": [
+        "Bolshevik Revolution",
+        "Red October",
+        "Great October Socialist Revolution"
+      ]
+    },
+    {
+      "id": "hist-eu-112",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 3,
+      "tags": [
+        "france",
+        "reformation",
+        "christianity",
+        "law"
+      ],
+      "text": "Louis the Fourteenth revoked this decree with the Edict of Fontainebleau in sixteen eighty-five, causing many to flee France. It allowed one group to keep certain fortified towns, such as La Rochelle. It was issued in fifteen ninety-eight by Henry the Fourth, a former Protestant who had converted to Catholicism. For 10 points, name this edict that granted religious toleration to the Huguenots and ended the French Wars of Religion.",
+      "answer": "Edict of Nantes",
+      "accept": [
+        "Nantes"
+      ]
+    },
+    {
+      "id": "hist-eu-113",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 3,
+      "tags": [
+        "reformation",
+        "christianity",
+        "italy"
+      ],
+      "text": "This body declared the Latin Vulgate the authoritative text of the Bible and ordered the founding of seminaries to train priests. It reaffirmed the seven sacraments and the doctrine of transubstantiation. Convened by Pope Paul the Third, it met in three periods between fifteen forty-five and fifteen sixty-three in a city in northern Italy. For 10 points, name this church council at the heart of the Counter-Reformation.",
+      "answer": "Council of Trent",
+      "accept": [
+        "Trent"
+      ]
+    },
+    {
+      "id": "hist-world-101",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 1,
+      "tags": [
+        "india",
+        "protest",
+        "independence movements"
+      ],
+      "text": "As a young lawyer, this man developed his methods while fighting discrimination against Indians in South Africa. He called his philosophy of nonviolent resistance satyagraha. In nineteen thirty, he led a march to the sea at Dandi to protest the British tax on salt. For 10 points, name this leader of the Indian independence movement, assassinated in nineteen forty-eight, often called Mahatma.",
+      "answer": "Mohandas Gandhi",
+      "accept": [
+        "Gandhi",
+        "Mahatma Gandhi",
+        "Mohandas Karamchand Gandhi"
+      ]
+    },
+    {
+      "id": "hist-world-102",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 1,
+      "tags": [
+        "south africa",
+        "apartheid",
+        "nobel laureates"
+      ],
+      "text": "At the Rivonia Trial, this man said that a free society was an ideal for which he was prepared to die. He then spent eighteen years of his imprisonment on Robben Island. Released in nineteen ninety, he shared the Nobel Peace Prize with F. W. de Klerk. For 10 points, name this leader of the African National Congress who in nineteen ninety-four became South Africa's first Black president.",
+      "answer": "Nelson Mandela",
+      "accept": [
+        "Mandela",
+        "Madiba"
+      ]
+    },
+    {
+      "id": "hist-world-103",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 2,
+      "tags": [
+        "china",
+        "england",
+        "treaties",
+        "wars"
+      ],
+      "text": "This war began after the official Lin Zexu confiscated and destroyed a huge amount of a drug held by British merchants near Canton. It ended with the Treaty of Nanjing, which opened five treaty ports to foreign trade and ceded the island of Hong Kong to Britain. For 10 points, name this eighteen thirty-nine to eighteen forty-two conflict between Britain and Qing China, fought over the drug trade.",
+      "answer": "First Opium War",
+      "accept": [
+        "Opium War",
+        "First Anglo-Chinese War",
+        "Anglo-Chinese War"
+      ]
+    },
+    {
+      "id": "hist-world-104",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 2,
+      "tags": [
+        "napoleon",
+        "france",
+        "latin america",
+        "slavery"
+      ],
+      "text": "A Vodou ceremony at Bois Caïman is traditionally said to have started this event in seventeen ninety-one. Napoleon sent an expedition under Charles Leclerc to crush it, and its early leader Toussaint Louverture died in a French prison. In eighteen oh four, Jean-Jacques Dessalines declared independence. For 10 points, name this revolution in Saint-Domingue that created the first nation founded by formerly enslaved people.",
+      "answer": "Haitian Revolution",
+      "accept": [
+        "Haitian War of Independence"
+      ]
+    },
+    {
+      "id": "hist-world-105",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 1,
+      "tags": [
+        "latin america",
+        "independence movements",
+        "spain"
+      ],
+      "text": "While in exile, this man wrote the Jamaica Letter, and in eighteen nineteen he led an army across the Andes to win the Battle of Boyacá. He became the first president of Gran Colombia, and the country of Bolivia is named after him. For 10 points, name this Venezuelan general, known as the Liberator, who led much of South America to independence from Spain.",
+      "answer": "Simón Bolívar",
+      "accept": [
+        "Bolívar",
+        "Bolivar",
+        "Simon Bolivar"
+      ]
+    },
+    {
+      "id": "hist-world-106",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 3,
+      "tags": [
+        "china",
+        "rebellions",
+        "christianity"
+      ],
+      "text": "Charles Gordon's Ever Victorious Army and Zeng Guofan's Xiang Army helped defeat this movement. Its leader claimed to be the younger brother of Jesus after a series of visions, and he founded a Heavenly Kingdom with its capital at Nanjing. For 10 points, name this enormously deadly rebellion against the Qing dynasty, led by Hong Xiuquan from eighteen fifty to eighteen sixty-four.",
+      "answer": "Taiping Rebellion",
+      "accept": [
+        "Taiping Civil War",
+        "Taiping Heavenly Kingdom",
+        "Taiping"
+      ]
+    },
+    {
+      "id": "hist-world-107",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 2,
+      "tags": [
+        "africa",
+        "mali",
+        "islam",
+        "emperors"
+      ],
+      "text": "The architect Abu Ishaq al-Sahili is said to have designed the Djinguereber Mosque in Timbuktu for this ruler. The Catalan Atlas shows him seated on a throne holding a gold nugget. During his pilgrimage to Mecca in thirteen twenty-four, he gave away so much gold in Cairo that its value there fell for years. For 10 points, name this fabulously wealthy emperor of Mali.",
+      "answer": "Mansa Musa",
+      "accept": [
+        "Musa",
+        "Musa the First",
+        "Musa I"
+      ]
+    },
+    {
+      "id": "hist-world-108",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 1,
+      "tags": [
+        "china",
+        "communism",
+        "cold war"
+      ],
+      "text": "This leader's sayings were collected in a book commonly known as the Little Red Book. He launched the Great Leap Forward, which caused a catastrophic famine, and later the Cultural Revolution. After leading the Long March, he proclaimed the founding of the People's Republic in nineteen forty-nine. For 10 points, name this Chinese Communist leader.",
+      "answer": "Mao Zedong",
+      "accept": [
+        "Mao",
+        "Mao Tse-tung",
+        "Chairman Mao"
+      ]
+    },
+    {
+      "id": "hist-world-109",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 2,
+      "tags": [
+        "byzantine empire",
+        "ottoman empire",
+        "turkey",
+        "conquest"
+      ],
+      "text": "During this event, ships were dragged overland on greased logs into the Golden Horn, and a Hungarian engineer named Orban built giant cannons for the attackers. The last emperor, Constantine the Eleventh, died defending its walls. For 10 points, name this fourteen fifty-three event in which Mehmed the Second captured the Byzantine capital, ending the Eastern Roman Empire.",
+      "answer": "Fall of Constantinople",
+      "accept": [
+        "Conquest of Constantinople",
+        "Siege of Constantinople",
+        "Capture of Constantinople"
+      ]
+    },
+    {
+      "id": "hist-world-110",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 1,
+      "tags": [
+        "spain",
+        "mexico",
+        "aztecs",
+        "conquest"
+      ],
+      "text": "This man's Indigenous interpreter and advisor was known as La Malinche. His forces suffered heavy losses fleeing a city on the Noche Triste, or Sad Night. After landing on the coast near Veracruz, he scuttled his ships so his men could not turn back, and he took the ruler Moctezuma hostage. For 10 points, name this Spanish conquistador who conquered the Aztec Empire.",
+      "answer": "Hernán Cortés",
+      "accept": [
+        "Cortés",
+        "Cortes",
+        "Hernan Cortes",
+        "Hernando Cortés"
+      ]
+    },
+    {
+      "id": "hist-world-111",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 3,
+      "tags": [
+        "japan",
+        "shoguns",
+        "battles"
+      ],
+      "text": "This man finally destroyed the family of his former overlord Toyotomi Hideyoshi at the Siege of Osaka. Earlier, he had won the decisive Battle of Sekigahara in sixteen hundred. He took the title of shogun in sixteen oh three and made Edo his capital. For 10 points, name this Japanese leader whose family's shogunate ruled for over two and a half centuries, until the Meiji Restoration.",
+      "answer": "Tokugawa Ieyasu",
+      "accept": [
+        "Ieyasu",
+        "Tokugawa"
+      ]
+    },
+    {
+      "id": "hist-world-112",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 3,
+      "tags": [
+        "india",
+        "british empire",
+        "battles"
+      ],
+      "text": "The victor in this battle had secretly arranged for the commander Mir Jafar to hold back his troops, then installed him as the new ruler. It was fought in seventeen fifty-seven, the year after the Black Hole of Calcutta incident. For 10 points, name this battle in which Robert Clive led East India Company forces to defeat Siraj ud-Daulah, the Nawab of Bengal, beginning British dominance in India.",
+      "answer": "Battle of Plassey",
+      "accept": [
+        "Plassey",
+        "Palashi"
+      ]
+    },
+    {
+      "id": "hist-world-113",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 2,
+      "tags": [
+        "africa",
+        "colonialism",
+        "germany",
+        "diplomacy"
+      ],
+      "text": "At this gathering, Leopold the Second of Belgium won recognition of the Congo Free State, which he effectively ruled as a personal possession. No Africans were invited to it, though it set rules for claiming African territory. Hosted by Otto von Bismarck, it met from eighteen eighty-four to eighteen eighty-five. For 10 points, name this conference in the German capital, often linked to the Scramble for Africa.",
+      "answer": "Berlin Conference",
+      "accept": [
+        "Congo Conference",
+        "Berlin West Africa Conference"
+      ]
+    },
+    {
+      "id": "hist-anc-101",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 1,
+      "tags": [
+        "ancient rome",
+        "wars",
+        "assassinations"
+      ],
+      "text": "This man defeated Vercingetorix at the siege of Alesia and described his campaigns in his Commentaries. After a quick victory at Zela, he reported, I came, I saw, I conquered. He crossed the Rubicon River with his army in forty-nine BC, starting a civil war. For 10 points, name this Roman dictator who was stabbed to death by senators on the Ides of March.",
+      "answer": "Julius Caesar",
+      "accept": [
+        "Caesar",
+        "Gaius Julius Caesar"
+      ]
+    },
+    {
+      "id": "hist-anc-102",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 1,
+      "tags": [
+        "ancient greece",
+        "conquest",
+        "persia"
+      ],
+      "text": "This ruler's horse was named Bucephalus, and he reportedly cut the Gordian Knot with his sword. He defeated Darius the Third at Issus and Gaugamela, and founded a famous city in Egypt named after himself. For 10 points, name this king of Macedon, once tutored by Aristotle, who built an empire stretching to India before dying in Babylon in three twenty-three BC.",
+      "answer": "Alexander the Great",
+      "accept": [
+        "Alexander",
+        "Alexander the Third of Macedon",
+        "Alexander III"
+      ]
+    },
+    {
+      "id": "hist-anc-103",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 2,
+      "tags": [
+        "mesopotamia",
+        "law",
+        "babylon"
+      ],
+      "text": "A stone stele containing this ruler's most famous work was found at Susa at the start of the twentieth century and is now in the Louvre. At the top of that stele, he receives authority from the sun god Shamash. His laws include the principle of an eye for an eye. For 10 points, name this king of Babylon, known for one of the earliest written law codes.",
+      "answer": "Hammurabi",
+      "accept": [
+        "Hammurapi"
+      ]
+    },
+    {
+      "id": "hist-anc-104",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 2,
+      "tags": [
+        "ancient greece",
+        "persia",
+        "battles"
+      ],
+      "text": "Before this battle, the runner Pheidippides was sent to Sparta to ask for help, but the Spartans delayed for a religious festival. The Athenian general Miltiades strengthened his wings and let the Persian center push forward before closing in. For 10 points, name this battle of four ninety BC, in which Athens and Plataea defeated a Persian invasion, a victory that inspired a modern long-distance race.",
+      "answer": "Battle of Marathon",
+      "accept": [
+        "Marathon"
+      ]
+    },
+    {
+      "id": "hist-anc-105",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 1,
+      "tags": [
+        "ancient rome",
+        "carthage",
+        "wars"
+      ],
+      "text": "This general was finally defeated by Scipio Africanus at the Battle of Zama. At Cannae, he used a double envelopment to destroy a much larger Roman army in two sixteen BC. For 10 points, name this Carthaginian general of the Second Punic War, famous for crossing the Alps into Italy with war elephants.",
+      "answer": "Hannibal",
+      "accept": [
+        "Hannibal Barca"
+      ]
+    },
+    {
+      "id": "hist-anc-106",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 2,
+      "tags": [
+        "ancient greece",
+        "democracy",
+        "athens"
+      ],
+      "text": "Thucydides records this man's Funeral Oration praising the city's democracy. He died in a plague early in the Peloponnesian War. He promoted the building program on the Acropolis that produced the Parthenon. For 10 points, name this statesman who led Athens during its golden age in the fifth century BC.",
+      "answer": "Pericles",
+      "accept": []
+    },
+    {
+      "id": "hist-anc-107",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 1,
+      "tags": [
+        "egypt",
+        "napoleon",
+        "writing"
+      ],
+      "text": "This object carries a decree issued on behalf of the young king Ptolemy the Fifth. French soldiers found it in seventeen ninety-nine during Napoleon's campaign in Egypt, but it ended up in the British Museum. Its text appears in hieroglyphic, Demotic, and ancient Greek. For 10 points, name this inscribed slab that helped Jean-François Champollion decipher Egyptian hieroglyphs.",
+      "answer": "Rosetta Stone",
+      "accept": [
+        "Rosetta"
+      ]
+    },
+    {
+      "id": "hist-anc-108",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 2,
+      "tags": [
+        "china",
+        "emperors",
+        "dynasties"
+      ],
+      "text": "Farmers digging a well near Xi'an in nineteen seventy-four discovered thousands of life-sized soldiers guarding this ruler's tomb. He standardized weights, measures, and writing, and he ordered the burning of many books. He survived an assassination attempt by Jing Ke, who hid a dagger inside a map. For 10 points, name this ruler who unified China in two twenty-one BC and became its first emperor.",
+      "answer": "Qin Shi Huang",
+      "accept": [
+        "Qin Shi Huangdi",
+        "Shi Huangdi",
+        "Ying Zheng"
+      ]
+    },
+    {
+      "id": "hist-anc-109",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 2,
+      "tags": [
+        "india",
+        "buddhism",
+        "emperors"
+      ],
+      "text": "The Lion Capital this ruler erected at Sarnath is now the national emblem of India. He was the grandson of Chandragupta Maurya. Horrified by the bloodshed of his conquest of Kalinga, he converted to Buddhism and spread its ideas through edicts carved on rocks and pillars. For 10 points, name this third-century BC Mauryan emperor.",
+      "answer": "Ashoka",
+      "accept": [
+        "Asoka",
+        "Ashoka the Great"
+      ]
+    },
+    {
+      "id": "hist-anc-110",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 1,
+      "tags": [
+        "ancient rome",
+        "emperors"
+      ],
+      "text": "This man was born Gaius Octavius and became the adopted heir of his great-uncle. He defeated Mark Antony and Cleopatra at the naval Battle of Actium in thirty-one BC. A month of the year is named after him. For 10 points, name this man who became the first Roman emperor.",
+      "answer": "Augustus",
+      "accept": [
+        "Octavian",
+        "Caesar Augustus"
+      ]
+    },
+    {
+      "id": "hist-anc-111",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 2,
+      "tags": [
+        "ancient greece",
+        "persia",
+        "sparta",
+        "battles"
+      ],
+      "text": "A local man named Ephialtes betrayed the defenders of this battle by revealing a mountain path. The defending force included about seven hundred Thespians alongside a famous small Spartan contingent. For 10 points, name this battle of four eighty BC in which King Leonidas and three hundred Spartans held a narrow pass against the army of Xerxes.",
+      "answer": "Battle of Thermopylae",
+      "accept": [
+        "Thermopylae"
+      ]
+    },
+    {
+      "id": "hist-anc-112",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 3,
+      "tags": [
+        "persia",
+        "emperors",
+        "judaism"
+      ],
+      "text": "This ruler's tomb still stands at Pasargadae. He defeated Croesus of Lydia, and after he captured Babylon in five thirty-nine BC, he allowed the Jews to return from exile and rebuild their Temple. A clay cylinder records his conquest of Babylon. For 10 points, name this founder of the Achaemenid Persian Empire.",
+      "answer": "Cyrus the Great",
+      "accept": [
+        "Cyrus",
+        "Cyrus the Second",
+        "Cyrus II"
+      ]
+    },
+    {
+      "id": "hist-anc-113",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 3,
+      "tags": [
+        "ancient rome",
+        "reform",
+        "democracy"
+      ],
+      "text": "This man had a fellow tribune, Marcus Octavius, removed from office after Octavius vetoed his proposal. He was clubbed to death by senators led by Scipio Nasica in one thirty-three BC. His younger brother Gaius later took up his cause. For 10 points, name this Roman tribune, a son of Cornelia, who proposed redistributing public land to poor citizens.",
+      "answer": "Tiberius Gracchus",
+      "accept": [
+        "Tiberius Sempronius Gracchus"
+      ]
+    }
+  ]
+}
