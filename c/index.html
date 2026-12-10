@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quiz Whiz challenge</title>
+<meta property="og:title" content="Quiz Whiz challenge">
+<meta property="og:description" content="A friend dares you to answer a quiz bowl question. Buzz in as early as you can.">
+<style>
+  :root { color-scheme: dark; --yellow: #ffcc4d; --dim: rgba(255,255,255,.6); }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    font: 17px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #fff;
+    background: linear-gradient(#3d3a8c, #0d0d1f 70%) fixed;
+    display: flex; justify-content: center;
+    padding: max(20px, env(safe-area-inset-top)) 20px max(24px, env(safe-area-inset-bottom));
+  }
+  main { width: 100%; max-width: 560px; display: flex; flex-direction: column; gap: 18px; }
+  header { display: flex; align-items: center; gap: 10px; font-weight: 900; font-size: 18px; }
+  header .logo { width: 30px; height: 30px; border-radius: 8px; background: #5b59d9; display: grid; place-items: center; font-size: 16px; }
+  .meta { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+  .meta .cat { font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+  .meta .sub { color: var(--dim); }
+  .dots { margin-left: auto; display: flex; gap: 4px; }
+  .dots i { width: 7px; height: 7px; border-radius: 50%; background: rgba(255,255,255,.2); }
+  .dots i.on { background: #fff; }
+  .dare { color: var(--yellow); font-weight: 700; }
+  #text { font: 23px/1.5 "New York", Georgia, serif; min-height: 8em; cursor: pointer; user-select: none; -webkit-user-select: none; }
+  #text .unread { color: transparent; }
+  #text .after { color: rgba(255,255,255,.4); }
+  button, .button {
+    font: inherit; font-weight: 700; border: 0; border-radius: 14px; padding: 14px 18px;
+    cursor: pointer; text-decoration: none; text-align: center; display: block; width: 100%;
+  }
+  .primary { background: #fff; color: #111; }
+  .buzz { background: var(--yellow); color: #111; font-size: 20px; padding: 18px; }
+  .ghost { background: rgba(255,255,255,.14); color: #fff; }
+  .row { display: flex; gap: 10px; }
+  .row > * { flex: 1; }
+  input {
+    font: inherit; width: 100%; padding: 14px; border-radius: 12px; border: 0;
+    background: rgba(255,255,255,.95); color: #111;
+  }
+  .bar { height: 6px; border-radius: 3px; background: rgba(255,255,255,.15); overflow: hidden; }
+  .bar div { height: 100%; background: var(--yellow); width: 100%; transition: width .1s linear; }
+  .result h2 { margin: 0 0 6px; font-size: 26px; }
+  .result.ok h2 { color: #34c759; }
+  .result.no h2 { color: #ff453a; }
+  .label { font-size: 11px; font-weight: 800; letter-spacing: .12em; color: var(--dim); }
+  .answer { font-size: 20px; font-weight: 700; }
+  .small { font-size: 14px; color: var(--dim); }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <header><span class="logo">Q?</span> Quiz Whiz challenge</header>
+
+  <p id="status" class="small">Loading the question…</p>
+
+  <section id="game" class="hidden">
+    <div class="meta">
+      <span class="cat" id="cat"></span><span class="sub" id="sub"></span>
+      <span class="dots" id="dots"></span>
+    </div>
+    <p class="dare" id="dare"></p>
+    <div id="text" aria-live="polite"></div>
+  </section>
+
+  <section id="start" class="hidden">
+    <button class="primary" id="startBtn">Start: read it to me</button>
+    <p class="small">Like a real quiz bowl match: the question is read aloud. Buzz the moment you know the answer — the earlier, the better.</p>
+  </section>
+
+  <section id="buzzing" class="hidden">
+    <div class="bar hidden" id="bar"><div id="barFill"></div></div>
+    <button class="buzz" id="buzzBtn">Buzz</button>
+  </section>
+
+  <section id="answering" class="hidden">
+    <form id="answerForm" class="row">
+      <input id="answerInput" placeholder="Your answer" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <button class="primary" style="flex:0 0 auto;width:auto">Submit</button>
+    </form>
+  </section>
+
+  <section id="result" class="result hidden">
+    <h2 id="verdict"></h2>
+    <div class="label">ANSWER</div>
+    <div class="answer" id="answer"></div>
+    <p class="small" id="said"></p>
+    <p class="dare" id="versus"></p>
+  </section>
+
+  <section id="appLinks" class="hidden">
+    <a class="button ghost" id="openApp">Open in Quiz Whiz</a>
+    <p class="small">With the app you answer out loud, and it learns your weak categories.</p>
+  </section>
+</main>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const params = new URLSearchParams(location.search);
+  const qid = params.get("q");
+  const friend = params.has("s") ? Math.max(0, Math.min(100, Number(params.get("s")))) : null;
+  const BUZZ_WINDOW = 5;
+  let question, revealed = 0, buzzAt = null, phase = "loading", timer = null, clock = null;
+
+  const show = (...ids) => ["start", "buzzing", "answering", "result"].forEach(s => $(s).classList.toggle("hidden", !ids.includes(s)));
+
+  async function load() {
+    if (!qid) throw new Error("This link has no question in it.");
+    const base = new URL("../", location.href);
+    const manifest = await (await fetch(new URL("manifest.json", base), { cache: "no-cache" })).json();
+    for (const p of manifest.packs) {
+      const pack = await (await fetch(new URL(p.url, base), { cache: "no-cache" })).json();
+      const found = pack.questions.find(q => q.id === qid);
+      if (found) return found;
+    }
+    throw new Error("That question isn't in Quiz Whiz anymore.");
+  }
+
+  function render() {
+    const t = question.text;
+    const head = t.slice(0, revealed);
+    const tail = t.slice(revealed);
+    const cls = phase === "done" ? "after" : "unread";
+    $("text").innerHTML = "";
+    $("text").append(document.createTextNode(head));
+    const span = document.createElement("span");
+    span.className = cls;
+    span.textContent = tail;
+    $("text").append(span);
+  }
+
+  // Read aloud with the browser's voice; reveal words as they're spoken. If the browser
+  // reports no word progress, reveal at a moderator's pace (~15 characters a second).
+  function startReading() {
+    phase = "reading";
+    revealed = 0;
+    show("buzzing");
+    $("bar").classList.add("hidden");
+    let lastProgress = Date.now(), estimate = 0;
+    const synth = window.speechSynthesis;
+    if (synth) {
+      synth.cancel();
+      const u = new SpeechSynthesisUtterance(question.text);
+      u.rate = 1.05;
+      u.onboundary = e => {
+        if (phase !== "reading") return;
+        lastProgress = Date.now();
+        const end = question.text.indexOf(" ", e.charIndex);
+        revealed = Math.max(revealed, end < 0 ? question.text.length : end);
+        render();
+      };
+      u.onend = () => { if (phase === "reading") readingDone(); };
+      synth.speak(u);
+    }
+    clock = setInterval(() => {
+      if (phase !== "reading") return clearInterval(clock);
+      estimate += 1.5;
+      if (Date.now() - lastProgress > 1500) {
+        revealed = Math.min(question.text.length, Math.max(revealed, Math.floor(estimate)));
+        render();
+        if (revealed >= question.text.length) { synth && synth.cancel(); readingDone(); }
+      } else {
+        estimate = revealed;
+      }
+    }, 100);
+  }
+
+  function readingDone() {
+    clearInterval(clock);
+    phase = "waiting";
+    revealed = question.text.length;
+    render();
+    $("bar").classList.remove("hidden");
+    const end = Date.now() + BUZZ_WINDOW * 1000;
+    timer = setInterval(() => {
+      const left = Math.max(0, end - Date.now());
+      $("barFill").style.width = (left / (BUZZ_WINDOW * 10)) + "%";
+      if (left === 0) { clearInterval(timer); finish("", true); }
+    }, 100);
+  }
+
+  function buzz() {
+    if (phase !== "reading" && phase !== "waiting") return;
+    buzzAt = phase === "waiting" ? question.text.length : revealed;
+    phase = "answering";
+    clearInterval(clock); clearInterval(timer);
+    window.speechSynthesis && window.speechSynthesis.cancel();
+    render();
+    show("answering");
+    $("answerInput").focus();
+  }
+
+  function finish(response, timedOut) {
+    phase = "done";
+    clearInterval(clock); clearInterval(timer);
+    const correct = !timedOut && isCorrect(response, [question.answer, ...(question.accept || [])]);
+    render();
+    show("result");
+    $("result").className = "result " + (correct ? "ok" : "no");
+    $("verdict").textContent = correct ? "Correct!" : timedOut ? "Time!" : "Not quite";
+    $("answer").textContent = question.answer;
+    $("said").textContent = response ? `You said “${response}”` : "";
+    const mine = buzzAt == null ? null : Math.round(100 * buzzAt / question.text.length);
+    let v;
+    if (friend == null) v = correct ? "It stumped your friend, and you got it!" : "It stumped your friend too.";
+    else if (!correct) v = `Your friend got it after ${friend}% of the question.`;
+    else if (mine < friend) v = `You beat your friend: ${mine}% vs ${friend}% of the question heard.`;
+    else if (mine === friend) v = `A tie with your friend, both at ${mine}%.`;
+    else v = `Your friend was faster: ${friend}% vs your ${mine}%.`;
+    $("versus").textContent = v;
+    if (window.speechSynthesis) {
+      window.speechSynthesis.speak(new SpeechSynthesisUtterance(correct ? "Correct." : `The answer is ${question.answer}.`));
+    }
+  }
+
+  // Same fuzzy matching as the app: any run of words in the response may match an
+  // acceptable answer, allowing small misspellings in longer words.
+  function tokens(s) {
+    return s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
+      .replace(/&/g, " and ").replace(/[^\p{L}\p{N}]+/gu, " ").trim().split(" ").filter(Boolean);
+  }
+  function lev(a, b) {
+    let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+    for (let i = 1; i <= a.length; i++) {
+      const cur = [i];
+      for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      prev = cur;
+    }
+    return prev[b.length];
+  }
+  function similar(a, b) {
+    if (a === b) return true;
+    if (Math.min(a.length, b.length) < 5) return false;
+    const n = Math.max(a.length, b.length);
+    return 1 - lev(a, b) / n >= (n >= 8 ? 0.75 : 0.8);
+  }
+  function isCorrect(response, acceptable) {
+    const said = tokens(response);
+    if (!said.length) return false;
+    return acceptable.some(ans => {
+      const target = tokens(ans);
+      while (target.length > 1 && ["the", "a", "an"].includes(target[0])) target.shift();
+      if (!target.length) return false;
+      const joined = target.join(""), k = target.length;
+      for (const size of new Set([k - 1, k, k + 1])) {
+        if (size < 1 || size > said.length) continue;
+        for (let s = 0; s + size <= said.length; s++) if (similar(said.slice(s, s + size).join(""), joined)) return true;
+      }
+      return false;
+    });
+  }
+
+  $("startBtn").onclick = startReading;
+  $("buzzBtn").onclick = buzz;
+  $("text").onclick = buzz;
+  $("answerForm").onsubmit = e => { e.preventDefault(); finish($("answerInput").value.trim(), false); };
+
+  load().then(q => {
+    question = q;
+    phase = "ready";
+    $("status").classList.add("hidden");
+    $("game").classList.remove("hidden");
+    $("cat").textContent = q.category;
+    $("sub").textContent = q.subcategory;
+    $("dots").innerHTML = [1, 2, 3].map(l => `<i class="${l <= (q.difficulty || 2) ? "on" : ""}"></i>`).join("");
+    $("dare").textContent = friend == null
+      ? "This one stumped your friend. Can you get it?"
+      : `Your friend got this after hearing ${friend}% of it. Can you buzz in sooner?`;
+    render();
+    show("start");
+    const appURL = `quizwhiz://q/${encodeURIComponent(q.id)}` + (friend == null ? "" : `?s=${friend}`);
+    $("openApp").href = appURL;
+    $("appLinks").classList.remove("hidden");
+  }).catch(err => {
+    $("status").textContent = err.message || "Couldn't load the question.";
+  });
+})();
+</script>
+</body>
+</html>
