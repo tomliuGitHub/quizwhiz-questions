@@ -1,0 +1,626 @@
+{
+  "id": "science-2",
+  "version": 1,
+  "title": "Science: Tournament Topics",
+  "questions": [
+    {
+      "id": "sci-phys-201",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 1,
+      "tags": [
+        "mechanics",
+        "forces"
+      ],
+      "text": "Amontons's laws say this force does not depend on the apparent area of contact between two surfaces. Lubricants and Teflon coatings are used to reduce it. Its coefficient is usually larger in its static form than in its kinetic form. For 10 points, name this force that resists one surface sliding over another.",
+      "answer": "Friction",
+      "accept": [
+        "frictional force"
+      ]
+    },
+    {
+      "id": "sci-phys-202",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 1,
+      "tags": [
+        "forces",
+        "relativity",
+        "astronomy"
+      ],
+      "text": "In 2015, the LIGO detectors picked up ripples in this force's field from two merging black holes. Henry Cavendish measured its strength using a torsion balance. Newton described it with an inverse-square law, and Einstein explained it as the curving of spacetime. For 10 points, name this force that keeps the Moon in orbit around Earth.",
+      "answer": "Gravity",
+      "accept": [
+        "gravitation",
+        "gravitational force"
+      ]
+    },
+    {
+      "id": "sci-phys-203",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 1,
+      "tags": [
+        "mechanics",
+        "conservation laws"
+      ],
+      "text": "By Noether's theorem, conservation of this quantity follows from the laws of physics being the same everywhere in space. Impulse equals the change in it. Rockets move forward because their exhaust carries it backward. For 10 points, name this quantity equal to mass times velocity.",
+      "answer": "Linear momentum",
+      "accept": [
+        "momentum"
+      ]
+    },
+    {
+      "id": "sci-phys-204",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 1,
+      "tags": [
+        "electromagnetism",
+        "earth"
+      ],
+      "text": "The Biot-Savart law gives the strength of this field around a current-carrying wire. Earth's version is produced by a dynamo in the liquid outer core, and it traps charged particles in the Van Allen belts. It is measured in teslas. For 10 points, name this kind of field that makes a compass needle point north.",
+      "answer": "Magnetic field",
+      "accept": [
+        "B field",
+        "magnetic fields"
+      ]
+    },
+    {
+      "id": "sci-phys-205",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 2,
+      "tags": [
+        "waves",
+        "optics"
+      ],
+      "text": "Bragg's law describes this effect when X-rays scatter off the layers of atoms in a crystal. Its pattern through a circular hole is called the Airy disk, and it sets the Rayleigh limit on how sharp a telescope's image can be. Fraunhofer and Fresnel gave their names to its far-field and near-field forms. For 10 points, name this spreading of waves around edges and through narrow openings.",
+      "answer": "Diffraction",
+      "accept": []
+    },
+    {
+      "id": "sci-phys-206",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 1,
+      "tags": [
+        "particles",
+        "atoms"
+      ],
+      "text": "J. J. Thomson discovered this particle in 1897 using cathode-ray tubes. Robert Millikan measured its charge with his oil-drop experiment. Its antiparticle is the positron. For 10 points, name this negatively charged particle found outside the nucleus of an atom.",
+      "answer": "Electron",
+      "accept": [
+        "electrons"
+      ]
+    },
+    {
+      "id": "sci-phys-207",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 2,
+      "tags": [
+        "optics",
+        "light"
+      ],
+      "text": "Brewster's angle depends on the ratio of two values of this quantity. In Snell's law, the sine of an angle times this quantity stays the same on both sides of a boundary. It is about 1.33 for water and exactly 1 for a vacuum. For 10 points, name this ratio of the speed of light in a vacuum to its speed in a material.",
+      "answer": "Index of refraction",
+      "accept": [
+        "refractive index",
+        "n"
+      ]
+    },
+    {
+      "id": "sci-phys-208",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 1,
+      "tags": [
+        "quantum",
+        "light",
+        "particles"
+      ],
+      "text": "Arthur Compton showed that these particles lose energy when they scatter off electrons. Einstein used them to explain the photoelectric effect, and each one's energy equals Planck's constant times its frequency. For 10 points, name these massless particles that make up light.",
+      "answer": "Photon",
+      "accept": [
+        "photons",
+        "light quanta"
+      ]
+    },
+    {
+      "id": "sci-phys-209",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 1,
+      "tags": [
+        "mechanics",
+        "rotation"
+      ],
+      "text": "This quantity equals moment of inertia times angular acceleration. A spinning top precesses because gravity exerts it. It is measured in newton-meters, and it equals a force times its lever arm. For 10 points, name this rotational version of force, which you apply when you turn a bolt with a wrench.",
+      "answer": "Torque",
+      "accept": [
+        "moment of force"
+      ]
+    },
+    {
+      "id": "sci-phys-210",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 2,
+      "tags": [
+        "magnetism",
+        "materials"
+      ],
+      "text": "The Ising model was invented to explain this property, which vanishes above the Curie temperature. Barkhausen noise comes from sudden jumps of its domain walls, and materials with it show hysteresis loops. For 10 points, name this strong, lasting magnetism found in iron, nickel and cobalt.",
+      "answer": "Ferromagnetism",
+      "accept": [
+        "ferromagnetic"
+      ]
+    },
+    {
+      "id": "sci-phys-211",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 1,
+      "tags": [
+        "energy",
+        "mechanics"
+      ],
+      "text": "A Lagrangian subtracts potential energy from this quantity, while a Hamiltonian adds the two together. The work-energy theorem says the net work done on an object equals the change in it. For 10 points, name this energy of motion, equal to one half times mass times velocity squared.",
+      "answer": "Kinetic energy",
+      "accept": [
+        "KE"
+      ]
+    },
+    {
+      "id": "sci-phys-212",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 2,
+      "tags": [
+        "fluids",
+        "mechanics"
+      ],
+      "text": "Fluids in which this property does not change with how fast they are sheared are called Newtonian. The Reynolds number compares inertial forces to the forces caused by it, and Stokes's law uses it to find the drag on a small sphere. Honey has much more of it than water. For 10 points, name this measure of a fluid's resistance to flow.",
+      "answer": "Viscosity",
+      "accept": []
+    },
+    {
+      "id": "sci-phys-213",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 2,
+      "tags": [
+        "rotation",
+        "conservation laws",
+        "quantum"
+      ],
+      "text": "The Stern-Gerlach experiment showed that this quantity is quantized in silver atoms. A figure skater spins faster when she pulls in her arms because this quantity is conserved. Kepler's second law, that planets sweep out equal areas in equal times, follows from its conservation. For 10 points, name this rotational counterpart of momentum.",
+      "answer": "Angular momentum",
+      "accept": []
+    },
+    {
+      "id": "sci-phys-214",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 2,
+      "tags": [
+        "particles",
+        "sun",
+        "nuclear"
+      ],
+      "text": "Wolfgang Pauli proposed this particle in 1930 to save energy conservation in beta decay. Raymond Davis's Homestake experiment found too few of them coming from the Sun, a puzzle solved when detectors such as Super-Kamiokande showed that they change between flavors. For 10 points, name these nearly massless, neutral particles that rarely interact with matter.",
+      "answer": "Neutrino",
+      "accept": [
+        "neutrinos"
+      ]
+    },
+    {
+      "id": "sci-phys-215",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 2,
+      "tags": [
+        "states of matter",
+        "fusion"
+      ],
+      "text": "The Debye length measures how far the influence of one charge reaches inside this substance. Tokamaks use magnetic fields to confine it in fusion research. Lightning, neon signs and the Sun are made of it. For 10 points, name this ionized gas, often called the fourth state of matter.",
+      "answer": "Plasma",
+      "accept": [
+        "plasmas"
+      ]
+    },
+    {
+      "id": "sci-phys-216",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 2,
+      "tags": [
+        "particles",
+        "nuclear"
+      ],
+      "text": "Murray Gell-Mann named these particles after a line in James Joyce's Finnegans Wake. The heaviest of them, the top, was found at Fermilab in 1995. Gluons bind them together, and color confinement means they are never seen alone. For 10 points, name these particles that come in six flavors, such as up and down, and make up protons and neutrons.",
+      "answer": "Quark",
+      "accept": [
+        "quarks"
+      ]
+    },
+    {
+      "id": "sci-phys-217",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 1,
+      "tags": [
+        "mechanics",
+        "springs"
+      ],
+      "text": "Young's modulus extends this law to stretched solid materials, and the law fails past a material's elastic limit. It says the force needed to stretch or compress a spring is proportional to how far the spring moves. For 10 points, name this law, written F equals negative k x, named for a seventeenth-century English scientist.",
+      "answer": "Hooke's law",
+      "accept": [
+        "Hookes law",
+        "Hooke"
+      ]
+    },
+    {
+      "id": "sci-phys-218",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 2,
+      "tags": [
+        "light",
+        "inventions",
+        "quantum"
+      ],
+      "text": "Theodore Maiman built the first working one of these devices in 1960, using a ruby crystal. Arthur Ashkin won a Nobel Prize for using them as optical tweezers. They rely on stimulated emission and need a population inversion to work. For 10 points, name these devices that produce narrow beams of coherent light.",
+      "answer": "Laser",
+      "accept": [
+        "lasers"
+      ]
+    },
+    {
+      "id": "sci-phys-219",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 2,
+      "tags": [
+        "nuclear",
+        "stars",
+        "energy"
+      ],
+      "text": "Massive stars carry out this process through the CNO cycle. The Lawson criterion tells when a reactor using it will produce more energy than it consumes, and the ITER project in France hopes to reach that with a tokamak. In the Sun, the proton-proton chain carries it out. For 10 points, name this process in which light nuclei join to form heavier ones.",
+      "answer": "Nuclear fusion",
+      "accept": [
+        "fusion"
+      ]
+    },
+    {
+      "id": "sci-phys-220",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 2,
+      "tags": [
+        "scientists",
+        "nuclear",
+        "italy"
+      ],
+      "text": "Particles with half-integer spin obey statistics named for this physicist and Paul Dirac. He proposed a theory of beta decay, and he famously asked where everybody is when discussing alien life. He led the team that built Chicago Pile-1, the first nuclear reactor, in 1942. For 10 points, name this Italian-American physicist.",
+      "answer": "Enrico Fermi",
+      "accept": [
+        "Fermi"
+      ]
+    },
+    {
+      "id": "sci-bio-201",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 1,
+      "tags": [
+        "organs",
+        "digestion",
+        "human body"
+      ],
+      "text": "Kupffer cells in this organ are macrophages that clean the blood. It stores glucose as glycogen and makes bile, which is kept in the gallbladder. It can grow back to full size even after much of it is removed. For 10 points, name this large organ that breaks down toxins such as alcohol.",
+      "answer": "Liver",
+      "accept": []
+    },
+    {
+      "id": "sci-bio-202",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 2,
+      "tags": [
+        "cells",
+        "organelles",
+        "proteins"
+      ],
+      "text": "Vesicles coated with COPII carry proteins from this organelle to the Golgi apparatus. N-linked glycosylation begins inside it. Its rough form is studded with ribosomes, while its smooth form makes lipids and stores calcium. For 10 points, name this network of membranes connected to the nuclear envelope.",
+      "answer": "Endoplasmic reticulum",
+      "accept": [
+        "ER",
+        "rough ER",
+        "smooth ER"
+      ]
+    },
+    {
+      "id": "sci-bio-203",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 2,
+      "tags": [
+        "proteins",
+        "human body",
+        "diseases"
+      ],
+      "text": "Many types of Ehlers-Danlos syndrome come from defects in this protein, and a lack of vitamin C weakens it, causing scurvy. It is built from three chains wound into a triple helix rich in glycine and hydroxyproline. Gelatin is made from it. For 10 points, name this most abundant protein in the human body, found in skin, tendons and bone.",
+      "answer": "Collagen",
+      "accept": []
+    },
+    {
+      "id": "sci-bio-204",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 1,
+      "tags": [
+        "blood",
+        "cells",
+        "human body"
+      ],
+      "text": "Howell-Jolly bodies are leftover bits of DNA in these cells. The kidney hormone erythropoietin tells the body to make more of them. In mammals they lose their nucleus as they mature, and they live about 120 days. For 10 points, name these disc-shaped blood cells packed with hemoglobin that carry oxygen.",
+      "answer": "Red blood cells",
+      "accept": [
+        "erythrocytes",
+        "RBCs",
+        "red blood cell"
+      ]
+    },
+    {
+      "id": "sci-bio-205",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 2,
+      "tags": [
+        "plants",
+        "tissues",
+        "water"
+      ],
+      "text": "The cohesion-tension theory explains how water rises through this tissue. Its tracheids and vessel elements are dead when they do their job. Together with phloem, it makes up vascular bundles. For 10 points, name this plant tissue that carries water and minerals up from the roots.",
+      "answer": "Xylem",
+      "accept": []
+    },
+    {
+      "id": "sci-bio-206",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 1,
+      "tags": [
+        "immune system",
+        "proteins"
+      ],
+      "text": "The Fc region of these molecules binds to receptors on immune cells. ELISA and Western blot tests use them to detect specific proteins. They are Y-shaped and made by plasma cells, which develop from B cells. For 10 points, name these proteins, also called immunoglobulins, that bind to antigens.",
+      "answer": "Antibodies",
+      "accept": [
+        "antibody",
+        "immunoglobulins"
+      ]
+    },
+    {
+      "id": "sci-bio-207",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 1,
+      "tags": [
+        "kingdoms",
+        "molds",
+        "classification"
+      ],
+      "text": "Beadle and Tatum used the bread mold Neurospora, a member of this kingdom, in their one gene-one enzyme experiments. Members of this kingdom have cell walls made of chitin and grow as threads called hyphae. Yeasts and mushrooms belong to it. For 10 points, name this kingdom that also includes the mold that produces penicillin.",
+      "answer": "Fungi",
+      "accept": [
+        "fungus",
+        "kingdom Fungi"
+      ]
+    },
+    {
+      "id": "sci-bio-208",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 1,
+      "tags": [
+        "metabolism",
+        "energy",
+        "pathways"
+      ],
+      "text": "The Warburg effect describes cancer cells relying on this pathway even when oxygen is plentiful. Hexokinase catalyzes its first step, and phosphofructokinase is its main control point. It yields a net two ATP and two NADH. For 10 points, name this pathway in the cytoplasm that splits glucose into two pyruvate molecules.",
+      "answer": "Glycolysis",
+      "accept": []
+    },
+    {
+      "id": "sci-bio-209",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 1,
+      "tags": [
+        "nervous system",
+        "cells"
+      ],
+      "text": "Schwann cells and oligodendrocytes wrap these cells in myelin, which has gaps called nodes of Ranvier. Santiago Ramón y Cajal argued that they are separate cells rather than one continuous network. Hodgkin and Huxley modeled how they fire action potentials. For 10 points, name these nerve cells, which have dendrites and an axon.",
+      "answer": "Neurons",
+      "accept": [
+        "neuron",
+        "nerve cells"
+      ]
+    },
+    {
+      "id": "sci-bio-210",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 1,
+      "tags": [
+        "energy",
+        "molecules",
+        "metabolism"
+      ],
+      "text": "The antibiotic oligomycin blocks the synthase that makes this molecule, an enzyme driven by a flow of protons. ABC transporters spend it to pump substances across membranes. Removing one of its phosphate groups releases energy and leaves ADP. For 10 points, name this molecule that serves as the cell's energy currency.",
+      "answer": "Adenosine triphosphate",
+      "accept": [
+        "ATP"
+      ]
+    },
+    {
+      "id": "sci-bio-211",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 2,
+      "tags": [
+        "cells",
+        "organelles",
+        "diseases"
+      ],
+      "text": "Tay-Sachs and Gaucher disease are storage disorders of this organelle. Enzymes are tagged with mannose-6-phosphate to send them here, and Christian de Duve discovered it. Its interior is acidic, and it digests worn-out cell parts during autophagy. For 10 points, name this organelle that serves as the cell's recycling center.",
+      "answer": "Lysosome",
+      "accept": [
+        "lysosomes"
+      ]
+    },
+    {
+      "id": "sci-bio-212",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 2,
+      "tags": [
+        "genetics",
+        "chromosomes",
+        "diseases"
+      ],
+      "text": "Barr bodies are inactivated copies of this structure. Turner syndrome results from having only one of them, while Klinefelter syndrome results from a male having an extra one. Hemophilia and red-green color blindness are linked to it. For 10 points, name this sex chromosome, of which females usually have two.",
+      "answer": "X chromosome",
+      "accept": [
+        "X"
+      ]
+    },
+    {
+      "id": "sci-bio-213",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 2,
+      "tags": [
+        "genetics",
+        "diseases",
+        "lungs"
+      ],
+      "text": "This disease is caused by mutations in the CFTR gene, which codes for a chloride channel. Patients often suffer lung infections from Pseudomonas bacteria, and a sweat test helps diagnose it. For 10 points, name this inherited disease that clogs the lungs and pancreas with thick mucus.",
+      "answer": "Cystic fibrosis",
+      "accept": [
+        "CF"
+      ]
+    },
+    {
+      "id": "sci-bio-214",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 2,
+      "tags": [
+        "animals",
+        "classification",
+        "ocean"
+      ],
+      "text": "Sea urchins in this phylum chew with a five-part jaw called Aristotle's lantern. Its members move using a water vascular system and tube feet, and adults usually have five-part radial symmetry. For 10 points, name this phylum of sea stars, sea cucumbers and sand dollars.",
+      "answer": "Echinodermata",
+      "accept": [
+        "echinoderms",
+        "echinoderm"
+      ]
+    },
+    {
+      "id": "sci-bio-215",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 2,
+      "tags": [
+        "cells",
+        "development",
+        "cancer"
+      ],
+      "text": "The Fas receptor and enzymes called caspases help trigger this process, and proteins of the Bcl-2 family regulate it. Studies of it in the worm C. elegans earned a 2002 Nobel Prize. During development, it removes the webbing between human fingers. For 10 points, name this form of programmed cell death.",
+      "answer": "Apoptosis",
+      "accept": [
+        "programmed cell death"
+      ]
+    },
+    {
+      "id": "sci-bio-216",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 1,
+      "tags": [
+        "cells",
+        "membranes"
+      ],
+      "text": "Singer and Nicolson described this structure with the fluid mosaic model. Cholesterol keeps it from getting too stiff or too runny, and the sodium-potassium pump sits within it. It is made of a phospholipid bilayer. For 10 points, name this boundary that surrounds every cell and controls what enters and leaves.",
+      "answer": "Cell membrane",
+      "accept": [
+        "plasma membrane"
+      ]
+    },
+    {
+      "id": "sci-bio-217",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 2,
+      "tags": [
+        "digestion",
+        "organs",
+        "human body"
+      ],
+      "text": "Brunner's glands and Peyer's patches are found in this organ, and the sphincter of Oddi controls the flow of bile into it. Celiac disease flattens its finger-like villi. Its three parts are the duodenum, the jejunum and the ileum. For 10 points, name this organ where most nutrients are absorbed.",
+      "answer": "Small intestine",
+      "accept": [
+        "small bowel"
+      ]
+    },
+    {
+      "id": "sci-bio-218",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 2,
+      "tags": [
+        "evolution",
+        "species"
+      ],
+      "text": "Haldane's rule notes that when hybrids of two diverging groups are sterile, it is usually the sex with two different sex chromosomes. Ernst Mayr stressed this process's allopatric form, in which a population is split by a geographic barrier. Darwin's finches on the Galápagos are a classic example of it. For 10 points, name this evolutionary process by which new species form.",
+      "answer": "Speciation",
+      "accept": []
+    },
+    {
+      "id": "sci-bio-219",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 2,
+      "tags": [
+        "genetics",
+        "dna",
+        "rna"
+      ],
+      "text": "The TATA box and the Pribnow box are promoter sequences that help start this process, and the rho protein can end it in bacteria. Roger Kornberg won a Nobel Prize for studying how it works in eukaryotes. RNA polymerase carries it out. For 10 points, name this process that copies DNA into messenger RNA.",
+      "answer": "Transcription",
+      "accept": []
+    },
+    {
+      "id": "sci-bio-220",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 2,
+      "tags": [
+        "animals",
+        "classification",
+        "ocean"
+      ],
+      "text": "Box jellyfish in this phylum, such as Chironex and the tiny Irukandji, are among the most venomous animals on Earth. Its class Anthozoa includes corals and sea anemones. Its members sting with cells called cnidocytes, which fire harpoon-like nematocysts. For 10 points, name this phylum that includes jellyfish and hydras.",
+      "answer": "Cnidaria",
+      "accept": [
+        "cnidarians",
+        "cnidarian"
+      ]
+    }
+  ]
+}

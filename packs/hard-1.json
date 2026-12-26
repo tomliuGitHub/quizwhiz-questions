@@ -1,0 +1,654 @@
+{
+  "id": "hard-1",
+  "version": 1,
+  "title": "Hard Mix 1",
+  "questions": [
+    {
+      "id": "hist-am-401",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 3,
+      "tags": [
+        "civil war",
+        "battles",
+        "hard"
+      ],
+      "text": "Before this battle, Jeb Stuart's cavalry rode far around the opposing army, leaving its commander without scouting reports. John Buford's Union cavalry held the ridges west of town on its first morning. On its second day, Dan Sickles pushed his corps forward into the Peach Orchard against orders. For 10 points, name this July 1863 battle in Pennsylvania that ended with Pickett's Charge.",
+      "answer": "Battle of Gettysburg",
+      "accept": [
+        "Gettysburg"
+      ]
+    },
+    {
+      "id": "hist-eu-401",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 3,
+      "tags": [
+        "france",
+        "emperors",
+        "hard"
+      ],
+      "text": "Antonio Canova sculpted this man in the nude as Mars the Peacemaker. He signed a Concordat with Pope Pius the Seventh in 1801 and later issued the Berlin Decree to begin the Continental System. Early in his career, he broke up a royalist uprising in Paris with a whiff of grapeshot. For 10 points, name this French emperor who was exiled to Elba and Saint Helena.",
+      "answer": "Napoleon Bonaparte",
+      "accept": [
+        "Napoleon",
+        "Napoleon I"
+      ]
+    },
+    {
+      "id": "hist-world-401",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 3,
+      "tags": [
+        "mongols",
+        "conquerors",
+        "hard"
+      ],
+      "text": "This man's sworn blood brother Jamukha became his rival and was executed after being betrayed by his own followers. His wife Börte was kidnapped by the Merkits early in his life. He destroyed the Khwarazmian Empire after its governor at Otrar massacred a caravan of his merchants. He was born with the name Temüjin. For 10 points, name this founder of the Mongol Empire.",
+      "answer": "Genghis Khan",
+      "accept": [
+        "Chinggis Khan",
+        "Temujin"
+      ]
+    },
+    {
+      "id": "hist-anc-401",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 3,
+      "tags": [
+        "rome",
+        "generals",
+        "hard"
+      ],
+      "text": "As a young man, this man was captured by pirates and later had them crucified, just as he had promised while their prisoner. He wrote commentaries on a civil war and on his campaigns against tribes such as the Helvetii and the Nervii, and he besieged Vercingetorix at Alesia. After beating Pharnaces the Second, he reported, I came, I saw, I conquered. For 10 points, name this Roman general killed on the Ides of March.",
+      "answer": "Julius Caesar",
+      "accept": [
+        "Caesar",
+        "Gaius Julius Caesar"
+      ]
+    },
+    {
+      "id": "hist-eu-402",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 3,
+      "tags": [
+        "franks",
+        "middle ages",
+        "hard"
+      ],
+      "text": "This ruler had about 4,500 Saxons beheaded at the Massacre of Verden and cut down their sacred pillar, the Irminsul. He defeated the Lombard king Desiderius, and his rear guard under Roland was ambushed at Roncevaux Pass. Alcuin of York ran the school at his court in Aachen. For 10 points, name this Frankish king crowned emperor by Pope Leo the Third on Christmas Day in the year 800.",
+      "answer": "Charlemagne",
+      "accept": [
+        "Charles the Great",
+        "Karl der Grosse",
+        "Carolus Magnus"
+      ]
+    },
+    {
+      "id": "hist-eu-403",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 3,
+      "tags": [
+        "germany",
+        "unification",
+        "hard"
+      ],
+      "text": "A Punch cartoon called Dropping the Pilot showed this man leaving a ship after Wilhelm the Second forced him out. His secret Reinsurance Treaty with Russia lapsed soon after he left office. He fought the Catholic Center Party in the Kulturkampf and hosted the Congress of Berlin in 1878. For 10 points, name this Iron Chancellor who unified Germany.",
+      "answer": "Otto von Bismarck",
+      "accept": [
+        "Bismarck"
+      ]
+    },
+    {
+      "id": "hist-world-402",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 3,
+      "tags": [
+        "japan",
+        "modernization",
+        "hard"
+      ],
+      "text": "A bitter debate over invading Korea, called the Seikanron, split the government created by this event, and Saigō Takamori later led the Satsuma Rebellion against that government. Teenage samurai of the White Tiger Corps killed themselves during the Boshin War that came with it. For 10 points, name this 1868 return of power from the Tokugawa shogun to the emperor of Japan, which launched rapid modernization.",
+      "answer": "Meiji Restoration",
+      "accept": [
+        "Meiji Ishin"
+      ]
+    },
+    {
+      "id": "hist-world-403",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 3,
+      "tags": [
+        "south america",
+        "independence",
+        "hard"
+      ],
+      "text": "This leader's Jamaica Letter set out his hopes for Spanish America, and he later fell out with his vice president, Francisco de Paula Santander. He won the Battle of Boyacá after leading an army across the Andes, and met José de San Martín at Guayaquil. For 10 points, name this Liberator of much of South America, whose name was given to Bolivia.",
+      "answer": "Simón Bolívar",
+      "accept": [
+        "Bolivar",
+        "Simon Bolivar"
+      ]
+    },
+    {
+      "id": "hist-am-402",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 3,
+      "tags": [
+        "westward expansion",
+        "france",
+        "hard"
+      ],
+      "text": "Robert Livingston and James Monroe arranged this deal with the French treasury minister François Barbé-Marbois. It became possible after the slave revolt in Saint-Domingue wrecked French plans for an American empire. Thomas Jefferson doubted that the Constitution allowed it but went ahead anyway. For 10 points, name this 1803 deal in which the United States paid France about fifteen million dollars for land west of the Mississippi.",
+      "answer": "Louisiana Purchase",
+      "accept": []
+    },
+    {
+      "id": "sci-bio-401",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 3,
+      "tags": [
+        "cells",
+        "organelles",
+        "hard"
+      ],
+      "text": "The lipid cardiolipin is found almost only in the inner membranes of these organelles and in bacteria. Children inherit them almost entirely from their mothers, and their DNA is circular. Lynn Margulis argued that they began as bacteria swallowed by another cell. For 10 points, name these organelles whose folded cristae host the electron transport chain, often called the powerhouse of the cell.",
+      "answer": "Mitochondria",
+      "accept": [
+        "mitochondrion"
+      ]
+    },
+    {
+      "id": "sci-bio-402",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 3,
+      "tags": [
+        "plants",
+        "energy",
+        "hard"
+      ],
+      "text": "Kranz anatomy helps C4 plants carry out this process, and CAM plants open their stomata at night to help them perform it. Its light reactions are often drawn as a Z-scheme, and Melvin Calvin traced its carbon reactions using radioactive carbon-14. For 10 points, name this process in which plants use light, water and carbon dioxide to make sugar and release oxygen.",
+      "answer": "Photosynthesis",
+      "accept": []
+    },
+    {
+      "id": "sci-phys-401",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 3,
+      "tags": [
+        "scientists",
+        "mechanics",
+        "hard"
+      ],
+      "text": "A method for finding roots of equations is named for Joseph Raphson and this man. Edmund Halley paid to publish this man's greatest book after receiving his short paper De Motu. He later ran the Royal Mint and quarreled bitterly with Leibniz over who invented calculus. For 10 points, name this English scientist who wrote the Principia and stated three laws of motion.",
+      "answer": "Isaac Newton",
+      "accept": [
+        "Newton"
+      ]
+    },
+    {
+      "id": "sci-phys-402",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 3,
+      "tags": [
+        "thermodynamics",
+        "hard"
+      ],
+      "text": "The Sackur-Tetrode equation gives this quantity for an ideal gas, and Trouton's rule says its change on boiling is about the same for many liquids. Ludwig Boltzmann's tombstone carries a formula for it in terms of the number of microstates. For 10 points, name this measure of disorder, which the second law of thermodynamics says never decreases in an isolated system.",
+      "answer": "Entropy",
+      "accept": [
+        "S"
+      ]
+    },
+    {
+      "id": "sci-chem-401",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 3,
+      "tags": [
+        "scientists",
+        "radioactivity",
+        "hard"
+      ],
+      "text": "This scientist found that pitchblende was more radioactive than its uranium alone could explain. During World War One she drove mobile X-ray units nicknamed little Curies, and she founded a radium institute in Paris. For 10 points, name this Polish-born discoverer of polonium and radium, the first person to win Nobel Prizes in two different sciences.",
+      "answer": "Marie Curie",
+      "accept": [
+        "Curie",
+        "Marie Skłodowska-Curie",
+        "Maria Sklodowska"
+      ]
+    },
+    {
+      "id": "sci-bio-403",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 3,
+      "tags": [
+        "evolution",
+        "scientists",
+        "hard"
+      ],
+      "text": "This scientist's last book studied how earthworms build soil. He spent eight years studying barnacles, and he rushed his main work into print after a letter from Alfred Russel Wallace arrived with a similar theory. As a young man he sailed on HMS Beagle and visited the Galápagos Islands. For 10 points, name this author of On the Origin of Species.",
+      "answer": "Charles Darwin",
+      "accept": [
+        "Darwin"
+      ]
+    },
+    {
+      "id": "sci-phys-403",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 3,
+      "tags": [
+        "relativity",
+        "astronomy",
+        "hard"
+      ],
+      "text": "The Kerr solution describes a spinning one of these objects, and the Reissner-Nordström solution describes a charged one. Roger Penrose proposed a way to extract energy from one, and Stephen Hawking predicted that they slowly give off radiation. One called Sagittarius A-star sits at the center of the Milky Way. For 10 points, name these objects whose gravity is so strong that not even light can escape past their event horizon.",
+      "answer": "Black hole",
+      "accept": [
+        "black holes"
+      ]
+    },
+    {
+      "id": "sci-phys-404",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 3,
+      "tags": [
+        "waves",
+        "sound",
+        "hard"
+      ],
+      "text": "Christoph Buys Ballot tested this effect in 1845 by putting trumpeters on a moving train. It produces the redshift Edwin Hubble used to show that galaxies are moving away from us, and police radar guns use it to measure speed. For 10 points, name this change in a wave's frequency when its source moves toward or away from an observer, heard when a siren passes.",
+      "answer": "Doppler effect",
+      "accept": [
+        "Doppler shift"
+      ]
+    },
+    {
+      "id": "sci-earth-401",
+      "category": "Science",
+      "subcategory": "Earth Science",
+      "difficulty": 3,
+      "tags": [
+        "plate tectonics",
+        "oceans",
+        "hard"
+      ],
+      "text": "Fred Vine and Drummond Matthews supported this theory by finding matching stripes of reversed magnetism in rocks on both sides of mid-ocean ridges. Harry Hess proposed seafloor spreading as part of it, building on Alfred Wegener's continental drift. For 10 points, name this theory that Earth's outer shell is broken into large moving pieces.",
+      "answer": "Plate tectonics",
+      "accept": [
+        "tectonics",
+        "theory of plate tectonics"
+      ]
+    },
+    {
+      "id": "lit-br-401",
+      "category": "Literature",
+      "subcategory": "British Literature",
+      "difficulty": 3,
+      "tags": [
+        "shakespeare",
+        "tragedy",
+        "hard"
+      ],
+      "text": "In this play, the foppish courtier Osric invites the hero to a fencing match, and two gravediggers joke about whether a drowned woman deserves a Christian burial. The hero stages a play called The Murder of Gonzago, which he renames The Mousetrap. For 10 points, name this Shakespeare tragedy in which a Danish prince avenges his father's murder by Claudius.",
+      "answer": "Hamlet",
+      "accept": []
+    },
+    {
+      "id": "lit-am-401",
+      "category": "Literature",
+      "subcategory": "American Literature",
+      "difficulty": 3,
+      "tags": [
+        "novels",
+        "whaling",
+        "hard"
+      ],
+      "text": "In this novel, one chapter explores why the color white inspires dread, and the cook Fleece preaches a sermon to sharks. The Pequod meets the Rachel, which is searching for its captain's lost son. The narrator survives by floating on Queequeg's coffin. For 10 points, name this Herman Melville novel narrated by Ishmael about Captain Ahab's hunt.",
+      "answer": "Moby-Dick",
+      "accept": [
+        "Moby Dick",
+        "The Whale"
+      ]
+    },
+    {
+      "id": "lit-br-402",
+      "category": "Literature",
+      "subcategory": "British Literature",
+      "difficulty": 3,
+      "tags": [
+        "novels",
+        "romance",
+        "hard"
+      ],
+      "text": "In this novel, Charlotte Lucas accepts a proposal from the clergyman Mr. Collins, who had just been turned down by her friend. Mr. Wickham once tried to elope with Georgiana Darcy before running off with Lydia. Lady Catherine de Bourgh tries to stop an engagement. For 10 points, name this Jane Austen novel about Elizabeth Bennet and Mr. Darcy.",
+      "answer": "Pride and Prejudice",
+      "accept": []
+    },
+    {
+      "id": "lit-world-401",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 3,
+      "tags": [
+        "spain",
+        "novels",
+        "hard"
+      ],
+      "text": "This novel includes a story within the story, The Man Who Was Recklessly Curious, in which Anselmo tests his wife Camila's loyalty by asking his friend Lothario to court her. Its author claims it was translated from the work of an Arab historian named Cide Hamete Benengeli. Its hero attacks windmills. For 10 points, name this Miguel de Cervantes novel about a would-be knight and his squire Sancho Panza.",
+      "answer": "Don Quixote",
+      "accept": [
+        "Don Quijote",
+        "The Ingenious Gentleman Don Quixote of La Mancha"
+      ]
+    },
+    {
+      "id": "lit-world-402",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 3,
+      "tags": [
+        "russian",
+        "authors",
+        "hard"
+      ],
+      "text": "In this author's novella The Kreutzer Sonata, Pozdnyshev tells how jealousy drove him to kill his wife. In his story How Much Land Does a Man Need?, Pahom dies after running too far to claim land. He also wrote The Death of Ivan Ilyich and lived on the estate of Yasnaya Polyana. For 10 points, name this Russian author of War and Peace.",
+      "answer": "Leo Tolstoy",
+      "accept": [
+        "Tolstoy",
+        "Lev Tolstoy"
+      ]
+    },
+    {
+      "id": "lit-am-402",
+      "category": "Literature",
+      "subcategory": "American Literature",
+      "difficulty": 3,
+      "tags": [
+        "novels",
+        "1920s",
+        "hard"
+      ],
+      "text": "In this novel, Ewing Klipspringer is a freeloading houseguest who later calls only to ask about his tennis shoes. The title character learned his manners from the copper millionaire Dan Cody, and the eyes of Doctor T. J. Eckleburg stare from a billboard over a valley of ashes. For 10 points, name this F. Scott Fitzgerald novel narrated by Nick Carraway.",
+      "answer": "The Great Gatsby",
+      "accept": [
+        "Great Gatsby"
+      ]
+    },
+    {
+      "id": "lit-poet-401",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 3,
+      "tags": [
+        "american",
+        "19th century",
+        "hard"
+      ],
+      "text": "This poet drafted three Master Letters to an unidentified man. She wrote that much madness is divinest sense and that hope is the thing with feathers. Thomas Wentworth Higginson helped publish her poems after her death. For 10 points, name this reclusive poet from Amherst, Massachusetts, who wrote Because I could not stop for Death.",
+      "answer": "Emily Dickinson",
+      "accept": [
+        "Dickinson"
+      ]
+    },
+    {
+      "id": "lit-world-403",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 3,
+      "tags": [
+        "german",
+        "short stories",
+        "hard"
+      ],
+      "text": "In one of this author's stories, an ape named Red Peter gives a report to an academy. In another, the Burgomaster of Riva welcomes a dead hunter named Gracchus. In one of his novels, a land surveyor named K. tries in vain to reach the official Klamm. For 10 points, name this author of The Castle, The Trial and The Metamorphosis.",
+      "answer": "Franz Kafka",
+      "accept": [
+        "Kafka"
+      ]
+    },
+    {
+      "id": "fa-music-401",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 3,
+      "tags": [
+        "classical era",
+        "romantic era",
+        "german",
+        "hard"
+      ],
+      "text": "This composer wrote a letter to an unnamed Immortal Beloved, and in his Heiligenstadt Testament he poured out his despair over losing his hearing. His last piano sonata ends with a long Arietta. He scratched Napoleon's name off the title page of his Third Symphony. For 10 points, name this composer of the Moonlight Sonata and a Ninth Symphony that ends with the Ode to Joy.",
+      "answer": "Ludwig van Beethoven",
+      "accept": [
+        "Beethoven"
+      ]
+    },
+    {
+      "id": "fa-music-402",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 3,
+      "tags": [
+        "baroque",
+        "german",
+        "hard"
+      ],
+      "text": "According to legend, this composer's Goldberg Variations were written to soothe a count who could not sleep. As a young man he walked about 250 miles to hear the organist Dieterich Buxtehude in Lübeck. He wrote six concertos for the Margrave of Brandenburg and spent his last decades as cantor of Saint Thomas Church in Leipzig. For 10 points, name this Baroque composer of The Well-Tempered Clavier.",
+      "answer": "Johann Sebastian Bach",
+      "accept": [
+        "Bach",
+        "J. S. Bach"
+      ]
+    },
+    {
+      "id": "fa-music-403",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 3,
+      "tags": [
+        "classical era",
+        "austria",
+        "hard"
+      ],
+      "text": "As a boy, this composer is said to have written out Allegri's secret Miserere from memory after hearing it in the Sistine Chapel. His father Leopold took him on tours across Europe, and Ludwig von Köchel later catalogued his works. His last symphony is nicknamed Jupiter, and his Requiem was unfinished when he died. For 10 points, name this Austrian composer of The Magic Flute.",
+      "answer": "Wolfgang Amadeus Mozart",
+      "accept": [
+        "Mozart"
+      ]
+    },
+    {
+      "id": "fa-paint-401",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 3,
+      "tags": [
+        "impressionism",
+        "french",
+        "hard"
+      ],
+      "text": "This painter's Women in the Garden was rejected by the Salon of 1867. He painted series of haystacks and of Rouen Cathedral in changing light. At his home in Giverny he painted a Japanese footbridge and huge canvases of water lilies. For 10 points, name this French painter whose Impression, Sunrise gave Impressionism its name.",
+      "answer": "Claude Monet",
+      "accept": [
+        "Monet"
+      ]
+    },
+    {
+      "id": "fa-paint-402",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 3,
+      "tags": [
+        "dutch",
+        "baroque",
+        "hard"
+      ],
+      "text": "This painter made his name in Amsterdam with The Anatomy Lesson of Dr. Nicolaes Tulp. He painted dozens of self-portraits over his life, and his late Return of the Prodigal Son hangs in Saint Petersburg. His huge group portrait of Captain Frans Banninck Cocq's militia company is known as The Night Watch. For 10 points, name this Dutch Golden Age painter.",
+      "answer": "Rembrandt",
+      "accept": [
+        "Rembrandt van Rijn"
+      ]
+    },
+    {
+      "id": "fa-opera-401",
+      "category": "Fine Arts",
+      "subcategory": "Opera",
+      "difficulty": 3,
+      "tags": [
+        "italian",
+        "romantic era",
+        "hard"
+      ],
+      "text": "This composer's young wife and both of their children died within a few years, and a comic opera he wrote at the time failed. A chorus of Hebrew slaves from his opera Nabucco, Va, pensiero, became an Italian patriotic song, and his name was used as a code for Victor Emmanuel, King of Italy. For 10 points, name this composer of Aida and La traviata.",
+      "answer": "Giuseppe Verdi",
+      "accept": [
+        "Verdi"
+      ]
+    },
+    {
+      "id": "rel-myth-401",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 3,
+      "tags": [
+        "greek",
+        "gods",
+        "hard"
+      ],
+      "text": "This god's oracle at Dodona spoke through the rustling of oak leaves. As a baby, he was hidden in a cave on Crete while warriors called the Curetes clashed their shields to drown out his cries, and he was nursed by the goat Amalthea. For 10 points, name this king of the Greek gods, who overthrew his father Cronus and hurled thunderbolts.",
+      "answer": "Zeus",
+      "accept": [
+        "Jupiter",
+        "Jove"
+      ]
+    },
+    {
+      "id": "rel-myth-402",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 3,
+      "tags": [
+        "greek",
+        "heroes",
+        "hard"
+      ],
+      "text": "This hero pretended to be mad by plowing a field with an ox and a donkey, until Palamedes laid his baby son in front of the plow. In the underworld, the prophet Tiresias told him he must one day carry an oar inland until someone mistook it for a winnowing fan. His old dog Argos recognized him when he came home. For 10 points, name this king of Ithaca, the husband of Penelope.",
+      "answer": "Odysseus",
+      "accept": [
+        "Ulysses"
+      ]
+    },
+    {
+      "id": "rel-rel-401",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 3,
+      "tags": [
+        "buddhism",
+        "founders",
+        "hard"
+      ],
+      "text": "This figure's father, King Suddhodana, tried to shield him from suffering, but he saw an old man, a sick man, a corpse and a wandering holy man in the Four Sights. As he meditated, the demon Mara tried to tempt and frighten him, and he called the earth to witness by touching the ground. He was born at Lumbini. For 10 points, name this founder of Buddhism, who reached enlightenment under the Bodhi tree.",
+      "answer": "Siddhartha Gautama",
+      "accept": [
+        "Buddha",
+        "Gautama Buddha",
+        "Shakyamuni"
+      ]
+    },
+    {
+      "id": "rel-rel-402",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 3,
+      "tags": [
+        "bible",
+        "prophets",
+        "hard"
+      ],
+      "text": "This man's sister Miriam watched over him as a baby, and his father-in-law Jethro was a priest of Midian. Because he struck a rock to bring out water instead of speaking to it, God barred him from entering the Promised Land. He saw a burning bush on Mount Horeb. For 10 points, name this prophet who led the Israelites out of Egypt and received the Ten Commandments.",
+      "answer": "Moses",
+      "accept": []
+    },
+    {
+      "id": "geo-phys-401",
+      "category": "Geography",
+      "subcategory": "Physical Geography",
+      "difficulty": 3,
+      "tags": [
+        "rivers",
+        "south america",
+        "hard"
+      ],
+      "text": "Near Manaus, this river's dark tributary, the Rio Negro, flows beside its pale main stream for miles without mixing, in the Meeting of Waters. Its tidal bore is called the pororoca. Francisco de Orellana first sailed down its length in 1542. For 10 points, name this South American river that carries more water than any other.",
+      "answer": "Amazon River",
+      "accept": [
+        "Amazon"
+      ]
+    },
+    {
+      "id": "geo-us-401",
+      "category": "Geography",
+      "subcategory": "US Geography",
+      "difficulty": 3,
+      "tags": [
+        "rivers",
+        "steamboats",
+        "hard"
+      ],
+      "text": "Horace Bixby taught a young Samuel Clemens to pilot steamboats on this river. The Old River Control Structure keeps it from switching its course into the Atchafalaya. Its source is Lake Itasca in Minnesota. For 10 points, name this river that flows past Memphis and New Orleans into the Gulf of Mexico.",
+      "answer": "Mississippi River",
+      "accept": [
+        "Mississippi"
+      ]
+    },
+    {
+      "id": "soc-psych-401",
+      "category": "Social Science",
+      "subcategory": "Psychology",
+      "difficulty": 3,
+      "tags": [
+        "psychoanalysis",
+        "austria",
+        "hard"
+      ],
+      "text": "This thinker's letters to his friend Wilhelm Fliess show how he dropped his early seduction theory. His case studies include patients nicknamed Dora and the Rat Man. He divided the mind into the id, ego and superego, and called dreams the royal road to the unconscious. For 10 points, name this Austrian founder of psychoanalysis.",
+      "answer": "Sigmund Freud",
+      "accept": [
+        "Freud"
+      ]
+    },
+    {
+      "id": "phil-phil-401",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 3,
+      "tags": [
+        "german",
+        "enlightenment",
+        "ethics",
+        "hard"
+      ],
+      "text": "This philosopher's essay What Is Enlightenment? urged readers to dare to know, and his Perpetual Peace proposed a league of free states. He famously never traveled far from his hometown of Königsberg. His categorical imperative says to act only on rules you could will to become universal laws. For 10 points, name this German author of the Critique of Pure Reason.",
+      "answer": "Immanuel Kant",
+      "accept": [
+        "Kant"
+      ]
+    }
+  ]
+}

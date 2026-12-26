@@ -1,0 +1,656 @@
+{
+  "id": "religion-myth-2",
+  "version": 1,
+  "title": "Religion & Myth: Tournament Topics",
+  "questions": [
+    {
+      "id": "rel-rel-301",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 1,
+      "tags": [
+        "sikhism",
+        "india",
+        "world religions"
+      ],
+      "text": "Members of this religion's Khalsa, founded by Guru Gobind Singh, wear the Five Ks, including uncut hair and a steel bracelet. Its scripture, the Adi Granth or Guru Granth Sahib, opens with the phrase Ik Onkar, meaning there is one God. For 10 points, name this religion founded by Guru Nanak, whose holiest site is the Golden Temple at Amritsar.",
+      "answer": "Sikhism",
+      "accept": [
+        "Sikh",
+        "Sikhi"
+      ]
+    },
+    {
+      "id": "rel-rel-302",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 2,
+      "tags": [
+        "jainism",
+        "india",
+        "nonviolence"
+      ],
+      "text": "This religion split into the Svetambara, or white-clad, and the Digambara, or sky-clad, sects. It honors twenty-four teachers called Tirthankaras, and its monks may sweep the path in front of them to avoid harming insects. For 10 points, name this Indian religion devoted to ahimsa, or nonviolence, whose last Tirthankara was Mahavira.",
+      "answer": "Jainism",
+      "accept": [
+        "Jain",
+        "Jain Dharma"
+      ]
+    },
+    {
+      "id": "rel-rel-303",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 1,
+      "tags": [
+        "judaism",
+        "holidays",
+        "fasting"
+      ],
+      "text": "This holiday's evening service begins with the Kol Nidre prayer and ends the next night with the Neilah service and a blast of the shofar. In ancient times, the high priest sent a scapegoat into the wilderness for Azazel on this day. Egypt and Syria attacked Israel on it in 1973. For 10 points, name this Jewish Day of Atonement, a day of fasting that closes the High Holy Days.",
+      "answer": "Yom Kippur",
+      "accept": [
+        "Day of Atonement"
+      ]
+    },
+    {
+      "id": "rel-rel-304",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 2,
+      "tags": [
+        "haiti",
+        "caribbean",
+        "afro-caribbean religions"
+      ],
+      "text": "In this religion, the distant creator god Bondye is approached through spirits called lwa. Papa Legba guards the crossroads and is greeted first, and Baron Samedi rules the dead. Its priests are called houngans and its priestesses mambos. For 10 points, name this Afro-Caribbean religion centered in Haiti.",
+      "answer": "Vodou",
+      "accept": [
+        "Voodoo",
+        "Vodun",
+        "Vodoun"
+      ]
+    },
+    {
+      "id": "rel-rel-305",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 2,
+      "tags": [
+        "jamaica",
+        "caribbean",
+        "20th century"
+      ],
+      "text": "Followers of this religion call God Jah and call oppressive Western society Babylon. Leonard Howell was an early leader, and many members follow an I-tal diet. They revere the Ethiopian emperor Haile Selassie as a messiah and Marcus Garvey as a prophet. For 10 points, name this religion that began in Jamaica in the 1930s and spread through Bob Marley's reggae.",
+      "answer": "Rastafari",
+      "accept": [
+        "Rastafarianism",
+        "Rastafari movement"
+      ]
+    },
+    {
+      "id": "rel-rel-306",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 2,
+      "tags": [
+        "persia",
+        "19th century",
+        "world religions"
+      ],
+      "text": "This religion is governed by the Universal House of Justice in Haifa, Israel, and was led for decades by Shoghi Effendi, its Guardian. Its founder wrote the Book of Certitude and The Seven Valleys, and was preceded by a prophet called the Báb. For 10 points, name this faith founded by Bahá'u'lláh in nineteenth-century Persia.",
+      "answer": "Bahá'í Faith",
+      "accept": [
+        "Bahai",
+        "Baha'i",
+        "Bahá'í",
+        "Baha'i Faith"
+      ]
+    },
+    {
+      "id": "rel-rel-307",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 1,
+      "tags": [
+        "bible",
+        "new testament",
+        "christianity"
+      ],
+      "text": "This book describes a seven-headed beast whose number is 666, and a star called Wormwood that poisons the waters. It opens with letters to seven churches in Asia, and goes on to describe Four Horsemen and a New Jerusalem. For 10 points, name this last book of the New Testament, a vision written by John on the island of Patmos.",
+      "answer": "Book of Revelation",
+      "accept": [
+        "Revelation",
+        "Apocalypse of John",
+        "Revelations"
+      ]
+    },
+    {
+      "id": "rel-rel-308",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 1,
+      "tags": [
+        "bible",
+        "islam",
+        "patriarchs"
+      ],
+      "text": "In Islamic tradition, this man smashed his father's idols and survived being thrown into a fire, and later built the Kaaba with his son. In the Bible, God tests him by ordering him to sacrifice his son Isaac on Mount Moriah. His wife Sarah's servant Hagar bore him Ishmael. For 10 points, name this patriarch honored by Judaism, Christianity and Islam.",
+      "answer": "Abraham",
+      "accept": [
+        "Ibrahim",
+        "Abram"
+      ]
+    },
+    {
+      "id": "rel-rel-309",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 2,
+      "tags": [
+        "bible",
+        "old testament",
+        "prophets"
+      ],
+      "text": "In this book of the Bible, Shadrach, Meshach and Abednego survive a fiery furnace. At Belshazzar's feast, a hand writes Mene, Mene, Tekel, Upharsin on the wall. Its title character interprets the dreams of King Nebuchadnezzar and survives a night in a lions' den. For 10 points, name this Old Testament book.",
+      "answer": "Book of Daniel",
+      "accept": [
+        "Daniel"
+      ]
+    },
+    {
+      "id": "rel-rel-310",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 1,
+      "tags": [
+        "bible",
+        "new testament",
+        "christianity"
+      ],
+      "text": "This man's father, Zechariah, was struck mute for doubting the angel Gabriel, and his mother Elizabeth was a relative of Mary. He wore camel hair and ate locusts and wild honey. After Herodias's daughter danced for King Herod, she asked for his head on a platter. For 10 points, name this prophet who baptized Jesus in the Jordan River.",
+      "answer": "John the Baptist",
+      "accept": [
+        "Saint John the Baptist"
+      ]
+    },
+    {
+      "id": "rel-rel-311",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 2,
+      "tags": [
+        "american",
+        "christianity",
+        "19th century"
+      ],
+      "text": "This religion's founder said the angel Moroni led him to buried golden plates, which he translated with seer stones called the Urim and Thummim. After he was killed by a mob in Illinois, his followers left Nauvoo, and Brigham Young led them to Utah. For 10 points, name this religion founded by Joseph Smith.",
+      "answer": "Mormonism",
+      "accept": [
+        "Latter-day Saints",
+        "Church of Jesus Christ of Latter-day Saints",
+        "LDS Church",
+        "Mormons"
+      ]
+    },
+    {
+      "id": "rel-rel-312",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 2,
+      "tags": [
+        "buddhism",
+        "japan",
+        "meditation"
+      ],
+      "text": "Teachers in this school pose riddles called koans, such as asking for the sound of one hand clapping. Its Rinzai and Soto branches were brought to Japan by Eisai and Dogen. It is said to have come to China with Bodhidharma, and it stresses seated meditation called zazen. For 10 points, name this school of Buddhism, called Chan in China.",
+      "answer": "Zen Buddhism",
+      "accept": [
+        "Zen",
+        "Chan Buddhism",
+        "Chan"
+      ]
+    },
+    {
+      "id": "rel-rel-313",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 2,
+      "tags": [
+        "bible",
+        "new testament",
+        "early church"
+      ],
+      "text": "This book of the Bible, like the Gospel of Luke, is addressed to Theophilus. It describes the stoning of Stephen, the coming of the Holy Spirit at Pentecost, and Paul's shipwreck on Malta. It also tells how Saul was blinded on the road to Damascus. For 10 points, name this New Testament book about the early church, which follows the four Gospels.",
+      "answer": "Acts of the Apostles",
+      "accept": [
+        "Acts",
+        "Book of Acts"
+      ]
+    },
+    {
+      "id": "rel-rel-314",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 2,
+      "tags": [
+        "bible",
+        "old testament",
+        "judaism"
+      ],
+      "text": "This book of the Bible never mentions God by name. Queen Vashti is banished for refusing King Ahasuerus's order to appear at his feast. Mordecai's young cousin becomes queen and foils Haman's plot to destroy the Jews of Persia. For 10 points, name this book whose story is celebrated on the holiday of Purim.",
+      "answer": "Book of Esther",
+      "accept": [
+        "Esther"
+      ]
+    },
+    {
+      "id": "rel-rel-315",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 1,
+      "tags": [
+        "hinduism",
+        "festivals",
+        "india"
+      ],
+      "text": "One story behind this festival tells of the demoness Holika, who burned in a fire while the boy Prahlada, a devotee of Vishnu, came out unharmed; bonfires are lit on the night before it. Krishna is said to have playfully smeared color on Radha. For 10 points, name this Hindu spring festival in which people throw colored powder and water at one another.",
+      "answer": "Holi",
+      "accept": []
+    },
+    {
+      "id": "rel-rel-316",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 1,
+      "tags": [
+        "bible",
+        "old testament",
+        "suffering"
+      ],
+      "text": "In this book of the Bible, Eliphaz, Bildad and Zophar insist the title character must have sinned, and a younger man, Elihu, speaks after them. God answers out of a whirlwind and describes Behemoth and Leviathan. For 10 points, name this man from the land of Uz who keeps his faith after Satan is allowed to take away his children, his wealth and his health.",
+      "answer": "Job",
+      "accept": [
+        "Book of Job"
+      ]
+    },
+    {
+      "id": "rel-rel-317",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 1,
+      "tags": [
+        "bible",
+        "old testament",
+        "prophets"
+      ],
+      "text": "This prophet, the son of Amittai, boarded a ship at Joppa bound for Tarshish to escape God's command. Sailors threw him overboard in a storm, and he spent three days inside a great fish. His book is read on Yom Kippur. For 10 points, name this prophet sent to warn the city of Nineveh.",
+      "answer": "Jonah",
+      "accept": [
+        "Book of Jonah"
+      ]
+    },
+    {
+      "id": "rel-rel-318",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 2,
+      "tags": [
+        "japan",
+        "world religions",
+        "kami"
+      ],
+      "text": "In this religion's creation story, Izanagi visits his dead wife Izanami in the underworld Yomi. The sun goddess Amaterasu, its chief deity, is honored at the Grand Shrine of Ise, and Inari is the god of rice. Its shrines are marked by gateways called torii. For 10 points, name this native religion of Japan centered on spirits called kami.",
+      "answer": "Shinto",
+      "accept": [
+        "Shintoism"
+      ]
+    },
+    {
+      "id": "rel-rel-319",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 1,
+      "tags": [
+        "bible",
+        "new testament",
+        "jesus"
+      ],
+      "text": "Dietrich Bonhoeffer drew on this speech in The Cost of Discipleship. In it, the speaker tells listeners to turn the other cheek and calls them the salt of the earth and the light of the world. It begins with the Beatitudes and includes the Lord's Prayer. For 10 points, name this sermon of Jesus in chapters five through seven of the Gospel of Matthew.",
+      "answer": "Sermon on the Mount",
+      "accept": []
+    },
+    {
+      "id": "rel-rel-320",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 1,
+      "tags": [
+        "islam",
+        "prophets",
+        "arabia"
+      ],
+      "text": "This man's first wife, Khadija, was a wealthy merchant, and his close companion Abu Bakr became the first caliph. On the Night Journey, he rode the winged steed Buraq from Mecca to Jerusalem. In 622 he moved from Mecca to Yathrib, later called Medina, in the Hijra. For 10 points, name this prophet of Islam, who received the Quran.",
+      "answer": "Muhammad",
+      "accept": [
+        "Mohammed",
+        "Prophet Muhammad"
+      ]
+    },
+    {
+      "id": "rel-myth-301",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "hindu",
+        "gods",
+        "india"
+      ],
+      "text": "This god drank the poison Halahala to save the world, and it turned his throat blue. As Nataraja he is shown dancing on the dwarf Apasmara, and he rides the bull Nandi. He lives on Mount Kailash with his wife Parvati and their son Ganesha. For 10 points, name this Hindu god called the Destroyer, a member of the Trimurti.",
+      "answer": "Shiva",
+      "accept": [
+        "Siva",
+        "Mahadeva"
+      ]
+    },
+    {
+      "id": "rel-myth-302",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "norse",
+        "gods"
+      ],
+      "text": "This god hung himself on the world tree Yggdrasil for nine nights to learn the runes, and gave up an eye to drink from Mimir's well. He carries the spear Gungnir and rides the eight-legged horse Sleipnir, and at Ragnarök he will be swallowed by the wolf Fenrir. For 10 points, name this chief of the Norse gods, who rules Valhalla.",
+      "answer": "Odin",
+      "accept": [
+        "Woden",
+        "Wotan",
+        "Odinn"
+      ]
+    },
+    {
+      "id": "rel-myth-303",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "greek",
+        "gods",
+        "wine"
+      ],
+      "text": "This god's mother, Semele, burned up when she saw Zeus in his true form, so Zeus sewed the unborn baby into his own thigh. King Pentheus of Thebes was torn apart by this god's female followers, the Maenads. He married Ariadne after Theseus left her on Naxos. For 10 points, name this Greek god of wine.",
+      "answer": "Dionysus",
+      "accept": [
+        "Bacchus",
+        "Dionysos"
+      ]
+    },
+    {
+      "id": "rel-myth-304",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "greek",
+        "heroes",
+        "athens"
+      ],
+      "text": "This hero killed the bandits Sinis and Procrustes on the road to Athens. He and Pirithous were trapped in Chairs of Forgetfulness when they tried to kidnap Persephone. Ariadne's thread let him escape the Labyrinth, but his father Aegeus leapt into the sea when he forgot to change his sails. For 10 points, name this Athenian hero who killed the Minotaur.",
+      "answer": "Theseus",
+      "accept": []
+    },
+    {
+      "id": "rel-myth-305",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "egyptian",
+        "gods",
+        "falcons"
+      ],
+      "text": "This god fought his uncle Set for eighty years for the throne of Egypt and lost an eye, which was later healed. As a child he is called Harpocrates. Pharaohs were seen as his living form, and his great temple stands at Edfu. For 10 points, name this falcon-headed son of Osiris and Isis.",
+      "answer": "Horus",
+      "accept": [
+        "Heru"
+      ]
+    },
+    {
+      "id": "rel-myth-306",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "egyptian",
+        "goddesses",
+        "magic"
+      ],
+      "text": "This goddess tricked the sun god Ra into revealing his secret name. With her sister Nephthys, she searched for the pieces of her husband's body after Set killed him. She is often shown nursing her son Horus. For 10 points, name this Egyptian goddess of magic, the wife of Osiris.",
+      "answer": "Isis",
+      "accept": [
+        "Aset"
+      ]
+    },
+    {
+      "id": "rel-myth-307",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "greek",
+        "heroes",
+        "monsters"
+      ],
+      "text": "This hero's grandfather Acrisius locked his mother Danaë away, but Zeus came to her as a shower of gold. Polydectes, king of Seriphos, sent him on a quest, and he stole the single eye shared by the three Graeae. He rescued Andromeda from the sea monster Cetus. For 10 points, name this Greek hero who beheaded Medusa.",
+      "answer": "Perseus",
+      "accept": []
+    },
+    {
+      "id": "rel-myth-308",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "greek",
+        "gods",
+        "sea"
+      ],
+      "text": "This god lost a contest for Athens to Athena; he offered a saltwater spring, but she offered an olive tree. Because Odysseus blinded his son Polyphemus, he kept Odysseus at sea for years. His wife is Amphitrite. For 10 points, name this Greek god of the sea, who carries a trident.",
+      "answer": "Poseidon",
+      "accept": [
+        "Neptune"
+      ]
+    },
+    {
+      "id": "rel-myth-309",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "roman",
+        "heroes",
+        "trojan war"
+      ],
+      "text": "This hero carried his father Anchises out of burning Troy but lost his wife Creusa. In Carthage, Queen Dido killed herself after he left her. In Italy, he married Lavinia and killed Turnus in single combat. For 10 points, name this son of Venus, the Trojan hero of Virgil's epic.",
+      "answer": "Aeneas",
+      "accept": []
+    },
+    {
+      "id": "rel-myth-310",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "greek",
+        "thebes",
+        "tragedy"
+      ],
+      "text": "As a baby, this man was left to die on Mount Cithaeron with his ankles pinned, but he was raised by King Polybus of Corinth. He killed his father Laius at a crossroads and solved the riddle of the Sphinx. He died at Colonus near Athens. For 10 points, name this king of Thebes who unknowingly married his mother, Jocasta.",
+      "answer": "Oedipus",
+      "accept": []
+    },
+    {
+      "id": "rel-myth-311",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 2,
+      "tags": [
+        "native american",
+        "tricksters",
+        "animals"
+      ],
+      "text": "In a Navajo story, this trickster grew impatient as the stars were being carefully placed and flung the rest across the sky. In many western Native American stories, this animal steals fire for people and brings death into the world. For 10 points, name this trickster of Native American myth, a wild relative of the dog.",
+      "answer": "Coyote",
+      "accept": []
+    },
+    {
+      "id": "rel-myth-312",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "hindu",
+        "gods",
+        "india"
+      ],
+      "text": "In one story, this god wrote down the Mahabharata as the sage Vyasa dictated it, breaking off one of his tusks to use as a pen. He won a race around the world against his brother Kartikeya by simply walking around his parents, Shiva and Parvati. For 10 points, name this elephant-headed Hindu god, the remover of obstacles.",
+      "answer": "Ganesha",
+      "accept": [
+        "Ganesh",
+        "Ganapati"
+      ]
+    },
+    {
+      "id": "rel-myth-313",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "greek",
+        "gods",
+        "fire"
+      ],
+      "text": "This god was thrown off Mount Olympus and landed on the island of Lemnos. He caught his wife Aphrodite with Ares in an invisible net. He forged the armor of Achilles. For 10 points, name this lame Greek god of the forge, called Vulcan by the Romans.",
+      "answer": "Hephaestus",
+      "accept": [
+        "Vulcan",
+        "Hephaistos"
+      ]
+    },
+    {
+      "id": "rel-myth-314",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 2,
+      "tags": [
+        "norse",
+        "gods",
+        "ragnarok"
+      ],
+      "text": "This god was born of nine mothers, and under the name Rig he fathered the three classes of people, Thrall, Karl and Jarl. He can hear grass growing and guards the rainbow bridge Bifrost. At Ragnarök he will blow the horn Gjallarhorn, and he and Loki will kill each other. For 10 points, name this watchman of the Norse gods.",
+      "answer": "Heimdall",
+      "accept": [
+        "Heimdallr"
+      ]
+    },
+    {
+      "id": "rel-myth-315",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 2,
+      "tags": [
+        "greek",
+        "heroines",
+        "hunting"
+      ],
+      "text": "This huntress drew first blood against the Calydonian Boar, and Meleager gave her its hide. Abandoned as a baby, she was nursed by a she-bear. Her suitor Hippomenes beat her in a footrace by dropping golden apples from Aphrodite. For 10 points, name this swift-footed heroine of Greek myth.",
+      "answer": "Atalanta",
+      "accept": [
+        "Atalante"
+      ]
+    },
+    {
+      "id": "rel-myth-316",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 2,
+      "tags": [
+        "mesopotamian",
+        "goddesses",
+        "underworld"
+      ],
+      "text": "This goddess descended to the underworld ruled by her sister Ereshkigal, giving up something at each of seven gates. Her lover Tammuz, or Dumuzi, was sent to the underworld in her place. When Gilgamesh rejected her, she sent the Bull of Heaven against him. For 10 points, name this Mesopotamian goddess of love and war, called Inanna by the Sumerians.",
+      "answer": "Ishtar",
+      "accept": [
+        "Inanna"
+      ]
+    },
+    {
+      "id": "rel-myth-317",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 2,
+      "tags": [
+        "irish",
+        "celtic",
+        "heroes"
+      ],
+      "text": "This hero trained with the warrior woman Scáthach, who gave him the barbed spear Gáe Bulg. He killed his own son Connla and his foster brother Ferdiad. Single-handed, he defended Ulster against Queen Medb's army in The Cattle Raid of Cooley. For 10 points, name this hero of Irish myth, who took his name after killing a smith's guard dog.",
+      "answer": "Cú Chulainn",
+      "accept": [
+        "Cuchulainn",
+        "Cu Chulainn",
+        "Cuchulain",
+        "Setanta"
+      ]
+    },
+    {
+      "id": "rel-myth-318",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "greek",
+        "heroes",
+        "quests"
+      ],
+      "text": "This hero lost a sandal crossing a river, the sign his uncle Pelias had been warned about. On his voyage he passed through the clashing rocks called the Symplegades and was helped by the daughter of King Aeetes of Colchis, whom he later abandoned to marry a princess of Corinth. For 10 points, name this leader of the Argonauts, who won the Golden Fleece with Medea's help.",
+      "answer": "Jason",
+      "accept": []
+    },
+    {
+      "id": "rel-myth-319",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "greek",
+        "music",
+        "underworld"
+      ],
+      "text": "This son of the Muse Calliope drowned out the Sirens' song with his lyre while sailing with the Argonauts. Maenads tore him apart, and his head floated, still singing, to the island of Lesbos. He nearly led his wife out of the underworld but looked back too soon. For 10 points, name this Greek musician who tried to bring back Eurydice.",
+      "answer": "Orpheus",
+      "accept": []
+    },
+    {
+      "id": "rel-myth-320",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 2,
+      "tags": [
+        "african",
+        "tricksters",
+        "ghana"
+      ],
+      "text": "In Ashanti stories, this trickster bought all the world's stories from the sky god Nyame by capturing Osebo the leopard, the Mmoboro hornets and the python Onini. His son is Ntikuma. For 10 points, name this West African trickster who usually takes the form of a spider.",
+      "answer": "Anansi",
+      "accept": [
+        "Ananse",
+        "Kwaku Anansi"
+      ]
+    }
+  ]
+}

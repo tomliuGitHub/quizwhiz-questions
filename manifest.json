@@ -9,10 +9,10 @@
     },
     {
       "id": "core",
-      "version": 1,
+      "version": 2,
       "url": "packs/core.json",
       "count": 44,
-      "sha256": "6fbcfd3aaaaf3d7ee1fa274e1e55d0b42caeb6d1323e9144b38ba7e919dc54b5"
+      "sha256": "5def600d0ebf26603704bbb4fe315540140d7525af6c56c932c59574eff168c7"
     },
     {
       "id": "expansion-1",
@@ -22,11 +22,32 @@
       "sha256": "2fe6972492980267d2689bc278e3a6fe1bee5bea412dbf486fd71ed5d0ba43b5"
     },
     {
+      "id": "fine-arts-2",
+      "version": 1,
+      "url": "packs/fine-arts-2.json",
+      "count": 40,
+      "sha256": "831e2a2e1ffb4cfad8b3c258f215d2a14ed18db85dffc21d87dbce5680392ba3"
+    },
+    {
       "id": "geo-social-1",
       "version": 2,
       "url": "packs/geo-social-1.json",
       "count": 52,
       "sha256": "9b5cc93a95741df8e2232ba80230f5dccf858357499d01cb4f9ede49fe1a8bfe"
+    },
+    {
+      "id": "hard-1",
+      "version": 1,
+      "url": "packs/hard-1.json",
+      "count": 40,
+      "sha256": "2982da1f66b27d3b40b31352c7a657aa70a4e99fc142672b3a6be368ef76beab"
+    },
+    {
+      "id": "hard-2",
+      "version": 1,
+      "url": "packs/hard-2.json",
+      "count": 40,
+      "sha256": "45bda28087bd20c205a389eb3aecf640d744edad108237a7f066f7598b7a5d10"
     },
     {
       "id": "history-1",
@@ -36,6 +57,20 @@
       "sha256": "3eff6bb783407f724b3710d69b4fe479f6a972b3b6f0e0e5976b8fdd13c4901a"
     },
     {
+      "id": "history-2",
+      "version": 1,
+      "url": "packs/history-2.json",
+      "count": 40,
+      "sha256": "fc0d4b24a3e2c9862a2c5601d1714693fa031564c98b0d7e184a9c1b8b7e0858"
+    },
+    {
+      "id": "history-3",
+      "version": 1,
+      "url": "packs/history-3.json",
+      "count": 40,
+      "sha256": "44a722a58217c1c41044b0b9fd2276789ae16482b2ceba073d88315981caf739"
+    },
+    {
       "id": "literature-1",
       "version": 1,
       "url": "packs/literature-1.json",
@@ -43,11 +78,60 @@
       "sha256": "41f0de37c998715931304f3372ec20fb03748809c16efdebbd0a57a46fd1d240"
     },
     {
+      "id": "literature-2",
+      "version": 1,
+      "url": "packs/literature-2.json",
+      "count": 70,
+      "sha256": "6d501a4b938db8dca483e81ed036b76f67669b97016bdf2b872ced37d5cb7ede"
+    },
+    {
+      "id": "mix-2",
+      "version": 1,
+      "url": "packs/mix-2.json",
+      "count": 45,
+      "sha256": "5b4d5363e0cfd58eedc0078cf9e4e7e5bdb8008812fee26b2934345da6f995af"
+    },
+    {
+      "id": "mix-3",
+      "version": 1,
+      "url": "packs/mix-3.json",
+      "count": 40,
+      "sha256": "98c72cdef525d3987b3e037c5156a7ac1d658bd01a2bb5188193e33809f42c2b"
+    },
+    {
+      "id": "philosophy-social-2",
+      "version": 1,
+      "url": "packs/philosophy-social-2.json",
+      "count": 40,
+      "sha256": "2d96e6a30763aef0466564f4cde8d95e3bcf7d1be049893cf5dcad8006f67118"
+    },
+    {
+      "id": "religion-myth-2",
+      "version": 1,
+      "url": "packs/religion-myth-2.json",
+      "count": 40,
+      "sha256": "b4e9aa792e1f570a53cce3530dc4e3713965f89d60b7fe1e58ac6312e8281153"
+    },
+    {
       "id": "science-1",
       "version": 2,
       "url": "packs/science-1.json",
       "count": 52,
       "sha256": "8c40dfbcf936f8d60d33f758ff116d780246941531b0d863a4e01ca38fd84c20"
+    },
+    {
+      "id": "science-2",
+      "version": 1,
+      "url": "packs/science-2.json",
+      "count": 40,
+      "sha256": "f8f89993ff73fc124de9e619ce06880d36994924a83b7ad123bf20dd1bc7a0fa"
+    },
+    {
+      "id": "science-3",
+      "version": 1,
+      "url": "packs/science-3.json",
+      "count": 40,
+      "sha256": "494bfcd023c92bcb10f190fac59ad10439a1aae894fb2302fff0ad56ed206a0b"
     }
   ]
 }

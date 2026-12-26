@@ -1,0 +1,631 @@
+{
+  "id": "mix-3",
+  "version": 1,
+  "title": "Mixed Bag 3",
+  "questions": [
+    {
+      "id": "geo-phys-501",
+      "category": "Geography",
+      "subcategory": "Physical Geography",
+      "difficulty": 2,
+      "tags": [
+        "asia",
+        "deserts"
+      ],
+      "text": "China's Three-North Shelter Forest Program, nicknamed the Great Green Wall, tries to stop this desert from spreading. It lies in the rain shadow of the Tibetan Plateau, and the Oyu Tolgoi copper mine sits in its southern part. At the Flaming Cliffs, Roy Chapman Andrews found the first known nests of dinosaur eggs. For 10 points, name this cold desert of Mongolia and northern China, home to wild Bactrian camels.",
+      "answer": "Gobi Desert",
+      "accept": [
+        "Gobi"
+      ]
+    },
+    {
+      "id": "geo-phys-502",
+      "category": "Geography",
+      "subcategory": "Physical Geography",
+      "difficulty": 1,
+      "tags": [
+        "asia",
+        "europe",
+        "lakes"
+      ],
+      "text": "The Garabogazkol bay on this body of water's eastern shore is so salty that almost nothing lives in it. The Alborz Mountains rise along its southern coast, and the oil city of Baku stands on its Absheron Peninsula. The Volga and Ural rivers flow into it. For 10 points, name this body of water bordered by Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan, the largest lake on Earth by area.",
+      "answer": "Caspian Sea",
+      "accept": [
+        "Caspian"
+      ]
+    },
+    {
+      "id": "geo-world-501",
+      "category": "Geography",
+      "subcategory": "World Geography",
+      "difficulty": 1,
+      "tags": [
+        "africa",
+        "islands"
+      ],
+      "text": "The Pangalanes Canal runs for hundreds of miles along this island's eastern coast, and Lake Alaotra is its largest lake. Its people speak Malagasy, an Austronesian language related to languages of Borneo. A famous dirt road in its west is lined with giant baobab trees. For 10 points, name this island nation across the Mozambique Channel from Africa, with capital Antananarivo, the only native home of lemurs.",
+      "answer": "Madagascar",
+      "accept": []
+    },
+    {
+      "id": "geo-phys-503",
+      "category": "Geography",
+      "subcategory": "Physical Geography",
+      "difficulty": 1,
+      "tags": [
+        "europe",
+        "seas"
+      ],
+      "text": "Below a depth of about 150 meters, this sea's water holds almost no oxygen and is full of hydrogen sulfide. The Kerch Strait links it to the Sea of Azov, and the ancient Greeks called it the Euxine. Its ports include Odessa and Sevastopol, and Sochi on its coast hosted the 2014 Winter Olympics. For 10 points, name this sea joined to the Sea of Marmara by the Bosporus.",
+      "answer": "Black Sea",
+      "accept": []
+    },
+    {
+      "id": "geo-phys-504",
+      "category": "Geography",
+      "subcategory": "Physical Geography",
+      "difficulty": 2,
+      "tags": [
+        "africa",
+        "rivers"
+      ],
+      "text": "This river's upper course is called the Lualaba, and Boyoma Falls, once named for Henry Morton Stanley, lies near the city of Kisangani. It is the world's deepest river and crosses the equator twice. It widens into Malebo Pool, where two capital cities face each other across the water. For 10 points, name this central African river that flows past Kinshasa and Brazzaville to the Atlantic.",
+      "answer": "Congo River",
+      "accept": [
+        "Congo",
+        "Zaire River",
+        "Zaire"
+      ]
+    },
+    {
+      "id": "geo-world-502",
+      "category": "Geography",
+      "subcategory": "World Geography",
+      "difficulty": 2,
+      "tags": [
+        "australia",
+        "islands"
+      ],
+      "text": "The convict settlement of Port Arthur on this island is now a museum, and the Black War was fought here between colonists and its Aboriginal people. Its capital stands at the mouth of the Derwent River, and its second city is Launceston. It was first called Van Diemen's Land after Abel Tasman sighted it in 1642. For 10 points, name this Australian island state across the Bass Strait from Victoria, with capital Hobart.",
+      "answer": "Tasmania",
+      "accept": [
+        "Van Diemen's Land"
+      ]
+    },
+    {
+      "id": "geo-phys-505",
+      "category": "Geography",
+      "subcategory": "Physical Geography",
+      "difficulty": 1,
+      "tags": [
+        "south america",
+        "mountains"
+      ],
+      "text": "The Nazca Plate sinking beneath South America raised these mountains. Because Earth bulges at the equator, the summit of Chimborazo in them is the point farthest from Earth's center. They enclose the high Altiplano, with Lake Titicaca and the Salar de Uyuni salt flat. For 10 points, name this longest continental mountain range in the world, whose highest peak is Aconcagua.",
+      "answer": "Andes Mountains",
+      "accept": [
+        "Andes"
+      ]
+    },
+    {
+      "id": "geo-phys-506",
+      "category": "Geography",
+      "subcategory": "Physical Geography",
+      "difficulty": 2,
+      "tags": [
+        "africa",
+        "deserts"
+      ],
+      "text": "The Okavango River never reaches the sea; it spreads into a vast inland delta at the edge of this region. The Makgadikgadi salt pans, once a huge lake, lie on its eastern side. The San people, sometimes called Bushmen, have hunted and gathered here for thousands of years. For 10 points, name this semi-arid sandy region that covers most of Botswana.",
+      "answer": "Kalahari Desert",
+      "accept": [
+        "Kalahari"
+      ]
+    },
+    {
+      "id": "geo-phys-507",
+      "category": "Geography",
+      "subcategory": "Physical Geography",
+      "difficulty": 1,
+      "tags": [
+        "asia",
+        "rivers",
+        "china"
+      ],
+      "text": "This river begins near Geladaindong Peak in the Tanggula Mountains and later passes through Tiger Leaping Gorge. Dongting Lake drains into it, and the Grand Canal connects it to the Yellow River. Its middle course flows past Wuhan, and its mouth is near Shanghai. For 10 points, name this longest river in Asia, the site of the Three Gorges Dam.",
+      "answer": "Yangtze River",
+      "accept": [
+        "Yangtze",
+        "Chang Jiang",
+        "Chang River"
+      ]
+    },
+    {
+      "id": "geo-phys-508",
+      "category": "Geography",
+      "subcategory": "Physical Geography",
+      "difficulty": 2,
+      "tags": [
+        "russia",
+        "mountains"
+      ],
+      "text": "The Pay-Khoy Ridge and the islands of Novaya Zemlya continue this range northward toward the Kara Sea. Nine hikers died mysteriously in it in 1959 at what is now called Dyatlov Pass. Its highest point is Mount Narodnaya, and Yekaterinburg lies on its eastern slope. For 10 points, name this Russian mountain range that traditionally marks the boundary between Europe and Asia.",
+      "answer": "Ural Mountains",
+      "accept": [
+        "Urals"
+      ]
+    },
+    {
+      "id": "lit-world-501",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 2,
+      "tags": [
+        "south africa",
+        "novels",
+        "nobel"
+      ],
+      "text": "In one of this author's novels, the white Smales family flees a revolution and hides in the village of their servant, who keeps the keys to their truck. In another, the businessman Mehring buys a farm outside Johannesburg, and in a third, Rosa follows in the steps of her jailed communist father. For 10 points, name this South African author of July's People, The Conservationist and Burger's Daughter, who won the 1991 Nobel Prize.",
+      "answer": "Nadine Gordimer",
+      "accept": [
+        "Gordimer"
+      ]
+    },
+    {
+      "id": "lit-world-502",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 2,
+      "tags": [
+        "chinese",
+        "novels",
+        "classics"
+      ],
+      "text": "In this novel, the general Guan Yu rides a horse named Red Hare, and the strategist Zhuge Liang borrows arrows from his enemy with boats full of straw. It begins with the Yellow Turban Rebellion and includes the Battle of Red Cliffs, where Cao Cao is defeated. Its heroes Liu Bei, Guan Yu and Zhang Fei swear the Oath of the Peach Garden. For 10 points, name this classic Chinese novel credited to Luo Guanzhong.",
+      "answer": "Romance of the Three Kingdoms",
+      "accept": [
+        "Three Kingdoms",
+        "Sanguo Yanyi"
+      ]
+    },
+    {
+      "id": "lit-world-503",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 3,
+      "tags": [
+        "japanese",
+        "novels",
+        "nobel"
+      ],
+      "text": "In this author's novel The Silent Cry, the brothers Mitsusaburo and Takashi return to their home village in the forest. His first novel, Nip the Buds, Shoot the Kids, follows reform-school boys left in a plague village. In another novel, a man nicknamed Bird dreams of going to Africa while deciding the fate of his newborn son, who has a brain defect. For 10 points, name this Japanese author of A Personal Matter, who won the 1994 Nobel Prize.",
+      "answer": "Kenzaburō Ōe",
+      "accept": [
+        "Kenzaburo Oe",
+        "Oe"
+      ]
+    },
+    {
+      "id": "lit-world-504",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 2,
+      "tags": [
+        "peruvian",
+        "novels",
+        "nobel"
+      ],
+      "text": "In this author's comic novel, the radio writer Pedro Camacho begins mixing up the characters of his soap operas. His first novel, The Time of the Hero, is set among cadets at the Leoncio Prado Military Academy, where a boy called the Jaguar leads a gang. He also wrote Conversation in the Cathedral and The Feast of the Goat, about the dictator Trujillo. For 10 points, name this Peruvian author of Aunt Julia and the Scriptwriter, who won the 2010 Nobel Prize.",
+      "answer": "Mario Vargas Llosa",
+      "accept": [
+        "Vargas Llosa"
+      ]
+    },
+    {
+      "id": "lit-world-505",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 2,
+      "tags": [
+        "mexican",
+        "poetry",
+        "nobel"
+      ],
+      "text": "This poet's long poem Sunstone has 584 lines, matching a cycle of the planet Venus in the Aztec calendar. He resigned as Mexico's ambassador to India after the 1968 Tlatelolco massacre, and his time there inspired The Monkey Grammarian. His essay collection includes The Sons of La Malinche. For 10 points, name this Mexican author of The Labyrinth of Solitude, who won the 1990 Nobel Prize.",
+      "answer": "Octavio Paz",
+      "accept": [
+        "Paz"
+      ]
+    },
+    {
+      "id": "lit-world-506",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 2,
+      "tags": [
+        "south africa",
+        "drama"
+      ],
+      "text": "In one of this playwright's works, the prisoners John and Winston rehearse Antigone on Robben Island. In another, set in a Port Elizabeth tea room, two Black waiters, Sam and Willie, try to teach a white boy named Hally to dance, and Hally turns on Sam. For 10 points, name this South African playwright of The Island, Sizwe Banzi Is Dead and Master Harold and the Boys.",
+      "answer": "Athol Fugard",
+      "accept": [
+        "Fugard"
+      ]
+    },
+    {
+      "id": "lit-world-507",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 3,
+      "tags": [
+        "mexican",
+        "novels"
+      ],
+      "text": "In one of this author's novellas, the young historian Felipe Montero answers an advertisement and moves into the house of the aged widow Consuelo, whose beautiful niece may be Consuelo herself. In another of his novels, the American schoolteacher Harriet Winslow meets the writer Ambrose Bierce and General Arroyo during the Mexican Revolution. For 10 points, name this Mexican author of Aura, The Old Gringo and The Death of Artemio Cruz.",
+      "answer": "Carlos Fuentes",
+      "accept": [
+        "Fuentes"
+      ]
+    },
+    {
+      "id": "lit-world-508",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 1,
+      "tags": [
+        "afghan",
+        "novels"
+      ],
+      "text": "In this novel, the bully Assef attacks with brass knuckles, and much later the narrator rescues Assef's young prisoner, Sohrab. The narrator's father's friend Rahim Khan calls him back from San Francisco, telling him, There is a way to be good again. The narrator had failed to help his Hazara friend, who promised, For you, a thousand times over. For 10 points, name this novel by Khaled Hosseini about Amir and Hassan in Kabul.",
+      "answer": "The Kite Runner",
+      "accept": []
+    },
+    {
+      "id": "lit-world-509",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 1,
+      "tags": [
+        "colombian",
+        "novels",
+        "nobel"
+      ],
+      "text": "In one of this author's novels, the Vicario brothers announce to the whole town that they will kill Santiago Nasar. In another, Florentino Ariza waits more than fifty years for Fermina Daza after her husband, Dr. Juvenal Urbino, dies. His short story A Very Old Man with Enormous Wings follows a winged stranger kept in a chicken coop. For 10 points, name this Colombian author of Chronicle of a Death Foretold and Love in the Time of Cholera.",
+      "answer": "Gabriel García Márquez",
+      "accept": [
+        "Gabriel Garcia Marquez",
+        "García Márquez",
+        "Garcia Marquez",
+        "Gabo"
+      ]
+    },
+    {
+      "id": "lit-am-501",
+      "category": "Literature",
+      "subcategory": "American Literature",
+      "difficulty": 2,
+      "tags": [
+        "short stories",
+        "pulitzer"
+      ],
+      "text": "In this author's story This Blessed House, a couple keeps finding Christian objects in their new home. In another, the tour guide Mr. Kapasi fantasizes about Mrs. Das, who confesses a secret to him. Her novel The Namesake follows Gogol Ganguli, named after a Russian writer, and she later wrote The Lowland. For 10 points, name this author whose collection Interpreter of Maladies won the 2000 Pulitzer Prize.",
+      "answer": "Jhumpa Lahiri",
+      "accept": [
+        "Lahiri"
+      ]
+    },
+    {
+      "id": "fa-dance-501",
+      "category": "Fine Arts",
+      "subcategory": "Dance",
+      "difficulty": 1,
+      "tags": [
+        "ballet",
+        "russian"
+      ],
+      "text": "A famous revival of this ballet, staged in 1895 by Marius Petipa and Lev Ivanov, used a score revised by Riccardo Drigo after its composer's death. Its Act Three includes thirty-two whipping turns called fouettés, danced by a dark double who tricks Prince Siegfried. The sorcerer Von Rothbart has cursed its heroine, Odette. For 10 points, name this Tchaikovsky ballet about a princess turned into a white bird.",
+      "answer": "Swan Lake",
+      "accept": [
+        "Lebedinoye ozero"
+      ]
+    },
+    {
+      "id": "fa-dance-502",
+      "category": "Fine Arts",
+      "subcategory": "Dance",
+      "difficulty": 1,
+      "tags": [
+        "ballet",
+        "russian",
+        "christmas"
+      ],
+      "text": "George Balanchine's 1954 staging of this ballet made it a Christmas tradition in America. Its score includes a Trepak, or Russian dance, and the Waltz of the Flowers, and its composer used the new celesta for a solo in the Land of Sweets. Its heroine's godfather, Drosselmeyer, gives her a gift that comes to life to fight the Mouse King. For 10 points, name this Tchaikovsky ballet about Clara and her toy soldier, which includes the Dance of the Sugar Plum Fairy.",
+      "answer": "The Nutcracker",
+      "accept": [
+        "Nutcracker"
+      ]
+    },
+    {
+      "id": "fa-dance-503",
+      "category": "Fine Arts",
+      "subcategory": "Dance",
+      "difficulty": 1,
+      "tags": [
+        "musicals",
+        "american"
+      ],
+      "text": "Jerome Robbins choreographed this musical, whose book was written by Arthur Laurents and whose lyrics were Stephen Sondheim's first on Broadway. Its songs include I Feel Pretty, Tonight, and America, sung by Anita. It retells Romeo and Juliet on New York's Upper West Side, with rival gangs called the Jets and the Sharks. For 10 points, name this 1957 musical by Leonard Bernstein about Tony and Maria.",
+      "answer": "West Side Story",
+      "accept": []
+    },
+    {
+      "id": "fa-film-501",
+      "category": "Fine Arts",
+      "subcategory": "Film & Photography",
+      "difficulty": 1,
+      "tags": [
+        "american",
+        "1940s"
+      ],
+      "text": "Cinematographer Gregg Toland used deep focus throughout this film, in which the reporter Jerry Thompson interviews the people who knew its title character. That character builds a giant estate called Xanadu and pushes his second wife, Susan Alexander, into a failed opera career. For 10 points, name this 1941 Orson Welles film, modeled partly on William Randolph Hearst, in which a dying newspaper tycoon whispers, Rosebud.",
+      "answer": "Citizen Kane",
+      "accept": []
+    },
+    {
+      "id": "fa-film-502",
+      "category": "Fine Arts",
+      "subcategory": "Film & Photography",
+      "difficulty": 2,
+      "tags": [
+        "japanese",
+        "directors"
+      ],
+      "text": "Sergio Leone remade one of this director's films as A Fistful of Dollars, and George Lucas drew on his film The Hidden Fortress for Star Wars. He set Macbeth in feudal Japan in Throne of Blood and King Lear in Ran, and often cast Toshiro Mifune. For 10 points, name this Japanese director of Rashomon and Seven Samurai.",
+      "answer": "Akira Kurosawa",
+      "accept": [
+        "Kurosawa"
+      ]
+    },
+    {
+      "id": "fa-film-503",
+      "category": "Fine Arts",
+      "subcategory": "Film & Photography",
+      "difficulty": 1,
+      "tags": [
+        "silent film",
+        "comedy"
+      ],
+      "text": "This filmmaker played both a Jewish barber and the dictator Adenoid Hynkel in a 1940 satire of Adolf Hitler. In one of his films, he gets caught in the gears of a factory machine; in another, he cooks and eats his own boot in the Klondike. For 10 points, name this British-born star of Modern Times, The Gold Rush and City Lights, who played a character called the Little Tramp.",
+      "answer": "Charlie Chaplin",
+      "accept": [
+        "Chaplin",
+        "Charles Chaplin"
+      ]
+    },
+    {
+      "id": "fa-film-504",
+      "category": "Fine Arts",
+      "subcategory": "Film & Photography",
+      "difficulty": 1,
+      "tags": [
+        "directors",
+        "suspense"
+      ],
+      "text": "This director's Rope was edited to look like a few long, unbroken takes, and in another of his films, Roger Thornhill is chased by a crop-duster plane and across Mount Rushmore. He made brief cameo appearances in most of his films. One of them kills off its apparent star, Janet Leigh as Marion Crane, in a shower at the Bates Motel. For 10 points, name this Master of Suspense who directed Vertigo and Psycho.",
+      "answer": "Alfred Hitchcock",
+      "accept": [
+        "Hitchcock"
+      ]
+    },
+    {
+      "id": "fa-film-505",
+      "category": "Fine Arts",
+      "subcategory": "Film & Photography",
+      "difficulty": 2,
+      "tags": [
+        "photography",
+        "american",
+        "great depression"
+      ],
+      "text": "During World War II, this photographer documented Japanese American internment, including the Manzanar camp, for the War Relocation Authority, which then locked away many of her pictures. With her husband, the economist Paul Taylor, she published An American Exodus. Her 1933 photo White Angel Breadline shows a man in a San Francisco food line. For 10 points, name this Farm Security Administration photographer of Migrant Mother.",
+      "answer": "Dorothea Lange",
+      "accept": [
+        "Lange"
+      ]
+    },
+    {
+      "id": "fa-film-506",
+      "category": "Fine Arts",
+      "subcategory": "Film & Photography",
+      "difficulty": 1,
+      "tags": [
+        "american",
+        "1940s",
+        "world war ii"
+      ],
+      "text": "In this film's most famous scene, refugees in a nightclub drown out German officers singing Die Wacht am Rhein by singing La Marseillaise. Peter Lorre plays Ugarte, who has stolen two letters of transit, and the police captain Renault tells his men to round up the usual suspects. For 10 points, name this 1942 film in which Sam plays As Time Goes By for Rick Blaine and Ilsa Lund.",
+      "answer": "Casablanca",
+      "accept": []
+    },
+    {
+      "id": "fa-opera-501",
+      "category": "Fine Arts",
+      "subcategory": "Opera",
+      "difficulty": 2,
+      "tags": [
+        "italian",
+        "puccini"
+      ],
+      "text": "The first act of this opera ends with a Te Deum, and in it the painter Mario Cavaradossi sings Recondita armonia while painting Mary Magdalene. Its villain, the police chief Baron Scarpia, hunts the escaped prisoner Angelotti. Its title character sings Vissi d'arte, stabs Scarpia, and finally leaps from the walls of the Castel Sant'Angelo. For 10 points, name this Puccini opera about a Roman singer.",
+      "answer": "Tosca",
+      "accept": []
+    },
+    {
+      "id": "hist-am-501",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 2,
+      "tags": [
+        "19th century",
+        "senate",
+        "orators"
+      ],
+      "text": "This man argued the Dartmouth College case before the Supreme Court, saying, It is, Sir, a small college, and yet there are those who love it. His treaty with Lord Ashburton settled the border of Maine. He angered abolitionists with his Seventh of March speech backing the Compromise of 1850. For 10 points, name this Massachusetts senator who ended his reply to Robert Hayne with, Liberty and Union, now and forever, one and inseparable.",
+      "answer": "Daniel Webster",
+      "accept": [
+        "Webster"
+      ]
+    },
+    {
+      "id": "hist-am-502",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "presidents",
+        "20th century",
+        "cold war"
+      ],
+      "text": "As governor of California, this man signed the Mulford Act banning the open carrying of loaded guns. He told his wife, Honey, I forgot to duck, after John Hinckley Jr. shot him in 1981. He became a political star with A Time for Choosing, a 1964 speech for Barry Goldwater. For 10 points, name this president who fired striking air traffic controllers and said in Berlin, Mr. Gorbachev, tear down this wall.",
+      "answer": "Ronald Reagan",
+      "accept": [
+        "Reagan"
+      ]
+    },
+    {
+      "id": "hist-am-503",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "generals",
+        "world war ii",
+        "korean war"
+      ],
+      "text": "This general led troops that drove the Bonus Army out of Washington in 1932. After leaving the Philippines in 1942, he promised, I shall return. In 1950 he planned a surprise landing at Inchon, but he was later replaced by Matthew Ridgway. For 10 points, name this American general who ran the occupation of Japan and was fired by Harry Truman, later telling Congress that old soldiers never die, they just fade away.",
+      "answer": "Douglas MacArthur",
+      "accept": [
+        "MacArthur"
+      ]
+    },
+    {
+      "id": "hist-am-504",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "presidents",
+        "20th century"
+      ],
+      "text": "This president rose in politics with help from Tom Pendergast's Kansas City machine. In 1950, Puerto Rican nationalists tried to kill him at Blair House. He signed Executive Order 9981, ending segregation in the armed forces, and was famously misreported by the Chicago Tribune as having lost the 1948 election to Thomas Dewey. For 10 points, name this president of the Fair Deal who kept a sign saying, The buck stops here.",
+      "answer": "Harry S. Truman",
+      "accept": [
+        "Harry Truman",
+        "Truman"
+      ]
+    },
+    {
+      "id": "hist-am-505",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "revolution",
+        "battles"
+      ],
+      "text": "This battle came after the Comte de Grasse defeated a British fleet at the Battle of the Chesapeake. Alexander Hamilton led the night attack on Redoubt Number 10, and the Comte de Rochambeau's French army fought alongside the Americans. Charles O'Hara handed over the British sword to Benjamin Lincoln. For 10 points, name this 1781 siege in Virginia that ended with the surrender of Lord Cornwallis.",
+      "answer": "Battle of Yorktown",
+      "accept": [
+        "Siege of Yorktown",
+        "Yorktown"
+      ]
+    },
+    {
+      "id": "hist-am-506",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 2,
+      "tags": [
+        "political machines",
+        "new york"
+      ],
+      "text": "Carmine DeSapio was the last boss of this organization. One of its members, George Washington Plunkitt, defended what he called honest graft. Samuel Tilden became famous for prosecuting its leader, who was also mocked in Thomas Nast's cartoons in Harper's Weekly. For 10 points, name this Democratic political machine of New York City, once led by Boss William Tweed.",
+      "answer": "Tammany Hall",
+      "accept": [
+        "Tammany",
+        "Society of St. Tammany"
+      ]
+    },
+    {
+      "id": "hist-am-507",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 2,
+      "tags": [
+        "world war ii",
+        "pacific",
+        "battles"
+      ],
+      "text": "Before this battle, Joseph Rochefort's codebreakers at Station HYPO learned the target, called AF, by tricking the enemy into reporting a water shortage there. Raymond Spruance took command when William Halsey fell ill. The Hiryu was the last of four Japanese aircraft carriers sunk in it, while the US lost the carrier Yorktown. For 10 points, name this June 1942 battle that turned the tide of the Pacific war.",
+      "answer": "Battle of Midway",
+      "accept": [
+        "Midway"
+      ]
+    },
+    {
+      "id": "hist-am-508",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 2,
+      "tags": [
+        "revolution",
+        "battles"
+      ],
+      "text": "During this campaign, Barry St. Leger's army was turned back at Fort Stanwix, and the rifleman Timothy Murphy shot the British general Simon Fraser. It included the fighting at Freeman's Farm and Bemis Heights, where Benedict Arnold was wounded in the leg. For 10 points, name this 1777 American victory, won under Horatio Gates, where John Burgoyne surrendered, which convinced France to join the war.",
+      "answer": "Battles of Saratoga",
+      "accept": [
+        "Saratoga",
+        "Battle of Saratoga",
+        "Saratoga campaign"
+      ]
+    },
+    {
+      "id": "hist-am-509",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 2,
+      "tags": [
+        "labor",
+        "chicago",
+        "19th century"
+      ],
+      "text": "Governor John Peter Altgeld pardoned three men convicted after this event, including Samuel Fielden and Oscar Neebe. Louis Lingg killed himself in jail before he could be hanged, and August Spies, editor of the Arbeiter-Zeitung, was executed. It began as a rally after police shot strikers at the McCormick works. For 10 points, name this 1886 Chicago event in which a bomb killed police officer Mathias Degan.",
+      "answer": "Haymarket affair",
+      "accept": [
+        "Haymarket riot",
+        "Haymarket Square riot",
+        "Haymarket massacre",
+        "Haymarket"
+      ]
+    },
+    {
+      "id": "hist-am-510",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "women",
+        "civil rights",
+        "amendments"
+      ],
+      "text": "In Minor v. Happersett, the Supreme Court ruled that the Constitution did not guarantee this right. Wyoming Territory granted it in 1869, and Alice Paul's Silent Sentinels picketed the White House to demand it. Elizabeth Cady Stanton called for it in the Declaration of Sentiments at Seneca Falls. For 10 points, name this cause, won nationwide in 1920 by the Nineteenth Amendment.",
+      "answer": "Women's suffrage",
+      "accept": [
+        "women's right to vote",
+        "votes for women",
+        "woman suffrage",
+        "Nineteenth Amendment"
+      ]
+    }
+  ]
+}

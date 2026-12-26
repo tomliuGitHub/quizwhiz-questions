@@ -1,0 +1,648 @@
+{
+  "id": "hard-2",
+  "version": 1,
+  "title": "Hard Mix 2",
+  "questions": [
+    {
+      "id": "hist-am-421",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 3,
+      "tags": [
+        "presidents",
+        "civil war",
+        "hard"
+      ],
+      "text": "This man opened his 1858 Senate race against Stephen Douglas with a speech warning that a house divided against itself cannot stand, and he lost that race. In his Cooper Union address he argued that the Founders meant to limit slavery. He suspended habeas corpus early in the Civil War and beat George McClellan in 1864. For 10 points, name this president who gave the Gettysburg Address and was shot by John Wilkes Booth.",
+      "answer": "Abraham Lincoln",
+      "accept": [
+        "Lincoln"
+      ]
+    },
+    {
+      "id": "hist-eu-421",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 3,
+      "tags": [
+        "reformation",
+        "germany",
+        "hard"
+      ],
+      "text": "This man hid at Wartburg Castle disguised as Junker Jörg, and translated the New Testament into German there. He denounced rebellious peasants in a pamphlet against the murderous, thieving hordes, and married the former nun Katharina von Bora. He refused to recant at the Diet of Worms. For 10 points, name this German monk who posted the Ninety-five Theses.",
+      "answer": "Martin Luther",
+      "accept": [
+        "Luther"
+      ]
+    },
+    {
+      "id": "hist-eu-422",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 3,
+      "tags": [
+        "england",
+        "battles",
+        "normans",
+        "hard"
+      ],
+      "text": "Less than three weeks before this battle, the losing commander had beaten Harald Hardrada at Stamford Bridge. A feigned retreat drew defenders down from Senlac Hill during it, and the Bayeux Tapestry shows a man struck in the eye by an arrow. For 10 points, name this 1066 battle in which William of Normandy defeated Harold Godwinson.",
+      "answer": "Battle of Hastings",
+      "accept": [
+        "Hastings"
+      ]
+    },
+    {
+      "id": "hist-eu-423",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 3,
+      "tags": [
+        "russia",
+        "monarchs",
+        "hard"
+      ],
+      "text": "This ruler toured Western Europe with the Grand Embassy, working under a false name in a Dutch shipyard. He crushed a revolt of the streltsy, and his son Alexei died after being tortured in custody. He taxed beards and won the Great Northern War after beating Charles the Twelfth at Poltava. For 10 points, name this tsar who founded Saint Petersburg.",
+      "answer": "Peter the Great",
+      "accept": [
+        "Peter I"
+      ]
+    },
+    {
+      "id": "hist-world-421",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 3,
+      "tags": [
+        "china",
+        "communism",
+        "hard"
+      ],
+      "text": "This leader's Hundred Flowers campaign invited criticism and was followed by a harsh Anti-Rightist crackdown. His Great Leap Forward led to a famine that killed tens of millions. His sayings were collected in the Little Red Book. For 10 points, name this Communist leader who proclaimed the People's Republic of China in 1949 and later launched the Cultural Revolution.",
+      "answer": "Mao Zedong",
+      "accept": [
+        "Mao",
+        "Mao Tse-tung",
+        "Chairman Mao"
+      ]
+    },
+    {
+      "id": "hist-world-422",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 3,
+      "tags": [
+        "africa",
+        "mali",
+        "rulers",
+        "hard"
+      ],
+      "text": "This ruler appears on the 1375 Catalan Atlas holding a gold nugget. He brought back the Andalusian poet and architect Abu Ishaq al-Sahili, who is credited with designing the Djinguereber Mosque in Timbuktu. For 10 points, name this fourteenth-century emperor of Mali whose lavish pilgrimage to Mecca in 1324 made gold lose value in Cairo.",
+      "answer": "Mansa Musa",
+      "accept": [
+        "Musa I",
+        "Musa"
+      ]
+    },
+    {
+      "id": "hist-anc-421",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 3,
+      "tags": [
+        "greece",
+        "conquerors",
+        "hard"
+      ],
+      "text": "This man's horse Bucephalus died after the Battle of the Hydaspes against King Porus. He cut the Gordian Knot with a sword and was tutored by Aristotle as a boy. He beat Darius the Third at Issus and Gaugamela. For 10 points, name this Macedonian king who conquered the Persian Empire and founded many cities named Alexandria.",
+      "answer": "Alexander the Great",
+      "accept": [
+        "Alexander",
+        "Alexander III of Macedon"
+      ]
+    },
+    {
+      "id": "hist-eu-424",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 3,
+      "tags": [
+        "world war one",
+        "treaties",
+        "hard"
+      ],
+      "text": "John Maynard Keynes attacked this treaty in The Economic Consequences of the Peace. Its Article 231, the war guilt clause, placed blame on one side, and the U.S. Senate refused to ratify it. It was signed in the Hall of Mirrors in 1919. For 10 points, name this treaty that ended World War One between the Allies and Germany.",
+      "answer": "Treaty of Versailles",
+      "accept": [
+        "Versailles"
+      ]
+    },
+    {
+      "id": "hist-eu-425",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 3,
+      "tags": [
+        "england",
+        "law",
+        "middle ages",
+        "hard"
+      ],
+      "text": "This document was sealed at Runnymede, and one clause promised that no free man would be imprisoned except by the lawful judgment of his peers or the law of the land. Pope Innocent the Third annulled it within months, setting off the First Barons' War. For 10 points, name this 1215 charter that rebellious barons forced King John to accept.",
+      "answer": "Magna Carta",
+      "accept": [
+        "Great Charter",
+        "Magna Charta"
+      ]
+    },
+    {
+      "id": "sci-phys-421",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 3,
+      "tags": [
+        "scientists",
+        "relativity",
+        "hard"
+      ],
+      "text": "This scientist was a patent clerk in Bern when he published four landmark papers in his miracle year of 1905. He signed a 1939 letter to Franklin Roosevelt about atomic bombs, and argued with Niels Bohr about quantum mechanics, insisting that God does not play dice. His Nobel Prize was for explaining the photoelectric effect. For 10 points, name this physicist who wrote E equals m c squared.",
+      "answer": "Albert Einstein",
+      "accept": [
+        "Einstein"
+      ]
+    },
+    {
+      "id": "sci-bio-421",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 3,
+      "tags": [
+        "genetics",
+        "scientists",
+        "hard"
+      ],
+      "text": "This scientist presented Experiments on Plant Hybridization to the Natural History Society of Brünn in 1865, but the work was ignored until 1900, when Hugo de Vries and Carl Correns rediscovered it. He later became abbot of his monastery. For 10 points, name this Augustinian friar who bred pea plants and discovered the basic laws of inheritance.",
+      "answer": "Gregor Mendel",
+      "accept": [
+        "Mendel"
+      ]
+    },
+    {
+      "id": "sci-chem-421",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 3,
+      "tags": [
+        "periodic table",
+        "scientists",
+        "hard"
+      ],
+      "text": "This chemist predicted elements he called eka-aluminium and eka-silicon, later found as gallium and germanium. Element 101 is named for him. For 10 points, name this Russian chemist who published a periodic table in 1869, leaving gaps for undiscovered elements.",
+      "answer": "Dmitri Mendeleev",
+      "accept": [
+        "Mendeleev",
+        "Mendeleyev"
+      ]
+    },
+    {
+      "id": "sci-bio-422",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 3,
+      "tags": [
+        "cells",
+        "proteins",
+        "hard"
+      ],
+      "text": "The Shine-Dalgarno sequence helps bacterial messenger RNA bind to these structures. They have A, P and E sites, and antibiotics such as streptomycin target the 30S subunit of the bacterial kind. They are made of RNA and protein, and many are attached to the rough endoplasmic reticulum. For 10 points, name these structures that build proteins during translation.",
+      "answer": "Ribosomes",
+      "accept": [
+        "ribosome"
+      ]
+    },
+    {
+      "id": "sci-bio-423",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 3,
+      "tags": [
+        "hormones",
+        "medicine",
+        "hard"
+      ],
+      "text": "Frederick Sanger won his first Nobel Prize for working out this molecule's amino acid sequence, and Dorothy Hodgkin determined its three-dimensional structure. Frederick Banting and Charles Best isolated it in Toronto in 1921. For 10 points, name this hormone made by beta cells in the islets of Langerhans in the pancreas, which lowers blood sugar.",
+      "answer": "Insulin",
+      "accept": []
+    },
+    {
+      "id": "sci-phys-422",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 3,
+      "tags": [
+        "electromagnetism",
+        "scientists",
+        "hard"
+      ],
+      "text": "This scientist made an early electric motor by getting a wire to spin around a magnet in a dish of mercury. He discovered benzene and started the Christmas Lectures at the Royal Institution, where he began as Humphry Davy's assistant. A cage that blocks electric fields is named for him. For 10 points, name this English scientist who discovered electromagnetic induction.",
+      "answer": "Michael Faraday",
+      "accept": [
+        "Faraday"
+      ]
+    },
+    {
+      "id": "sci-astro-421",
+      "category": "Science",
+      "subcategory": "Astronomy",
+      "difficulty": 3,
+      "tags": [
+        "scientists",
+        "planets",
+        "hard"
+      ],
+      "text": "This astronomer pictured the planets' orbits fitting around nested Platonic solids in his Cosmographic Mystery. He used Tycho Brahe's observations of Mars in his New Astronomy, and he defended his mother when she was tried for witchcraft. For 10 points, name this German astronomer whose three laws say that planets move in ellipses.",
+      "answer": "Johannes Kepler",
+      "accept": [
+        "Kepler"
+      ]
+    },
+    {
+      "id": "sci-astro-422",
+      "category": "Science",
+      "subcategory": "Astronomy",
+      "difficulty": 3,
+      "tags": [
+        "planets",
+        "moons",
+        "hard"
+      ],
+      "text": "The fragments of Comet Shoemaker-Levy 9 struck this planet in 1994, and the Juno probe has orbited it since 2016. Its moon Europa may hide an ocean beneath its ice, and its moon Ganymede is the largest in the solar system. For 10 points, name this largest planet, whose Great Red Spot is a giant storm.",
+      "answer": "Jupiter",
+      "accept": []
+    },
+    {
+      "id": "sci-bio-424",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 3,
+      "tags": [
+        "metabolism",
+        "energy",
+        "hard"
+      ],
+      "text": "The enzymes aconitase and isocitrate dehydrogenase work in this cycle, which begins when acetyl-CoA joins oxaloacetate to form citrate. Each turn releases two molecules of carbon dioxide and makes NADH and FADH2. For 10 points, name this cycle in the mitochondrial matrix, also called the citric acid cycle.",
+      "answer": "Krebs cycle",
+      "accept": [
+        "citric acid cycle",
+        "TCA cycle",
+        "tricarboxylic acid cycle"
+      ]
+    },
+    {
+      "id": "lit-drama-421",
+      "category": "Literature",
+      "subcategory": "Drama",
+      "difficulty": 3,
+      "tags": [
+        "shakespeare",
+        "tragedy",
+        "hard"
+      ],
+      "text": "In this play, a drunken porter pretends to be the gatekeeper of hell. The hero orders the murder of Lady Macduff and her children, and a doctor watches the hero's wife sleepwalk, trying to wash an imaginary spot of blood from her hands. For 10 points, name this Shakespeare tragedy in which a Scottish thane, spurred by three witches, kills King Duncan.",
+      "answer": "Macbeth",
+      "accept": [
+        "The Tragedy of Macbeth"
+      ]
+    },
+    {
+      "id": "lit-world-421",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 3,
+      "tags": [
+        "italian",
+        "epic",
+        "hard"
+      ],
+      "text": "In this poem, the traitors Brutus, Cassius and Judas are chewed in the three mouths of a giant figure frozen in ice. Count Ugolino gnaws on the head of Archbishop Ruggieri. Its narrator is guided by Virgil and later by Beatrice. For 10 points, name this Dante poem in three parts: Inferno, Purgatorio and Paradiso.",
+      "answer": "The Divine Comedy",
+      "accept": [
+        "Divine Comedy",
+        "Divina Commedia"
+      ]
+    },
+    {
+      "id": "lit-world-422",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 3,
+      "tags": [
+        "russian",
+        "novels",
+        "hard"
+      ],
+      "text": "In this novel, the investigator Porfiry Petrovich toys with the hero, and the drunkard Marmeladov's daughter Sonya sells herself to support her family. Svidrigailov shoots himself. The hero kills a pawnbroker and her sister Lizaveta with an axe. For 10 points, name this Dostoevsky novel about Raskolnikov.",
+      "answer": "Crime and Punishment",
+      "accept": []
+    },
+    {
+      "id": "lit-br-421",
+      "category": "Literature",
+      "subcategory": "British Literature",
+      "difficulty": 3,
+      "tags": [
+        "novels",
+        "gothic",
+        "hard"
+      ],
+      "text": "This novel is framed by letters from the Arctic explorer Robert Walton to his sister. Its title character's creation learns to read from Paradise Lost and other books while hiding near the De Lacey family's cottage. It began as a ghost-story contest at the Villa Diodati with Lord Byron. For 10 points, name this Mary Shelley novel about a scientist who brings a creature to life.",
+      "answer": "Frankenstein",
+      "accept": [
+        "Frankenstein; or, The Modern Prometheus"
+      ]
+    },
+    {
+      "id": "lit-br-422",
+      "category": "Literature",
+      "subcategory": "British Literature",
+      "difficulty": 3,
+      "tags": [
+        "novels",
+        "victorian",
+        "hard"
+      ],
+      "text": "In this novel, the heroine's friend Helen Burns dies of consumption at Lowood School. Her cousin St. John Rivers asks her to marry him and join him as a missionary in India. Bertha Mason, kept locked in the attic of Thornfield Hall, sets it on fire. For 10 points, name this Charlotte Brontë novel about a governess who marries Mr. Rochester.",
+      "answer": "Jane Eyre",
+      "accept": []
+    },
+    {
+      "id": "lit-am-421",
+      "category": "Literature",
+      "subcategory": "American Literature",
+      "difficulty": 3,
+      "tags": [
+        "novels",
+        "puritans",
+        "hard"
+      ],
+      "text": "This novel opens with a sketch called The Custom-House. The old physician Roger Chillingworth torments the minister Arthur Dimmesdale, who finally confesses on the scaffold. The heroine's daughter Pearl is wild and elfin. For 10 points, name this Nathaniel Hawthorne novel about Hester Prynne, who must wear an A for adultery.",
+      "answer": "The Scarlet Letter",
+      "accept": [
+        "Scarlet Letter"
+      ]
+    },
+    {
+      "id": "lit-poet-421",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 3,
+      "tags": [
+        "american",
+        "19th century",
+        "hard"
+      ],
+      "text": "This poet wrote Crossing Brooklyn Ferry and volunteered in army hospitals in Washington during the Civil War. He published his one great book himself in 1855 and kept revising and expanding it for the rest of his life. He mourned Lincoln in O Captain! My Captain! and When Lilacs Last in the Dooryard Bloom'd. For 10 points, name this poet of Leaves of Grass.",
+      "answer": "Walt Whitman",
+      "accept": [
+        "Whitman"
+      ]
+    },
+    {
+      "id": "lit-world-423",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 3,
+      "tags": [
+        "nigeria",
+        "novels",
+        "colonialism",
+        "hard"
+      ],
+      "text": "In this novel, the hero is exiled for seven years after his gun accidentally explodes at a funeral and kills a boy. He takes part in killing Ikemefuna, a boy who called him father, and his son Nwoye converts to Christianity. A District Commissioner plans a book called The Pacification of the Primitive Tribes of the Lower Niger. For 10 points, name this Chinua Achebe novel about Okonkwo.",
+      "answer": "Things Fall Apart",
+      "accept": []
+    },
+    {
+      "id": "fa-opera-421",
+      "category": "Fine Arts",
+      "subcategory": "Opera",
+      "difficulty": 3,
+      "tags": [
+        "german",
+        "romantic era",
+        "hard"
+      ],
+      "text": "This composer fled Dresden after joining the 1849 uprising there, and King Ludwig the Second of Bavaria later paid off his debts. He built a festival theater at Bayreuth and wove recurring themes called leitmotifs through his operas. For 10 points, name this German composer of the four-opera cycle The Ring of the Nibelung.",
+      "answer": "Richard Wagner",
+      "accept": [
+        "Wagner"
+      ]
+    },
+    {
+      "id": "fa-music-421",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 3,
+      "tags": [
+        "russian",
+        "romantic era",
+        "ballet",
+        "hard"
+      ],
+      "text": "This composer's patron Nadezhda von Meck supported him for thirteen years on the condition that they never meet. His Sixth Symphony, the Pathétique, premiered nine days before his death. He wrote an overture marking Russia's 1812 victory over Napoleon, complete with cannon fire. For 10 points, name this Russian composer of Swan Lake and The Nutcracker.",
+      "answer": "Pyotr Ilyich Tchaikovsky",
+      "accept": [
+        "Tchaikovsky"
+      ]
+    },
+    {
+      "id": "fa-music-422",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 3,
+      "tags": [
+        "polish",
+        "romantic era",
+        "piano",
+        "hard"
+      ],
+      "text": "This composer's Revolutionary Étude is said to express his anguish at the fall of Warsaw to Russia in 1831. He spent a winter on Majorca with the novelist George Sand, and his heart was buried in a Warsaw church. For 10 points, name this Polish composer of mazurkas, polonaises and nocturnes for the piano.",
+      "answer": "Frédéric Chopin",
+      "accept": [
+        "Chopin",
+        "Frederic Chopin"
+      ]
+    },
+    {
+      "id": "fa-paint-421",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 3,
+      "tags": [
+        "mexico",
+        "20th century",
+        "women artists",
+        "hard"
+      ],
+      "text": "This painter's The Two Fridas shows two versions of herself sharing exposed hearts joined by a vein. She was badly hurt in a bus accident as a teenager and began painting while bedridden, and she married the muralist Diego Rivera twice. For 10 points, name this Mexican painter of many self-portraits featuring her joined eyebrows and flowers in her hair.",
+      "answer": "Frida Kahlo",
+      "accept": [
+        "Kahlo"
+      ]
+    },
+    {
+      "id": "fa-paint-422",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 3,
+      "tags": [
+        "dutch",
+        "baroque",
+        "hard"
+      ],
+      "text": "In Proust's In Search of Lost Time, the writer Bergotte dies while looking at this painter's View of Delft. Han van Meegeren forged his work and sold one forgery to Hermann Göring. He may have used a camera obscura. For 10 points, name this Dutch painter of The Milkmaid and Girl with a Pearl Earring.",
+      "answer": "Johannes Vermeer",
+      "accept": [
+        "Vermeer",
+        "Jan Vermeer"
+      ]
+    },
+    {
+      "id": "fa-arch-421",
+      "category": "Fine Arts",
+      "subcategory": "Architecture & Sculpture",
+      "difficulty": 3,
+      "tags": [
+        "american",
+        "architects",
+        "hard"
+      ],
+      "text": "This architect's Imperial Hotel in Tokyo largely survived the 1923 Great Kanto earthquake, and his Unity Temple in Oak Park was built of poured concrete. He designed long, low Prairie-style homes such as the Robie House. For 10 points, name this American architect of Fallingwater and the spiral Guggenheim Museum.",
+      "answer": "Frank Lloyd Wright",
+      "accept": [
+        "Wright"
+      ]
+    },
+    {
+      "id": "rel-rel-421",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 3,
+      "tags": [
+        "islam",
+        "pilgrimage",
+        "hard"
+      ],
+      "text": "On this journey, pilgrims throw pebbles at pillars representing Satan at Mina and stand in prayer on the plain of Arafat. Men wear two plain white cloths, part of the state called ihram. The festival of Eid al-Adha falls during it. For 10 points, name this pilgrimage to Mecca, one of the Five Pillars of Islam.",
+      "answer": "Hajj",
+      "accept": [
+        "Haj"
+      ]
+    },
+    {
+      "id": "rel-rel-422",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 3,
+      "tags": [
+        "judaism",
+        "holidays",
+        "hard"
+      ],
+      "text": "On this holiday, a cup of wine is poured for the prophet Elijah, and the youngest child asks the Four Questions. Families eat bitter herbs and unleavened bread called matzah at a ritual meal called the seder. For 10 points, name this Jewish holiday that remembers the Exodus from Egypt, named for the angel of death passing over Israelite homes.",
+      "answer": "Passover",
+      "accept": [
+        "Pesach"
+      ]
+    },
+    {
+      "id": "rel-myth-421",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 3,
+      "tags": [
+        "norse",
+        "gods",
+        "hard"
+      ],
+      "text": "While visiting the giant Utgarda-Loki, this god failed to drain a drinking horn whose end was secretly in the sea. He went fishing with the giant Hymir and hooked the Midgard Serpent. He disguised himself as Freya to get back his stolen hammer from the giant Thrym. For 10 points, name this Norse thunder god who wields Mjölnir.",
+      "answer": "Thor",
+      "accept": [
+        "Donar",
+        "Thunor"
+      ]
+    },
+    {
+      "id": "rel-myth-422",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 3,
+      "tags": [
+        "mesopotamian",
+        "epic",
+        "hard"
+      ],
+      "text": "This hero's companion was formed from clay by the goddess Aruru, and together they killed the guardian Humbaba in the Cedar Forest. He visited Utnapishtim, the survivor of a great flood, but lost a plant of youth to a snake. For 10 points, name this king of Uruk, hero of an ancient Mesopotamian epic.",
+      "answer": "Gilgamesh",
+      "accept": []
+    },
+    {
+      "id": "geo-world-421",
+      "category": "Geography",
+      "subcategory": "World Geography",
+      "difficulty": 3,
+      "tags": [
+        "canals",
+        "central america",
+        "hard"
+      ],
+      "text": "Ferdinand de Lesseps failed to build this waterway in the 1880s, in part because of yellow fever and malaria. Damming the Chagres River created its Gatun Lake, and the United States handed it over in 1999 under the Torrijos-Carter Treaties. For 10 points, name this canal that links the Atlantic and Pacific Oceans.",
+      "answer": "Panama Canal",
+      "accept": []
+    },
+    {
+      "id": "geo-phys-421",
+      "category": "Geography",
+      "subcategory": "Physical Geography",
+      "difficulty": 3,
+      "tags": [
+        "oceans",
+        "australia",
+        "hard"
+      ],
+      "text": "This feature has suffered repeated mass coral bleaching, and James Cook's ship Endeavour ran aground on it in 1770. It stretches more than two thousand kilometers along the coast of Queensland. For 10 points, name this largest coral reef system in the world, off northeastern Australia.",
+      "answer": "Great Barrier Reef",
+      "accept": []
+    },
+    {
+      "id": "soc-econ-421",
+      "category": "Social Science",
+      "subcategory": "Economics",
+      "difficulty": 3,
+      "tags": [
+        "scotland",
+        "economists",
+        "hard"
+      ],
+      "text": "This thinker described an impartial spectator in The Theory of Moral Sentiments. In his main work, he used a pin factory to show the benefits of the division of labor. For 10 points, name this Scottish economist who described an invisible hand in The Wealth of Nations.",
+      "answer": "Adam Smith",
+      "accept": [
+        "Smith"
+      ]
+    },
+    {
+      "id": "phil-phil-421",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 3,
+      "tags": [
+        "greek",
+        "ancient",
+        "hard"
+      ],
+      "text": "This philosopher compared himself to a gadfly stinging the sluggish horse of Athens, and to a midwife helping others give birth to ideas. Aristophanes mocked him in The Clouds. Convicted of corrupting the youth, he drank hemlock in 399 BC. For 10 points, name this teacher of Plato, who said that the unexamined life is not worth living.",
+      "answer": "Socrates",
+      "accept": []
+    }
+  ]
+}

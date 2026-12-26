@@ -1,0 +1,634 @@
+{
+  "id": "history-3",
+  "version": 1,
+  "title": "History: Europe & the Ancient World",
+  "questions": [
+    {
+      "id": "hist-eu-201",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 2,
+      "tags": [
+        "wars",
+        "religion",
+        "17th century"
+      ],
+      "text": "This war began after the Second Defenestration of Prague in 1618, and the Protestant Winter King, Frederick, lost the Battle of White Mountain early in it. Count Tilly's troops sacked Magdeburg, and the Swedish king Gustavus Adolphus was killed at Lützen. For 10 points, name this war in central Europe ended in 1648 by the Peace of Westphalia.",
+      "answer": "Thirty Years' War",
+      "accept": [
+        "Thirty Years War"
+      ]
+    },
+    {
+      "id": "hist-eu-202",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 1,
+      "tags": [
+        "england",
+        "civil war",
+        "17th century"
+      ],
+      "text": "This man's cavalry, nicknamed the Ironsides, helped the New Model Army win at Naseby. He brutally besieged Drogheda in Ireland and dismissed the Rump Parliament in 1653. For 10 points, name this Puritan general who ruled as Lord Protector after the execution of Charles the First.",
+      "answer": "Oliver Cromwell",
+      "accept": [
+        "Cromwell"
+      ]
+    },
+    {
+      "id": "hist-eu-203",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 1,
+      "tags": [
+        "russia",
+        "monarchs",
+        "18th century"
+      ],
+      "text": "This ruler took the throne in a coup against her husband, Peter the Third, and later crushed Pugachev's Rebellion. Her favorite Grigory Potemkin helped her annex Crimea, and she joined in the partitions of Poland. For 10 points, name this German-born empress of Russia who corresponded with Voltaire.",
+      "answer": "Catherine the Great",
+      "accept": [
+        "Catherine II",
+        "Catherine"
+      ]
+    },
+    {
+      "id": "hist-eu-204",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 1,
+      "tags": [
+        "france",
+        "monarchs",
+        "17th century"
+      ],
+      "text": "As a boy, this king lived through the revolts called the Fronde while Cardinal Mazarin ran the government. His Edict of Fontainebleau revoked the Edict of Nantes, and his finance minister was Jean-Baptiste Colbert. For 10 points, name this French Sun King who built the palace of Versailles.",
+      "answer": "Louis XIV",
+      "accept": [
+        "Louis the Fourteenth",
+        "Sun King",
+        "Louis the Great"
+      ]
+    },
+    {
+      "id": "hist-eu-205",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 1,
+      "tags": [
+        "world war two",
+        "battles",
+        "soviet union"
+      ],
+      "text": "Sergeant Yakov Pavlov's men held an apartment building during this battle, and Soviet troops fought over the hill Mamayev Kurgan. Operation Uranus trapped Friedrich Paulus's Sixth Army, which surrendered in early 1943. For 10 points, name this World War Two battle for a city on the Volga named after the Soviet leader.",
+      "answer": "Battle of Stalingrad",
+      "accept": [
+        "Stalingrad"
+      ]
+    },
+    {
+      "id": "hist-eu-206",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 1,
+      "tags": [
+        "spain",
+        "wars",
+        "20th century"
+      ],
+      "text": "The Abraham Lincoln Brigade fought in this war as part of the International Brigades, and George Orwell described his part in it in Homage to Catalonia. Germany's Condor Legion bombed the Basque town of Guernica during it. For 10 points, name this 1936 to 1939 war won by Francisco Franco's Nationalists.",
+      "answer": "Spanish Civil War",
+      "accept": []
+    },
+    {
+      "id": "hist-eu-207",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 1,
+      "tags": [
+        "wars",
+        "russia",
+        "19th century"
+      ],
+      "text": "A thin red line of Scottish soldiers held off Russian cavalry at the Battle of Balaclava in this war, and Tennyson wrote about a disastrous charge of the Light Brigade during it. Florence Nightingale, the Lady with the Lamp, nursed soldiers at Scutari. For 10 points, name this 1853 to 1856 war, including the siege of Sevastopol, in which Britain, France and the Ottomans fought Russia.",
+      "answer": "Crimean War",
+      "accept": []
+    },
+    {
+      "id": "hist-eu-208",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 1,
+      "tags": [
+        "italy",
+        "unification",
+        "19th century"
+      ],
+      "text": "This man was called the Hero of Two Worlds after fighting in Brazil's Ragamuffin War and in Uruguay's civil war. His Expedition of the Thousand, the Redshirts, conquered Sicily and Naples, which he then handed to Victor Emmanuel the Second. For 10 points, name this hero of Italian unification.",
+      "answer": "Giuseppe Garibaldi",
+      "accept": [
+        "Garibaldi"
+      ]
+    },
+    {
+      "id": "hist-eu-209",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 1,
+      "tags": [
+        "middle ages",
+        "scandinavia",
+        "raids"
+      ],
+      "text": "These raiders sacked the monastery at Lindisfarne in 793, and their Great Heathen Army invaded England in 865. Their leader Rollo received Normandy from King Charles the Simple, and Leif Erikson sailed to a land called Vinland. For 10 points, name these Scandinavian seafarers of the early Middle Ages.",
+      "answer": "Vikings",
+      "accept": [
+        "Norsemen",
+        "Northmen",
+        "Viking"
+      ]
+    },
+    {
+      "id": "hist-eu-210",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 1,
+      "tags": [
+        "england",
+        "civil war",
+        "middle ages"
+      ],
+      "text": "This conflict began with a battle at St Albans in 1455. Richard Neville, called the Kingmaker, switched sides during it, and Margaret of Anjou led one faction. It largely ended when Henry Tudor defeated Richard the Third at Bosworth Field. For 10 points, name this series of civil wars between the houses of Lancaster and York.",
+      "answer": "Wars of the Roses",
+      "accept": []
+    },
+    {
+      "id": "hist-eu-211",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 1,
+      "tags": [
+        "napoleon",
+        "battles",
+        "19th century"
+      ],
+      "text": "Fierce fighting at the farms of Hougoumont and La Haye Sainte took place during this battle, which came two days after Quatre Bras. Gebhard von Blücher's Prussians arrived in time to help the Duke of Wellington. For 10 points, name this 1815 battle in present-day Belgium that ended Napoleon's Hundred Days.",
+      "answer": "Battle of Waterloo",
+      "accept": [
+        "Waterloo"
+      ]
+    },
+    {
+      "id": "hist-eu-212",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 1,
+      "tags": [
+        "england",
+        "france",
+        "middle ages"
+      ],
+      "text": "English longbowmen won battles at Crécy and Agincourt in this war, and Edward the Black Prince captured King John the Second of France at Poitiers. Joan of Arc lifted the siege of Orléans during it. For 10 points, name this long conflict between England and France that lasted from 1337 to 1453.",
+      "answer": "Hundred Years' War",
+      "accept": [
+        "Hundred Years War"
+      ]
+    },
+    {
+      "id": "hist-eu-213",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 2,
+      "tags": [
+        "ireland",
+        "famine",
+        "19th century"
+      ],
+      "text": "Robert Peel split his party by repealing the Corn Laws partly in response to this event, while the official Charles Trevelyan was criticized for his hands-off response. The Choctaw Nation sent money to help. It was caused by a water mold called Phytophthora infestans. For 10 points, name this 1840s disaster that killed about a million people in Ireland and drove many more to emigrate.",
+      "answer": "Irish Potato Famine",
+      "accept": [
+        "Great Famine",
+        "Irish Famine",
+        "Great Hunger"
+      ]
+    },
+    {
+      "id": "hist-eu-214",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 2,
+      "tags": [
+        "wars",
+        "spain",
+        "18th century"
+      ],
+      "text": "The Duke of Marlborough and Prince Eugene of Savoy won the Battle of Blenheim in this war. Its North American part was called Queen Anne's War. It began after the childless Charles the Second of Spain died, and the Treaty of Utrecht ended it. For 10 points, name this war over whether a grandson of Louis the Fourteenth could take the Spanish throne.",
+      "answer": "War of the Spanish Succession",
+      "accept": []
+    },
+    {
+      "id": "hist-eu-215",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 2,
+      "tags": [
+        "world war one",
+        "battles",
+        "france"
+      ],
+      "text": "Erich von Falkenhayn planned this battle to bleed France white. Supplies reached it along a road called the Sacred Way, and Philippe Pétain organized its defense, while Robert Nivelle declared, They shall not pass. For 10 points, name this 1916 battle around forts such as Douaumont in northeastern France, one of the longest of World War One.",
+      "answer": "Battle of Verdun",
+      "accept": [
+        "Verdun"
+      ]
+    },
+    {
+      "id": "hist-eu-216",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 2,
+      "tags": [
+        "crusades",
+        "middle ages",
+        "religion"
+      ],
+      "text": "Pope Urban the Second called for this campaign at the Council of Clermont in 1095, and Peter the Hermit led a People's Crusade ahead of it. Bohemond of Taranto captured Antioch, and Godfrey of Bouillon helped take Jerusalem in 1099. For 10 points, name this first Christian military expedition to the Holy Land.",
+      "answer": "First Crusade",
+      "accept": []
+    },
+    {
+      "id": "hist-eu-217",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 2,
+      "tags": [
+        "trade",
+        "germany",
+        "middle ages"
+      ],
+      "text": "This organization was centered on Lübeck and had trading posts called kontors, including the Steelyard in London and one at Novgorod. It defeated Denmark's King Valdemar the Fourth and won the Treaty of Stralsund in 1370. For 10 points, name this medieval alliance of German merchant towns that dominated trade on the Baltic Sea.",
+      "answer": "Hanseatic League",
+      "accept": [
+        "Hansa",
+        "Hanse"
+      ]
+    },
+    {
+      "id": "hist-eu-218",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 2,
+      "tags": [
+        "cold war",
+        "czechoslovakia",
+        "20th century"
+      ],
+      "text": "During this period, Alexander Dubček promised socialism with a human face. It ended when Warsaw Pact tanks invaded in August 1968, and the student Jan Palach set himself on fire in Wenceslas Square in protest. For 10 points, name this brief period of reform in Czechoslovakia.",
+      "answer": "Prague Spring",
+      "accept": []
+    },
+    {
+      "id": "hist-eu-219",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 1,
+      "tags": [
+        "england",
+        "monarchs",
+        "vikings"
+      ],
+      "text": "This king defeated the Viking leader Guthrum at the Battle of Edington, after which Guthrum was baptized, and their treaty helped define the Danelaw. His life was written by Bishop Asser, and legend says he let some cakes burn while hiding in a peasant's home. For 10 points, name this ninth-century king of Wessex, the only English king called the Great.",
+      "answer": "Alfred the Great",
+      "accept": [
+        "Alfred"
+      ]
+    },
+    {
+      "id": "hist-eu-220",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 1,
+      "tags": [
+        "russia",
+        "monarchs",
+        "16th century"
+      ],
+      "text": "This ruler's secret police, the oprichniki, massacred the people of Novgorod, and he fought the long Livonian War. He killed his own son in a fit of rage, and Saint Basil's Cathedral was built to celebrate his capture of Kazan. For 10 points, name this first ruler crowned tsar of all Russia.",
+      "answer": "Ivan the Terrible",
+      "accept": [
+        "Ivan IV",
+        "Ivan Grozny"
+      ]
+    },
+    {
+      "id": "hist-anc-201",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 1,
+      "tags": [
+        "rome",
+        "north africa",
+        "cities"
+      ],
+      "text": "Cato the Elder ended his speeches by declaring that this city must be destroyed. Its general crossed the Alps with elephants and won at Cannae, but lost to Scipio Africanus at Zama. For 10 points, name this Phoenician city in North Africa that fought Rome in the Punic Wars and was destroyed in 146 BC.",
+      "answer": "Carthage",
+      "accept": []
+    },
+    {
+      "id": "hist-anc-202",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 1,
+      "tags": [
+        "greece",
+        "democracy",
+        "cities"
+      ],
+      "text": "This city's lawgivers included Draco, whose laws were famously harsh, and Solon, who canceled debts. Cleisthenes made it a democracy, and it led the Delian League. Under Pericles it built the Parthenon on its Acropolis. For 10 points, name this Greek city-state that fought Sparta in the Peloponnesian War.",
+      "answer": "Athens",
+      "accept": []
+    },
+    {
+      "id": "hist-anc-203",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 1,
+      "tags": [
+        "greece",
+        "cities",
+        "warfare"
+      ],
+      "text": "This city-state's laws were credited to Lycurgus, and it had two kings and a council of elders called the Gerousia. Its boys left home at age seven for military training, and enslaved helots farmed its land. Its king Leonidas died at Thermopylae. For 10 points, name this militaristic Greek city-state.",
+      "answer": "Sparta",
+      "accept": [
+        "Lacedaemon"
+      ]
+    },
+    {
+      "id": "hist-anc-204",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 1,
+      "tags": [
+        "huns",
+        "rome",
+        "invasions"
+      ],
+      "text": "This ruler shared power with his brother Bleda until Bleda's death. The Roman princess Honoria sent him a ring, which he claimed as a marriage offer. Flavius Aetius fought him at the Battle of the Catalaunian Plains, and Pope Leo the First persuaded him to spare Rome. For 10 points, name this king of the Huns, called the Scourge of God.",
+      "answer": "Attila",
+      "accept": [
+        "Attila the Hun"
+      ]
+    },
+    {
+      "id": "hist-anc-205",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 1,
+      "tags": [
+        "mesopotamia",
+        "cities"
+      ],
+      "text": "This city's Ishtar Gate was covered in blue glazed bricks with images of dragons and bulls. Its king Nebuchadnezzar the Second captured Jerusalem and carried the Jews into exile here, and Cyrus the Great conquered it in 539 BC. For 10 points, name this Mesopotamian city on the Euphrates, once ruled by Hammurabi and famed for its Hanging Gardens.",
+      "answer": "Babylon",
+      "accept": []
+    },
+    {
+      "id": "hist-anc-206",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 1,
+      "tags": [
+        "egypt",
+        "pharaohs"
+      ],
+      "text": "This pharaoh fought the Hittites at the Battle of Kadesh and later made one of the earliest known peace treaties with them. He built the temples at Abu Simbel, one of them for his wife Nefertari. For 10 points, name this long-reigning New Kingdom pharaoh, the son of Seti the First, often called the Great.",
+      "answer": "Ramses II",
+      "accept": [
+        "Ramesses II",
+        "Ramses the Great",
+        "Ozymandias"
+      ]
+    },
+    {
+      "id": "hist-anc-207",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 2,
+      "tags": [
+        "byzantine",
+        "emperors",
+        "law"
+      ],
+      "text": "This emperor nearly fled during the Nika riots, but his wife Theodora talked him into staying, and his general Belisarius crushed the revolt. Tribonian helped him compile the Corpus Juris Civilis. He rebuilt the Hagia Sophia. For 10 points, name this sixth-century Byzantine emperor.",
+      "answer": "Justinian I",
+      "accept": [
+        "Justinian",
+        "Justinian the Great"
+      ]
+    },
+    {
+      "id": "hist-anc-208",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 1,
+      "tags": [
+        "greece",
+        "wars"
+      ],
+      "text": "Thucydides wrote the history of this war, which was briefly paused by the Peace of Nicias. Alcibiades urged a disastrous Sicilian Expedition during it, and Lysander won its last battle at Aegospotami. For 10 points, name this war from 431 to 404 BC between Athens and Sparta.",
+      "answer": "Peloponnesian War",
+      "accept": []
+    },
+    {
+      "id": "hist-anc-209",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 2,
+      "tags": [
+        "greece",
+        "persia",
+        "battles"
+      ],
+      "text": "Before this battle, Themistocles sent his servant Sicinnus to trick the enemy into attacking. Queen Artemisia of Caria fought in it, and Xerxes watched from a throne on Mount Aigaleo. For 10 points, name this 480 BC sea battle in which the Greek fleet defeated the Persians in a strait near Athens.",
+      "answer": "Battle of Salamis",
+      "accept": [
+        "Salamis"
+      ]
+    },
+    {
+      "id": "hist-anc-210",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 1,
+      "tags": [
+        "rome",
+        "wars",
+        "carthage"
+      ],
+      "text": "In the first of these wars, Rome built its first major navy. In the second, Hannibal won at the Trebia, Lake Trasimene and Cannae, and in the third, Scipio Aemilianus destroyed the enemy's capital. For 10 points, name these three wars between Rome and Carthage.",
+      "answer": "Punic Wars",
+      "accept": []
+    },
+    {
+      "id": "hist-anc-211",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 2,
+      "tags": [
+        "rome",
+        "emperors"
+      ],
+      "text": "This emperor was the son of the popular general Germanicus, and soldiers nicknamed him little boot. He supposedly planned to make his horse Incitatus a consul and ordered troops to gather seashells on the shore of the English Channel. The Praetorian Guard killed him in 41 AD. For 10 points, name this Roman emperor who succeeded Tiberius.",
+      "answer": "Caligula",
+      "accept": [
+        "Gaius",
+        "Gaius Caesar"
+      ]
+    },
+    {
+      "id": "hist-anc-212",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 1,
+      "tags": [
+        "rome",
+        "emperors"
+      ],
+      "text": "This emperor's mother Agrippina helped him to the throne, and he later had her killed. He blamed Christians for the Great Fire of Rome in 64 AD and built a vast palace, the Domus Aurea, in the ruins. His suicide set off the Year of the Four Emperors. For 10 points, name this last Julio-Claudian emperor, said to have fiddled while Rome burned.",
+      "answer": "Nero",
+      "accept": []
+    },
+    {
+      "id": "hist-anc-213",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 1,
+      "tags": [
+        "rome",
+        "emperors",
+        "christianity"
+      ],
+      "text": "This emperor defeated Maxentius at the Battle of the Milvian Bridge after seeing a vision of the Chi-Rho symbol. With Licinius he issued the Edict of Milan, and he called the First Council of Nicaea. For 10 points, name this first Christian Roman emperor, who moved the capital to Byzantium and renamed it after himself.",
+      "answer": "Constantine the Great",
+      "accept": [
+        "Constantine",
+        "Constantine I"
+      ]
+    },
+    {
+      "id": "hist-anc-214",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 1,
+      "tags": [
+        "rome",
+        "rebellions",
+        "slavery"
+      ],
+      "text": "This man and his fellow gladiators escaped from Lentulus Batiatus's school in Capua and hid on Mount Vesuvius. His ally Crixus led a separate force. After Crassus defeated him, six thousand of his followers were crucified along the Appian Way. For 10 points, name this Thracian gladiator who led the Third Servile War.",
+      "answer": "Spartacus",
+      "accept": []
+    },
+    {
+      "id": "hist-anc-215",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 1,
+      "tags": [
+        "egypt",
+        "rome",
+        "rulers"
+      ],
+      "text": "This ruler's younger sister Arsinoe the Fourth was killed at the Temple of Artemis at Ephesus on Mark Antony's orders. She reportedly had herself smuggled to Julius Caesar rolled in a rug, and she shared her throne with her brother Ptolemy the Thirteenth. For 10 points, name this last ruler of Ptolemaic Egypt, who died after Octavian's victory at Actium.",
+      "answer": "Cleopatra",
+      "accept": [
+        "Cleopatra VII"
+      ]
+    },
+    {
+      "id": "hist-anc-216",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 2,
+      "tags": [
+        "rome",
+        "battles",
+        "naval warfare"
+      ],
+      "text": "Marcus Agrippa commanded the winning fleet in this battle, fought near the Ambracian Gulf in western Greece in 31 BC. Cleopatra's ships fled in the middle of it, and Mark Antony followed her. For 10 points, name this sea battle in which Octavian defeated Antony and Cleopatra.",
+      "answer": "Battle of Actium",
+      "accept": [
+        "Actium"
+      ]
+    },
+    {
+      "id": "hist-anc-217",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 2,
+      "tags": [
+        "persia",
+        "kings",
+        "greece"
+      ],
+      "text": "This ruler had the Hellespont whipped after a storm wrecked his bridge of boats across it. His general Mardonius was defeated at Plataea after he went home. He watched his fleet lose at Salamis. For 10 points, name this Persian king, son of Darius the Great, whose army overcame Leonidas at Thermopylae.",
+      "answer": "Xerxes I",
+      "accept": [
+        "Xerxes",
+        "Xerxes the Great"
+      ]
+    },
+    {
+      "id": "hist-anc-218",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 2,
+      "tags": [
+        "rome",
+        "orators",
+        "republic"
+      ],
+      "text": "This man exposed a plot to overthrow the Republic in his speeches against Catiline. His letters to his friend Atticus survive. After he attacked Mark Antony in speeches called the Philippics, he was killed, and his head and hands were displayed in the Forum. For 10 points, name this greatest orator of the Roman Republic.",
+      "answer": "Cicero",
+      "accept": [
+        "Marcus Tullius Cicero",
+        "Tully"
+      ]
+    },
+    {
+      "id": "hist-anc-219",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 2,
+      "tags": [
+        "egypt",
+        "pharaohs",
+        "religion"
+      ],
+      "text": "This pharaoh built a new capital at Amarna and promoted worship of the sun disk Aten, and the Great Hymn to the Aten may be his work. His chief wife was Nefertiti. For 10 points, name this pharaoh who tried to make Egypt worship a single god, and who was probably the father of Tutankhamun.",
+      "answer": "Akhenaten",
+      "accept": [
+        "Amenhotep IV",
+        "Akhenaton"
+      ]
+    },
+    {
+      "id": "hist-anc-220",
+      "category": "History",
+      "subcategory": "Ancient History",
+      "difficulty": 3,
+      "tags": [
+        "italy",
+        "rome",
+        "peoples"
+      ],
+      "text": "Tarquin the Proud, the last king of Rome, came from this people, and their king Lars Porsena attacked Rome after Tarquin was driven out in 509 BC. The Romans took their city of Veii after a long siege. A terracotta Sarcophagus of the Spouses is one of their best-known works. For 10 points, name this ancient people of central Italy, in a region now called Tuscany.",
+      "answer": "Etruscans",
+      "accept": [
+        "Etruscan",
+        "Etruria"
+      ]
+    }
+  ]
+}

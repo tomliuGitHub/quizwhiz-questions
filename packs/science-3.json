@@ -1,0 +1,615 @@
+{
+  "id": "science-3",
+  "version": 1,
+  "title": "Science: Chemistry, Math & Earth",
+  "questions": [
+    {
+      "id": "sci-chem-201",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 1,
+      "tags": [
+        "lab techniques",
+        "separation"
+      ],
+      "text": "The Van Deemter equation describes how efficient a column is in this technique, and Kovats indices help identify compounds in its gas form. Its simplest versions use paper or a thin layer of silica, and compounds are identified by their Rf values. For 10 points, name this technique that separates a mixture as a mobile phase carries it past a stationary phase.",
+      "answer": "Chromatography",
+      "accept": []
+    },
+    {
+      "id": "sci-chem-202",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 1,
+      "tags": [
+        "lab techniques",
+        "acids and bases"
+      ],
+      "text": "A version of this procedure using EDTA measures the hardness of water, and the Karl Fischer version measures water content. In its acid-base form, phenolphthalein turns pink at the endpoint. For 10 points, name this technique in which a solution of known concentration is added from a burette until a reaction is complete.",
+      "answer": "Titration",
+      "accept": []
+    },
+    {
+      "id": "sci-chem-203",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 1,
+      "tags": [
+        "lab techniques",
+        "separation",
+        "petroleum"
+      ],
+      "text": "The Fenske equation gives the minimum number of theoretical plates needed for this process, and Raoult's law describes the vapor above the mixtures it separates. Azeotropes cannot be separated by ordinary forms of it. Its fractional form splits crude oil into gasoline and other products. For 10 points, name this process that separates liquids by boiling them and condensing the vapor.",
+      "answer": "Distillation",
+      "accept": []
+    },
+    {
+      "id": "sci-chem-204",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 2,
+      "tags": [
+        "organic chemistry",
+        "plastics"
+      ],
+      "text": "Ziegler-Natta catalysts are used to make these substances, and Wallace Carothers invented one of them, nylon, at DuPont. The Flory-Huggins theory describes their solutions. Polyethylene and Teflon are examples. For 10 points, name these large molecules built from many repeating units called monomers.",
+      "answer": "Polymers",
+      "accept": [
+        "polymer",
+        "plastics"
+      ]
+    },
+    {
+      "id": "sci-chem-205",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 1,
+      "tags": [
+        "compounds",
+        "industry",
+        "fertilizer"
+      ],
+      "text": "The Ostwald process turns this compound into nitric acid, and Tollens' reagent is silver nitrate dissolved in a solution of it. It is the product of the Haber-Bosch process, which combines nitrogen and hydrogen. For 10 points, name this pungent compound with formula N H 3, widely used to make fertilizer.",
+      "answer": "Ammonia",
+      "accept": [
+        "NH3"
+      ]
+    },
+    {
+      "id": "sci-chem-206",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 1,
+      "tags": [
+        "elements",
+        "minerals"
+      ],
+      "text": "The Frasch process pumps superheated water underground to melt this element and bring it to the surface. Its compound with hydrogen smells like rotten eggs. Its atoms often form rings of eight, and the Bible calls it brimstone. For 10 points, name this yellow element with atomic number 16.",
+      "answer": "Sulfur",
+      "accept": [
+        "S",
+        "sulphur"
+      ]
+    },
+    {
+      "id": "sci-chem-207",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 2,
+      "tags": [
+        "equilibrium",
+        "thermodynamics"
+      ],
+      "text": "Multiplying this quantity's natural logarithm by negative R T gives the standard Gibbs free energy change, and the van 't Hoff equation shows how it changes with temperature. ICE tables are used to calculate it. If the reaction quotient is smaller than this value, a reaction shifts forward. For 10 points, name this ratio of products to reactants at equilibrium, written as capital K.",
+      "answer": "Equilibrium constant",
+      "accept": [
+        "K",
+        "K eq"
+      ]
+    },
+    {
+      "id": "sci-chem-208",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 2,
+      "tags": [
+        "elements",
+        "organic chemistry"
+      ],
+      "text": "Wade's rules predict the shapes of this element's hydride clusters, and one of its hydrides is used in hydroboration, which adds water across a double bond in an anti-Markovnikov way. Its oxide is added to glass to make Pyrex. For 10 points, name this element with atomic number 5, found in borax.",
+      "answer": "Boron",
+      "accept": [
+        "B"
+      ]
+    },
+    {
+      "id": "sci-chem-209",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 2,
+      "tags": [
+        "thermodynamics",
+        "energy"
+      ],
+      "text": "Hess's law says the change in this quantity does not depend on the path a reaction takes, and a Born-Haber cycle uses it to find lattice energies. Gibbs free energy equals this quantity minus temperature times entropy. For 10 points, name this measure of a system's heat content, whose change is negative for exothermic reactions.",
+      "answer": "Enthalpy",
+      "accept": [
+        "H"
+      ]
+    },
+    {
+      "id": "sci-chem-210",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 1,
+      "tags": [
+        "periodic table",
+        "elements"
+      ],
+      "text": "The Finkelstein reaction swaps one member of this group for another. Lugol's solution contains one of them, and the newest member, tennessine, is named for a U.S. state. They react with alkali metals to form salts. For 10 points, name this group seventeen of the periodic table, which includes fluorine, chlorine, bromine and iodine.",
+      "answer": "Halogens",
+      "accept": [
+        "group 17",
+        "halogen"
+      ]
+    },
+    {
+      "id": "sci-chem-211",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 1,
+      "tags": [
+        "elements",
+        "metals",
+        "earth"
+      ],
+      "text": "Banded formations rich in this element's oxides formed in Precambrian seas as early life began releasing oxygen. The hormone hepcidin controls how much of it the body absorbs, and it sits at the center of each heme group in hemoglobin. It is the main element in Earth's core. For 10 points, name this metal with symbol F e, which rusts.",
+      "answer": "Iron",
+      "accept": [
+        "Fe"
+      ]
+    },
+    {
+      "id": "sci-chem-212",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 2,
+      "tags": [
+        "acids",
+        "industry"
+      ],
+      "text": "This compound was once made in lead chambers fitted with a Glover tower; today the contact process makes it with a vanadium pentoxide catalyst. The clouds of Venus are made of it, and car batteries contain it. For 10 points, name this strong acid with formula H 2 S O 4, the most widely produced industrial chemical.",
+      "answer": "Sulfuric acid",
+      "accept": [
+        "H2SO4",
+        "oil of vitriol"
+      ]
+    },
+    {
+      "id": "sci-chem-213",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 1,
+      "tags": [
+        "elements",
+        "metals",
+        "industry"
+      ],
+      "text": "The Bayer process refines bauxite into this element's oxide, and the Hall-Héroult process extracts the metal by electrolysis. Its chloride is a catalyst in Friedel-Crafts reactions. It is the most abundant metal in Earth's crust. For 10 points, name this lightweight metal with symbol A l, used in soda cans and foil.",
+      "answer": "Aluminum",
+      "accept": [
+        "Al",
+        "aluminium"
+      ]
+    },
+    {
+      "id": "sci-chem-214",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 2,
+      "tags": [
+        "thermodynamics",
+        "electrochemistry"
+      ],
+      "text": "Ellingham diagrams plot this quantity against temperature for the formation of metal oxides. Its change equals negative n times Faraday's constant times a cell's voltage. For a spontaneous process at constant temperature and pressure, its change is negative. For 10 points, name this thermodynamic quantity, equal to enthalpy minus temperature times entropy, named for an American scientist.",
+      "answer": "Gibbs free energy",
+      "accept": [
+        "Gibbs energy",
+        "G",
+        "free energy"
+      ]
+    },
+    {
+      "id": "sci-chem-215",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 1,
+      "tags": [
+        "elements",
+        "atmosphere",
+        "biology"
+      ],
+      "text": "Rhizobia bacteria in the root nodules of legumes fix this element, using an enzyme containing iron and molybdenum. The Haber process combines it with hydrogen. It makes up about seventy-eight percent of Earth's atmosphere. For 10 points, name this element with atomic number 7.",
+      "answer": "Nitrogen",
+      "accept": [
+        "N",
+        "N2"
+      ]
+    },
+    {
+      "id": "sci-chem-216",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 2,
+      "tags": [
+        "elements",
+        "metals",
+        "pollution"
+      ],
+      "text": "Minamata disease was caused by poisoning from methyl compounds of this element. Its main ore is cinnabar, and the Castner-Kellner process used it as an electrode to make sodium hydroxide. For 10 points, name this element with symbol H g, the only metal that is liquid at room temperature.",
+      "answer": "Mercury",
+      "accept": [
+        "Hg",
+        "quicksilver"
+      ]
+    },
+    {
+      "id": "sci-chem-217",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 2,
+      "tags": [
+        "electrochemistry",
+        "equations"
+      ],
+      "text": "This equation relates a cell's voltage to the reaction quotient through a term of R T over n F. The Goldman equation extends it to find a neuron's resting membrane potential from several ions at once. For 10 points, name this electrochemistry equation named for the German chemist who also stated the third law of thermodynamics.",
+      "answer": "Nernst equation",
+      "accept": [
+        "Nernst"
+      ]
+    },
+    {
+      "id": "sci-chem-218",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 1,
+      "tags": [
+        "acids and bases",
+        "measurement"
+      ],
+      "text": "Søren Sørensen introduced this scale while working at the Carlsberg brewery. It is calculated as the negative logarithm of the hydrogen ion concentration. Pure water has a value of seven on it. For 10 points, name this scale that measures how acidic or basic a solution is.",
+      "answer": "pH",
+      "accept": [
+        "pH scale"
+      ]
+    },
+    {
+      "id": "sci-chem-219",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 2,
+      "tags": [
+        "mixtures",
+        "light"
+      ],
+      "text": "These mixtures scatter a beam of light in the Tyndall effect, and the Schulze-Hardy rule describes how added salts make them clump together. Milk, fog and gelatin are examples. For 10 points, name these mixtures, between solutions and suspensions, in which tiny particles stay spread out without settling.",
+      "answer": "Colloids",
+      "accept": [
+        "colloid",
+        "colloidal dispersion"
+      ]
+    },
+    {
+      "id": "sci-chem-220",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 1,
+      "tags": [
+        "compounds",
+        "gases",
+        "safety"
+      ],
+      "text": "In the Mond process, this gas reacts with nickel to form a volatile compound, which lets pure nickel be recovered. It binds to hemoglobin about two hundred times more strongly than oxygen does. It forms during incomplete combustion and has no color or smell. For 10 points, name this poisonous gas with formula C O.",
+      "answer": "Carbon monoxide",
+      "accept": [
+        "CO"
+      ]
+    },
+    {
+      "id": "sci-math-301",
+      "category": "Science",
+      "subcategory": "Math",
+      "difficulty": 1,
+      "tags": [
+        "calculus"
+      ],
+      "text": "Simpson's rule estimates the value of these, and Riemann sums approximate them with thin rectangles. The fundamental theorem of calculus links them to derivatives. For 10 points, name these calculus operations that find the area under a curve.",
+      "answer": "Integrals",
+      "accept": [
+        "integral",
+        "integration",
+        "antiderivative"
+      ]
+    },
+    {
+      "id": "sci-math-302",
+      "category": "Science",
+      "subcategory": "Math",
+      "difficulty": 2,
+      "tags": [
+        "algebra",
+        "numbers"
+      ],
+      "text": "These numbers can be plotted on an Argand diagram, and De Moivre's theorem gives their powers. Euler's formula links them to the sine and cosine functions. For 10 points, name these numbers of the form a plus b i, where i is the square root of negative one.",
+      "answer": "Complex numbers",
+      "accept": [
+        "complex number"
+      ]
+    },
+    {
+      "id": "sci-math-303",
+      "category": "Science",
+      "subcategory": "Math",
+      "difficulty": 2,
+      "tags": [
+        "linear algebra"
+      ],
+      "text": "Cramer's rule uses the determinants of these objects to solve systems of equations, and Gaussian elimination reduces them to row-echelon form. Multiplying two of them usually gives a different answer depending on the order. For 10 points, name these rectangular arrays of numbers arranged in rows and columns.",
+      "answer": "Matrices",
+      "accept": [
+        "matrix"
+      ]
+    },
+    {
+      "id": "sci-math-304",
+      "category": "Science",
+      "subcategory": "Math",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "patterns"
+      ],
+      "text": "The Hausdorff dimension of these shapes is usually not a whole number. Benoit Mandelbrot asked How Long Is the Coast of Britain? in a paper about them. The Koch snowflake and the Sierpinski triangle are examples, and they look similar at every scale. For 10 points, name these infinitely detailed geometric figures.",
+      "answer": "Fractals",
+      "accept": [
+        "fractal"
+      ]
+    },
+    {
+      "id": "sci-math-305",
+      "category": "Science",
+      "subcategory": "Math",
+      "difficulty": 1,
+      "tags": [
+        "statistics"
+      ],
+      "text": "Chebyshev's inequality limits how much of any data set can lie many of these units away from the mean. In a normal distribution, about sixty-eight percent of the data falls within one of them of the mean. For 10 points, name this measure of spread, the square root of the variance, often written as the Greek letter sigma.",
+      "answer": "Standard deviation",
+      "accept": [
+        "sigma"
+      ]
+    },
+    {
+      "id": "sci-math-306",
+      "category": "Science",
+      "subcategory": "Math",
+      "difficulty": 1,
+      "tags": [
+        "computer science",
+        "mathematicians",
+        "world war two"
+      ],
+      "text": "This mathematician showed, around the same time as Alonzo Church, that the Entscheidungsproblem cannot be solved, using an imaginary machine that reads and writes symbols on a tape. At Bletchley Park he designed the Bombe to help break the German Enigma code. For 10 points, name this British computing pioneer who proposed an imitation game to test machine intelligence.",
+      "answer": "Alan Turing",
+      "accept": [
+        "Turing"
+      ]
+    },
+    {
+      "id": "sci-math-307",
+      "category": "Science",
+      "subcategory": "Math",
+      "difficulty": 2,
+      "tags": [
+        "number theory",
+        "mathematicians",
+        "france"
+      ],
+      "text": "This mathematician's principle says light travels along the path of least time, from which Snell's law follows. His little theorem is used to test whether numbers are prime. He wrote in the margin of a copy of Diophantus's Arithmetica that he had a proof too large to fit there. For 10 points, name this French mathematician whose last theorem was proved by Andrew Wiles.",
+      "answer": "Pierre de Fermat",
+      "accept": [
+        "Fermat"
+      ]
+    },
+    {
+      "id": "sci-earth-301",
+      "category": "Science",
+      "subcategory": "Earth Science",
+      "difficulty": 1,
+      "tags": [
+        "ice",
+        "landforms"
+      ],
+      "text": "Snow is compacted into firn before turning into the ice of these bodies. When they drop chunks of ice into the sea, it is called calving. They carve U-shaped valleys and leave ridges of rock called moraines. For 10 points, name these slow-moving rivers of ice.",
+      "answer": "Glaciers",
+      "accept": [
+        "glacier"
+      ]
+    },
+    {
+      "id": "sci-earth-302",
+      "category": "Science",
+      "subcategory": "Earth Science",
+      "difficulty": 1,
+      "tags": [
+        "minerals",
+        "rocks"
+      ],
+      "text": "Bowen's reaction series puts this mineral last to crystallize from cooling magma, which helps it resist weathering. Amethyst is a purple variety of it, and it rates seven on the Mohs scale. Its crystals vibrate at a steady rate, which is used to keep time in watches. For 10 points, name this common mineral made of silicon dioxide.",
+      "answer": "Quartz",
+      "accept": []
+    },
+    {
+      "id": "sci-earth-303",
+      "category": "Science",
+      "subcategory": "Earth Science",
+      "difficulty": 1,
+      "tags": [
+        "earth's interior",
+        "plate tectonics"
+      ],
+      "text": "The Mohorovičić discontinuity marks the top of this layer, and the Gutenberg discontinuity marks its bottom. Slow convection currents in it help drive plate tectonics. For 10 points, name this thick layer of hot rock between Earth's crust and its core.",
+      "answer": "Mantle",
+      "accept": [
+        "Earth's mantle"
+      ]
+    },
+    {
+      "id": "sci-earth-304",
+      "category": "Science",
+      "subcategory": "Earth Science",
+      "difficulty": 1,
+      "tags": [
+        "weather",
+        "atmosphere"
+      ],
+      "text": "The Bergeron process explains how rain forms in many of these. Luke Howard gave their main types Latin names in the early 1800s, including cirrus, cumulus and stratus. For 10 points, name these visible masses of water droplets or ice crystals floating in the sky.",
+      "answer": "Clouds",
+      "accept": [
+        "cloud"
+      ]
+    },
+    {
+      "id": "sci-earth-305",
+      "category": "Science",
+      "subcategory": "Earth Science",
+      "difficulty": 2,
+      "tags": [
+        "atmosphere",
+        "ozone"
+      ],
+      "text": "Felix Baumgartner made a record-breaking skydive from this layer in 2012. The Brewer-Dobson circulation moves air through it, and the temperature rises with height in it because it contains the ozone layer. For 10 points, name this layer of the atmosphere directly above the troposphere.",
+      "answer": "Stratosphere",
+      "accept": []
+    },
+    {
+      "id": "sci-earth-306",
+      "category": "Science",
+      "subcategory": "Earth Science",
+      "difficulty": 1,
+      "tags": [
+        "natural disasters",
+        "plate tectonics"
+      ],
+      "text": "A Wadati-Benioff zone is a slanting band of these events where one plate dives beneath another. One of them destroyed Lisbon on All Saints' Day in 1755. The Richter and moment magnitude scales measure their size. For 10 points, name these sudden shakings of the ground caused by rocks slipping along faults.",
+      "answer": "Earthquakes",
+      "accept": [
+        "earthquake",
+        "quakes"
+      ]
+    },
+    {
+      "id": "sci-earth-307",
+      "category": "Science",
+      "subcategory": "Earth Science",
+      "difficulty": 1,
+      "tags": [
+        "weather",
+        "natural disasters"
+      ],
+      "text": "These events are rated on a scale developed by Ted Fujita. Many of them grow from rotating thunderstorms called supercells, and Doppler radar can spot them by a hook echo. A region of the Great Plains is nicknamed an alley for them. For 10 points, name these violently rotating columns of air that reach down from storm clouds.",
+      "answer": "Tornadoes",
+      "accept": [
+        "tornado",
+        "twisters"
+      ]
+    },
+    {
+      "id": "sci-earth-308",
+      "category": "Science",
+      "subcategory": "Earth Science",
+      "difficulty": 1,
+      "tags": [
+        "natural disasters",
+        "landforms",
+        "planets"
+      ],
+      "text": "A Roman writer's account of an eruption gives its name to the explosive Plinian type of these. Olympus Mons on Mars is the largest known one in the solar system. Mauna Loa is a broad shield type of them. For 10 points, name these openings in a planet's crust through which lava, ash and gas erupt.",
+      "answer": "Volcanoes",
+      "accept": [
+        "volcano"
+      ]
+    },
+    {
+      "id": "sci-astro-201",
+      "category": "Science",
+      "subcategory": "Astronomy",
+      "difficulty": 2,
+      "tags": [
+        "cosmology",
+        "galaxies"
+      ],
+      "text": "Fritz Zwicky inferred this substance from the motions of galaxies in the Coma Cluster, and Vera Rubin's studies of how fast galaxies rotate supported it. Proposed forms of it include MACHOs, WIMPs and axions. For 10 points, name this invisible material that makes up most of the mass in the universe and is detected only through its gravity.",
+      "answer": "Dark matter",
+      "accept": []
+    },
+    {
+      "id": "sci-astro-202",
+      "category": "Science",
+      "subcategory": "Astronomy",
+      "difficulty": 1,
+      "tags": [
+        "solar system",
+        "space missions"
+      ],
+      "text": "The Oort Cloud and the Kuiper Belt are reservoirs of these objects. One named Shoemaker-Levy 9 crashed into Jupiter in 1994, and NASA's Deep Impact probe struck another in 2005. For 10 points, name these icy bodies that grow glowing tails as they approach the Sun.",
+      "answer": "Comets",
+      "accept": [
+        "comet"
+      ]
+    },
+    {
+      "id": "sci-astro-203",
+      "category": "Science",
+      "subcategory": "Astronomy",
+      "difficulty": 1,
+      "tags": [
+        "constellations",
+        "stars"
+      ],
+      "text": "This constellation contains the Horsehead Nebula and a bright nebula lit by a star cluster called the Trapezium. Its red supergiant Betelgeuse marks a shoulder, and the blue-white Rigel marks a foot. For 10 points, name this constellation of a hunter, whose belt is made of the stars Mintaka, Alnilam and Alnitak.",
+      "answer": "Orion",
+      "accept": []
+    },
+    {
+      "id": "sci-astro-204",
+      "category": "Science",
+      "subcategory": "Astronomy",
+      "difficulty": 1,
+      "tags": [
+        "moon",
+        "oceans",
+        "gravity"
+      ],
+      "text": "Pierre-Simon Laplace wrote equations describing these. Their spring and neap forms depend on how the Sun and Moon line up. Most coasts see two highs and two lows of them each day. For 10 points, name this rise and fall of sea level caused mainly by the Moon's gravity.",
+      "answer": "Tides",
+      "accept": [
+        "tide"
+      ]
+    },
+    {
+      "id": "sci-astro-205",
+      "category": "Science",
+      "subcategory": "Astronomy",
+      "difficulty": 1,
+      "tags": [
+        "planets",
+        "solar system",
+        "space missions"
+      ],
+      "text": "NASA's MESSENGER probe orbited this planet, which has a huge impact crater called the Caloris Basin. Mariner 10 was the first spacecraft to visit it. The slow shift of its orbit could only be explained by general relativity. For 10 points, name this smallest planet, the one closest to the Sun.",
+      "answer": "Mercury",
+      "accept": []
+    }
+  ]
+}

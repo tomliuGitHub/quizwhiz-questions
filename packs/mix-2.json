@@ -1,0 +1,742 @@
+{
+  "id": "mix-2",
+  "version": 1,
+  "title": "Mixed Bag 2",
+  "questions": [
+    {
+      "id": "phil-phil-201",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 1,
+      "tags": [
+        "greek",
+        "ethics",
+        "ancient"
+      ],
+      "text": "This philosopher defined virtue as a mean between two extremes in his Nicomachean Ethics. His Poetics discusses tragedy and catharsis. He studied for about twenty years at Plato's Academy and later tutored Alexander the Great. For 10 points, name this Greek philosopher who founded the Lyceum.",
+      "answer": "Aristotle",
+      "accept": []
+    },
+    {
+      "id": "phil-phil-202",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 2,
+      "tags": [
+        "british",
+        "ethics",
+        "liberty"
+      ],
+      "text": "This thinker's harm principle holds that power may rightfully be used against a person only to prevent harm to others. He wrote The Subjection of Women, partly inspired by his wife Harriet Taylor. He separated higher from lower pleasures, saying it is better to be Socrates dissatisfied than a fool satisfied. For 10 points, name this British author of On Liberty and Utilitarianism.",
+      "answer": "John Stuart Mill",
+      "accept": [
+        "Mill",
+        "J. S. Mill"
+      ]
+    },
+    {
+      "id": "phil-phil-203",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 3,
+      "tags": [
+        "existentialism",
+        "danish",
+        "religion"
+      ],
+      "text": "This thinker wrote about Abraham's near-sacrifice of Isaac under the pen name Johannes de Silentio. He divided life into aesthetic, ethical and religious stages, and described a leap of faith. His book Either/Or appeared in 1843. For 10 points, name this Danish philosopher, often called the father of existentialism.",
+      "answer": "Søren Kierkegaard",
+      "accept": [
+        "Kierkegaard",
+        "Soren Kierkegaard"
+      ]
+    },
+    {
+      "id": "soc-gov-201",
+      "category": "Social Science",
+      "subcategory": "Government",
+      "difficulty": 1,
+      "tags": [
+        "constitution",
+        "bill of rights",
+        "supreme court"
+      ],
+      "text": "In Tinker v. Des Moines, the Supreme Court ruled that students wearing black armbands to protest the Vietnam War were protected by this amendment. Its establishment clause bars Congress from setting up an official religion. It also protects the rights to assemble peaceably and to petition the government. For 10 points, name this first part of the Bill of Rights, which guarantees freedom of speech and of the press.",
+      "answer": "First Amendment",
+      "accept": [
+        "1st Amendment",
+        "The First Amendment"
+      ]
+    },
+    {
+      "id": "soc-gov-202",
+      "category": "Social Science",
+      "subcategory": "Government",
+      "difficulty": 1,
+      "tags": [
+        "constitution",
+        "congress",
+        "presidents"
+      ],
+      "text": "The Constitution gives the House of Representatives the sole power of this process, while the Senate holds the trial. Conviction takes a two-thirds vote of the Senate. Andrew Johnson, Bill Clinton and Donald Trump all went through it, and none was removed from office. For 10 points, name this process of bringing formal charges against a public official.",
+      "answer": "Impeachment",
+      "accept": [
+        "impeach",
+        "impeached"
+      ]
+    },
+    {
+      "id": "soc-gov-203",
+      "category": "Social Science",
+      "subcategory": "Government",
+      "difficulty": 2,
+      "tags": [
+        "constitution",
+        "federalist papers",
+        "states"
+      ],
+      "text": "The cooperative form of this system is often compared to a marble cake rather than a layer cake. James Madison wrote in Federalist No. 45 that the powers given to the national government are few and defined, while those left to the states are numerous and indefinite. The Tenth Amendment reserves undelegated powers to the states or the people. For 10 points, name this system that divides power between a national government and state governments.",
+      "answer": "Federalism",
+      "accept": [
+        "federal system"
+      ]
+    },
+    {
+      "id": "fa-opera-201",
+      "category": "Fine Arts",
+      "subcategory": "Opera",
+      "difficulty": 2,
+      "tags": [
+        "mozart",
+        "comic opera",
+        "classical era"
+      ],
+      "text": "In this opera, the page Cherubino sings Voi che sapete about the confusions of love. Countess Almaviva and her maid Susanna join forces to outwit the Count, who is chasing Susanna. Lorenzo Da Ponte based its libretto on a Beaumarchais play that is a sequel to The Barber of Seville. For 10 points, name this 1786 Mozart opera about a servant's wedding day.",
+      "answer": "The Marriage of Figaro",
+      "accept": [
+        "Marriage of Figaro",
+        "Le nozze di Figaro"
+      ]
+    },
+    {
+      "id": "fa-opera-202",
+      "category": "Fine Arts",
+      "subcategory": "Opera",
+      "difficulty": 1,
+      "tags": [
+        "verdi",
+        "egypt",
+        "tragedy"
+      ],
+      "text": "This opera's Triumphal March is often played with long valveless trumpets on stage. At its end, the general Radamès is sealed in a tomb, where the title character has hidden so she can die with him. It premiered in Cairo in 1871. For 10 points, name this Giuseppe Verdi opera about an enslaved Ethiopian princess in ancient Egypt.",
+      "answer": "Aida",
+      "accept": [
+        "Aïda"
+      ]
+    },
+    {
+      "id": "fa-opera-203",
+      "category": "Fine Arts",
+      "subcategory": "Opera",
+      "difficulty": 2,
+      "tags": [
+        "italian",
+        "comic opera",
+        "overtures"
+      ],
+      "text": "This composer's overture to William Tell ends with a galop that became the theme of The Lone Ranger. He stopped writing operas at about age thirty-seven, and became famous for his love of food. In his best-known comic opera, the barber Figaro sings Largo al factotum. For 10 points, name this Italian composer of The Barber of Seville.",
+      "answer": "Gioachino Rossini",
+      "accept": [
+        "Rossini"
+      ]
+    },
+    {
+      "id": "fa-arch-201",
+      "category": "Fine Arts",
+      "subcategory": "Architecture & Sculpture",
+      "difficulty": 1,
+      "tags": [
+        "renaissance",
+        "michelangelo",
+        "florence"
+      ],
+      "text": "This statue was carved from a block of marble that other sculptors had left unfinished for decades. It stands about seventeen feet tall and was moved indoors to Florence's Accademia Gallery in 1873. It shows a young biblical hero before his fight with Goliath. For 10 points, name this Renaissance statue by Michelangelo.",
+      "answer": "David",
+      "accept": [
+        "Michelangelo's David",
+        "Statue of David"
+      ]
+    },
+    {
+      "id": "fa-arch-202",
+      "category": "Fine Arts",
+      "subcategory": "Architecture & Sculpture",
+      "difficulty": 1,
+      "tags": [
+        "india",
+        "mughal",
+        "tombs"
+      ],
+      "text": "This building's four minarets lean slightly outward, so that in an earthquake they would fall away from the main tomb. Its gardens follow the four-part charbagh layout. It stands on the bank of the Yamuna River in Agra. For 10 points, name this white marble mausoleum that Shah Jahan built for his wife Mumtaz Mahal.",
+      "answer": "Taj Mahal",
+      "accept": []
+    },
+    {
+      "id": "fa-arch-203",
+      "category": "Fine Arts",
+      "subcategory": "Architecture & Sculpture",
+      "difficulty": 1,
+      "tags": [
+        "france",
+        "new york",
+        "monuments"
+      ],
+      "text": "Gustave Eiffel designed the iron framework inside this monument. A plaque at its base carries Emma Lazarus's sonnet The New Colossus, about huddled masses yearning to breathe free. Frédéric Auguste Bartholdi designed it, and it was dedicated in 1886 as a gift from France. For 10 points, name this copper statue in New York Harbor.",
+      "answer": "Statue of Liberty",
+      "accept": [
+        "Liberty Enlightening the World",
+        "Lady Liberty"
+      ]
+    },
+    {
+      "id": "sci-earth-201",
+      "category": "Science",
+      "subcategory": "Earth Science",
+      "difficulty": 1,
+      "tags": [
+        "plate tectonics",
+        "continents",
+        "fossils"
+      ],
+      "text": "Alfred Wegener pointed out that fossils of the reptile Mesosaurus appear in both South America and Africa, supporting his idea that this landmass once existed. It was surrounded by the ocean Panthalassa, and it split into Laurasia and Gondwana. For 10 points, name this supercontinent that joined nearly all of Earth's land about 300 million to 200 million years ago.",
+      "answer": "Pangaea",
+      "accept": [
+        "Pangea"
+      ]
+    },
+    {
+      "id": "sci-earth-202",
+      "category": "Science",
+      "subcategory": "Earth Science",
+      "difficulty": 2,
+      "tags": [
+        "weather",
+        "atmosphere",
+        "wind"
+      ],
+      "text": "Large meanders in these features are called Rossby waves. In each hemisphere there is a polar one and a subtropical one. Airplanes flying east across the Atlantic often ride one to save time and fuel. For 10 points, name these narrow bands of very fast wind near the top of the troposphere.",
+      "answer": "Jet stream",
+      "accept": [
+        "jet streams",
+        "polar jet",
+        "subtropical jet"
+      ]
+    },
+    {
+      "id": "sci-earth-203",
+      "category": "Science",
+      "subcategory": "Earth Science",
+      "difficulty": 1,
+      "tags": [
+        "rocks",
+        "geology",
+        "fossils"
+      ],
+      "text": "Breccia and conglomerate are clastic examples of this kind of rock. Coal, limestone and shale are other examples, and most fossils are found in it. It forms when layers of particles are compacted and cemented together. For 10 points, name this kind of rock that, unlike igneous and metamorphic rock, forms from deposited sediment.",
+      "answer": "Sedimentary rock",
+      "accept": [
+        "sedimentary"
+      ]
+    },
+    {
+      "id": "sci-math-201",
+      "category": "Science",
+      "subcategory": "Math",
+      "difficulty": 1,
+      "tags": [
+        "number patterns",
+        "binomial",
+        "french"
+      ],
+      "text": "Coloring the odd entries of this figure produces a Sierpinski triangle, and its shallow diagonals add up to Fibonacci numbers. Its rows give the binomial coefficients. Each entry is the sum of the two entries above it. For 10 points, name this triangular array of numbers named for a French mathematician.",
+      "answer": "Pascal's triangle",
+      "accept": [
+        "Pascal triangle",
+        "Yang Hui's triangle"
+      ]
+    },
+    {
+      "id": "sci-math-202",
+      "category": "Science",
+      "subcategory": "Math",
+      "difficulty": 2,
+      "tags": [
+        "functions",
+        "exponents",
+        "scotland"
+      ],
+      "text": "John Napier introduced these functions in 1614, and Henry Briggs made tables of them in base ten. Slide rules multiply numbers by adding lengths proportional to them. The pH scale and the Richter scale are built on them. For 10 points, name this inverse of exponentiation, whose natural version uses base e.",
+      "answer": "Logarithm",
+      "accept": [
+        "logarithms",
+        "log",
+        "natural logarithm"
+      ]
+    },
+    {
+      "id": "sci-math-203",
+      "category": "Science",
+      "subcategory": "Math",
+      "difficulty": 2,
+      "tags": [
+        "greek",
+        "geometry",
+        "pi"
+      ],
+      "text": "This mathematician estimated pi using polygons with ninety-six sides inside and outside a circle. He proved that a sphere has two-thirds the volume of the cylinder around it, and asked for that figure on his tomb. He supposedly shouted Eureka in the bath, and he was killed by a Roman soldier when Syracuse fell. For 10 points, name this Greek mathematician and inventor.",
+      "answer": "Archimedes",
+      "accept": []
+    },
+    {
+      "id": "geo-us-201",
+      "category": "Geography",
+      "subcategory": "US Geography",
+      "difficulty": 1,
+      "tags": [
+        "great lakes",
+        "lakes",
+        "midwest"
+      ],
+      "text": "The freighter Edmund Fitzgerald sank in this body of water in 1975. Isle Royale National Park lies near its northwest shore. Duluth, Minnesota, sits at its western tip. For 10 points, name this largest of the Great Lakes.",
+      "answer": "Lake Superior",
+      "accept": [
+        "Superior"
+      ]
+    },
+    {
+      "id": "geo-us-202",
+      "category": "Geography",
+      "subcategory": "US Geography",
+      "difficulty": 1,
+      "tags": [
+        "islands",
+        "volcanoes",
+        "states"
+      ],
+      "text": "This state's Kilauea is one of the world's most active volcanoes, and its Mauna Kea is the tallest mountain on Earth when measured from base to peak. It is the only state made up entirely of islands, and it joined the Union in 1959. For 10 points, name this Pacific state whose capital is Honolulu.",
+      "answer": "Hawaii",
+      "accept": [
+        "Hawai'i"
+      ]
+    },
+    {
+      "id": "geo-us-203",
+      "category": "Geography",
+      "subcategory": "US Geography",
+      "difficulty": 1,
+      "tags": [
+        "mountains",
+        "west",
+        "colorado"
+      ],
+      "text": "The view from this range's Pikes Peak inspired the song America the Beautiful. The Continental Divide runs along its crest. Its highest point is Mount Elbert in Colorado. For 10 points, name this major mountain range of western North America.",
+      "answer": "Rocky Mountains",
+      "accept": [
+        "Rockies",
+        "the Rockies"
+      ]
+    },
+    {
+      "id": "geo-world-201",
+      "category": "Geography",
+      "subcategory": "World Geography",
+      "difficulty": 1,
+      "tags": [
+        "rivers",
+        "africa",
+        "egypt"
+      ],
+      "text": "This river's two main branches meet at Khartoum. Its White branch flows from the Lake Victoria region, and its Blue branch starts at Lake Tana in Ethiopia. The Aswan High Dam holds back Lake Nasser on it. For 10 points, name this river that flows north through Egypt into the Mediterranean Sea.",
+      "answer": "Nile",
+      "accept": [
+        "Nile River",
+        "River Nile"
+      ]
+    },
+    {
+      "id": "geo-world-202",
+      "category": "Geography",
+      "subcategory": "World Geography",
+      "difficulty": 1,
+      "tags": [
+        "mountains",
+        "asia",
+        "himalayas"
+      ],
+      "text": "This peak is called Sagarmatha in Nepal and Chomolungma in Tibet. Tenzing Norgay and Edmund Hillary were the first to reach its summit, in 1953. It sits on the border between Nepal and China. For 10 points, name the highest mountain above sea level.",
+      "answer": "Mount Everest",
+      "accept": [
+        "Everest",
+        "Mt. Everest"
+      ]
+    },
+    {
+      "id": "geo-world-203",
+      "category": "Geography",
+      "subcategory": "World Geography",
+      "difficulty": 2,
+      "tags": [
+        "islands",
+        "volcanoes",
+        "europe"
+      ],
+      "text": "Thingvellir in this country was the meeting place of the Althing, one of the world's oldest parliaments, and lies in a rift valley where two tectonic plates pull apart. Its volcano Eyjafjallajökull shut down much of European air travel in 2010. For 10 points, name this North Atlantic island nation whose capital is Reykjavík.",
+      "answer": "Iceland",
+      "accept": []
+    },
+    {
+      "id": "soc-psych-201",
+      "category": "Social Science",
+      "subcategory": "Psychology",
+      "difficulty": 2,
+      "tags": [
+        "social psychology",
+        "experiments",
+        "helping"
+      ],
+      "text": "John Darley and Bibb Latané studied this effect after the 1964 murder of Kitty Genovese in New York, in which newspapers reported that dozens of neighbors failed to help. Diffusion of responsibility helps explain it. For 10 points, name this effect in which people are less likely to help someone in need when other people are present.",
+      "answer": "Bystander effect",
+      "accept": [
+        "bystander apathy"
+      ]
+    },
+    {
+      "id": "soc-psych-202",
+      "category": "Social Science",
+      "subcategory": "Psychology",
+      "difficulty": 1,
+      "tags": [
+        "medicine",
+        "experiments",
+        "expectations"
+      ],
+      "text": "Doctors use double-blind trials partly to control for this effect. Its opposite, in which expecting harm makes people feel worse, is called the nocebo effect. For 10 points, name this effect in which patients improve after a fake treatment, such as a sugar pill, because they expect it to work.",
+      "answer": "Placebo effect",
+      "accept": [
+        "placebo"
+      ]
+    },
+    {
+      "id": "soc-psych-203",
+      "category": "Social Science",
+      "subcategory": "Psychology",
+      "difficulty": 2,
+      "tags": [
+        "social psychology",
+        "experiments",
+        "stanford"
+      ],
+      "text": "This psychologist's best-known study, funded by the U.S. Navy, was stopped after six days instead of the planned two weeks. College volunteers were randomly assigned to be guards or prisoners in a basement at Stanford University. For 10 points, name this psychologist who ran the 1971 Stanford prison experiment.",
+      "answer": "Philip Zimbardo",
+      "accept": [
+        "Zimbardo"
+      ]
+    },
+    {
+      "id": "fa-paint-201",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 1,
+      "tags": [
+        "surrealism",
+        "spain",
+        "20th century"
+      ],
+      "text": "This painting shows the cliffs of Catalonia in the distance and ants crawling over a closed orange pocket watch. A strange fleshy shape with eyelashes lies in its center. For 10 points, name this 1931 painting by Salvador Dalí, famous for its melting clocks.",
+      "answer": "The Persistence of Memory",
+      "accept": [
+        "Persistence of Memory"
+      ]
+    },
+    {
+      "id": "fa-paint-202",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 1,
+      "tags": [
+        "expressionism",
+        "norway",
+        "19th century"
+      ],
+      "text": "Its painter wrote that he sensed an infinite scream passing through nature while walking at sunset near Oslo. He made several versions of it in paint and pastel, and one sold for about 120 million dollars in 2012. For 10 points, name this Edvard Munch work showing a figure clutching its face under a blood-red sky.",
+      "answer": "The Scream",
+      "accept": [
+        "Scream",
+        "Skrik"
+      ]
+    },
+    {
+      "id": "fa-paint-203",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 2,
+      "tags": [
+        "american",
+        "modernism",
+        "women artists"
+      ],
+      "text": "This artist painted the adobe Ranchos Church and many sun-bleached cow skulls in New Mexico, where she lived at Ghost Ranch. Her husband, the photographer Alfred Stieglitz, showed her work at his gallery 291. For 10 points, name this American painter known for huge close-ups of flowers such as Jimson Weed.",
+      "answer": "Georgia O'Keeffe",
+      "accept": [
+        "O'Keeffe",
+        "Georgia OKeeffe"
+      ]
+    },
+    {
+      "id": "fa-music-201",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 2,
+      "tags": [
+        "romantic era",
+        "czech",
+        "symphonies"
+      ],
+      "text": "This composer wrote his American string quartet during a summer in Spillville, Iowa. In the 1890s he directed the National Conservatory of Music in New York. His Slavonic Dances first made him famous. For 10 points, name this Czech composer of the New World Symphony.",
+      "answer": "Antonín Dvořák",
+      "accept": [
+        "Dvorak",
+        "Dvořák",
+        "Antonin Dvorak"
+      ]
+    },
+    {
+      "id": "fa-music-202",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 1,
+      "tags": [
+        "jazz",
+        "american",
+        "harlem"
+      ],
+      "text": "This bandleader's longtime partner Billy Strayhorn wrote the band's theme song, Take the A Train. His orchestra became famous at Harlem's Cotton Club in the late 1920s. He also wrote Mood Indigo and It Don't Mean a Thing. For 10 points, name this jazz composer and pianist.",
+      "answer": "Duke Ellington",
+      "accept": [
+        "Ellington",
+        "Edward Kennedy Ellington"
+      ]
+    },
+    {
+      "id": "fa-music-203",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 1,
+      "tags": [
+        "orchestra",
+        "forms",
+        "beethoven"
+      ],
+      "text": "Joseph Haydn wrote over one hundred of these works and is called the father of the form. Beethoven's Ninth has a choral finale setting the Ode to Joy. They usually have four movements and are written for full orchestra. For 10 points, name this kind of large orchestral composition.",
+      "answer": "Symphony",
+      "accept": [
+        "symphonies"
+      ]
+    },
+    {
+      "id": "rel-myth-201",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "greek",
+        "underworld",
+        "seasons"
+      ],
+      "text": "Eating pomegranate seeds bound this goddess to spend part of each year in the underworld. While she is gone, her grieving mother Demeter lets the crops die, causing winter. For 10 points, name this Greek goddess carried off by Hades, known to the Romans as Proserpina.",
+      "answer": "Persephone",
+      "accept": [
+        "Proserpina",
+        "Kore"
+      ]
+    },
+    {
+      "id": "rel-myth-202",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "greek",
+        "heroes",
+        "zeus"
+      ],
+      "text": "This hero performed twelve labors for King Eurystheus as penance for killing his own family in a madness sent by Hera. As a baby he strangled two snakes in his cradle, and he later slew the Nemean lion. For 10 points, name this son of Zeus, the strongest of the Greek heroes, whom the Romans called Hercules.",
+      "answer": "Heracles",
+      "accept": [
+        "Hercules",
+        "Herakles"
+      ]
+    },
+    {
+      "id": "rel-myth-203",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "greek",
+        "trojan war",
+        "heroes"
+      ],
+      "text": "This hero's mother Thetis dipped him in the River Styx, holding him by the heel. He sulks in his tent after Agamemnon takes Briseis from him, but returns to battle when his friend Patroclus is killed. He kills Hector and is later shot by Paris. For 10 points, name this greatest Greek warrior of the Trojan War.",
+      "answer": "Achilles",
+      "accept": []
+    },
+    {
+      "id": "rel-rel-201",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 2,
+      "tags": [
+        "hinduism",
+        "scripture",
+        "india"
+      ],
+      "text": "This text opens on the battlefield of Kurukshetra, where the warrior Arjuna hesitates to fight his own relatives. His charioteer, who reveals himself to be the god Krishna, teaches him about duty and devotion. It forms part of the Mahabharata. For 10 points, name this Hindu scripture whose title means Song of God.",
+      "answer": "Bhagavad Gita",
+      "accept": [
+        "Gita",
+        "Bhagavad-Gita"
+      ]
+    },
+    {
+      "id": "rel-rel-202",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 1,
+      "tags": [
+        "judaism",
+        "scripture",
+        "bible"
+      ],
+      "text": "A Jewish holiday celebrates finishing and restarting the yearly cycle of reading this text aloud in synagogue. Trained scribes copy it by hand onto a parchment scroll. It contains Genesis, Exodus, Leviticus, Numbers and Deuteronomy. For 10 points, name these first five books of the Hebrew Bible.",
+      "answer": "Torah",
+      "accept": [
+        "Pentateuch",
+        "Five Books of Moses",
+        "Chumash"
+      ]
+    },
+    {
+      "id": "rel-rel-203",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 2,
+      "tags": [
+        "china",
+        "philosophy",
+        "scripture"
+      ],
+      "text": "One of this tradition's classic texts tells of a man who dreams he is a butterfly and wakes unsure whether he is a butterfly dreaming he is a man. Its ideal of wu wei means effortless action. Laozi, traditionally the author of the Tao Te Ching, is said to be its founder. For 10 points, name this Chinese tradition centered on the Way.",
+      "answer": "Taoism",
+      "accept": [
+        "Daoism"
+      ]
+    },
+    {
+      "id": "lit-poet-201",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 2,
+      "tags": [
+        "japan",
+        "haiku",
+        "17th century"
+      ],
+      "text": "This poet recorded a long walking trip in The Narrow Road to the Deep North. His most famous verse describes an old pond, a frog jumping in, and the sound of water. For 10 points, name this seventeenth-century Japanese master of haiku.",
+      "answer": "Matsuo Bashō",
+      "accept": [
+        "Basho",
+        "Bashō",
+        "Matsuo Basho"
+      ]
+    },
+    {
+      "id": "lit-poet-202",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 1,
+      "tags": [
+        "american",
+        "memoir",
+        "20th century"
+      ],
+      "text": "This poet read On the Pulse of Morning at Bill Clinton's first inauguration in 1993. Her poem Still I Rise repeats its title phrase. Her first autobiography takes its title from Paul Laurence Dunbar's poem Sympathy. For 10 points, name this author of I Know Why the Caged Bird Sings.",
+      "answer": "Maya Angelou",
+      "accept": [
+        "Angelou"
+      ]
+    },
+    {
+      "id": "lit-poet-203",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 1,
+      "tags": [
+        "forms",
+        "shakespeare",
+        "petrarch"
+      ],
+      "text": "Petrarch's version of this form divides into an octave and a sestet, with a turn between them. Shakespeare wrote 154 of them, each ending with a rhyming couplet. For 10 points, name this fourteen-line poetic form, usually written in iambic pentameter.",
+      "answer": "Sonnet",
+      "accept": [
+        "sonnets"
+      ]
+    },
+    {
+      "id": "lit-drama-201",
+      "category": "Literature",
+      "subcategory": "Drama",
+      "difficulty": 1,
+      "tags": [
+        "shakespeare",
+        "comedy",
+        "fairies"
+      ],
+      "text": "In this play, a group of Athenian workmen rehearse a play about Pyramus and Thisbe. Puck uses a love potion that makes the fairy queen Titania fall for Nick Bottom, whose head has been turned into a donkey's. For 10 points, name this Shakespeare comedy set in a forest near Athens.",
+      "answer": "A Midsummer Night's Dream",
+      "accept": [
+        "Midsummer Night's Dream"
+      ]
+    },
+    {
+      "id": "lit-drama-202",
+      "category": "Literature",
+      "subcategory": "Drama",
+      "difficulty": 2,
+      "tags": [
+        "american",
+        "20th century",
+        "new england"
+      ],
+      "text": "In this play, a Stage Manager speaks directly to the audience and almost no scenery is used. In its third act, the dead Emily Webb relives her twelfth birthday and realizes the living do not appreciate life. For 10 points, name this Thornton Wilder play set in Grover's Corners, New Hampshire.",
+      "answer": "Our Town",
+      "accept": []
+    },
+    {
+      "id": "lit-drama-203",
+      "category": "Literature",
+      "subcategory": "Drama",
+      "difficulty": 2,
+      "tags": [
+        "french",
+        "19th century",
+        "romance"
+      ],
+      "text": "The hero of this play composes a ballade while fighting a duel. He writes love letters to Roxane on behalf of the handsome but tongue-tied Christian. For 10 points, name this Edmond Rostand play about a poet and swordsman with a very large nose.",
+      "answer": "Cyrano de Bergerac",
+      "accept": [
+        "Cyrano"
+      ]
+    }
+  ]
+}

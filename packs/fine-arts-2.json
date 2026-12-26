@@ -1,0 +1,650 @@
+{
+  "id": "fine-arts-2",
+  "version": 1,
+  "title": "Fine Arts: Tournament Topics",
+  "questions": [
+    {
+      "id": "fa-paint-301",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 1,
+      "tags": [
+        "american",
+        "realism",
+        "20th century"
+      ],
+      "text": "This painter showed a woman sitting alone at an Automat, and two women at a restaurant table in Chop Suey. His Early Sunday Morning shows an empty row of shops. In his best-known work, a few customers sit at a late-night diner counter under a sign for Phillies cigars. For 10 points, name this American realist who painted Nighthawks.",
+      "answer": "Edward Hopper",
+      "accept": [
+        "Hopper"
+      ]
+    },
+    {
+      "id": "fa-paint-302",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 1,
+      "tags": [
+        "belgian",
+        "surrealism",
+        "20th century"
+      ],
+      "text": "This painter showed a locomotive coming out of a fireplace in Time Transfixed, and men in bowler hats raining down over a town in Golconda. In The Son of Man, a green apple hides a man's face. For 10 points, name this Belgian Surrealist who wrote This is not a pipe beneath a painting of a pipe.",
+      "answer": "René Magritte",
+      "accept": [
+        "Magritte",
+        "Rene Magritte"
+      ]
+    },
+    {
+      "id": "fa-paint-303",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 1,
+      "tags": [
+        "renaissance",
+        "leonardo",
+        "religious art"
+      ],
+      "text": "Paolo Veronese renamed his version of this subject The Feast in the House of Levi after the Inquisition questioned him, and Tintoretto painted it on a sharp diagonal. The most famous version is flaking off a wall in the refectory of Santa Maria delle Grazie in Milan. For 10 points, name this scene painted by Leonardo da Vinci, in which Jesus tells his disciples that one of them will betray him.",
+      "answer": "The Last Supper",
+      "accept": [
+        "Last Supper"
+      ]
+    },
+    {
+      "id": "fa-paint-304",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 1,
+      "tags": [
+        "american",
+        "regionalism",
+        "iowa"
+      ],
+      "text": "The models for this painting were the artist's sister Nan and his dentist, Byron McKeeby. Gordon Parks parodied it with a photo of a cleaning woman holding a mop and broom. The house in its background, in Eldon, Iowa, has a pointed upstairs window in the Gothic Revival style. For 10 points, name this Grant Wood painting of a stern farmer holding a pitchfork beside a woman.",
+      "answer": "American Gothic",
+      "accept": []
+    },
+    {
+      "id": "fa-paint-305",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 1,
+      "tags": [
+        "renaissance",
+        "raphael",
+        "frescoes"
+      ],
+      "text": "This fresco faces La Disputa in the Stanza della Segnatura in the Vatican. Diogenes sprawls on its steps, and a brooding Heraclitus in the foreground may be a portrait of Michelangelo. At its center, one figure holds the Timaeus and points upward, while Aristotle holds his Ethics and gestures toward the ground. For 10 points, name this Raphael fresco of Plato and other ancient thinkers.",
+      "answer": "The School of Athens",
+      "accept": [
+        "School of Athens"
+      ]
+    },
+    {
+      "id": "fa-paint-306",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 2,
+      "tags": [
+        "french",
+        "realism",
+        "19th century"
+      ],
+      "text": "This painter showed a barmaid standing before a mirror in A Bar at the Folies-Bergère. Victorine Meurent posed for his Olympia, and as a nude picnicker beside two clothed men in a painting that caused a scandal at the 1863 Salon des Refusés. For 10 points, name this French painter of Luncheon on the Grass.",
+      "answer": "Édouard Manet",
+      "accept": [
+        "Manet",
+        "Edouard Manet"
+      ]
+    },
+    {
+      "id": "fa-paint-307",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 2,
+      "tags": [
+        "spanish",
+        "renaissance",
+        "mannerism"
+      ],
+      "text": "In this painter's Burial of the Count of Orgaz, Saints Stephen and Augustine lower a knight into his grave. His Opening of the Fifth Seal is often said to have influenced Picasso's Les Demoiselles d'Avignon. He also painted a stormy View of Toledo. For 10 points, name this Greek-born painter of Renaissance Spain, known for stretched, elongated figures.",
+      "answer": "El Greco",
+      "accept": [
+        "Domenikos Theotokopoulos"
+      ]
+    },
+    {
+      "id": "fa-paint-308",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 2,
+      "tags": [
+        "french",
+        "romanticism",
+        "19th century"
+      ],
+      "text": "This painter showed an Assyrian king watching as his concubines are killed in The Death of Sardanapalus, and Greek civilians slaughtered in The Massacre at Chios. His painting of the July Revolution of 1830 shows a woman holding the tricolor flag above the barricades. For 10 points, name this French Romantic painter of Liberty Leading the People.",
+      "answer": "Eugène Delacroix",
+      "accept": [
+        "Delacroix",
+        "Eugene Delacroix"
+      ]
+    },
+    {
+      "id": "fa-paint-309",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 2,
+      "tags": [
+        "french",
+        "neoclassicism",
+        "french revolution"
+      ],
+      "text": "In one of this painter's works, lictors bring Brutus the bodies of his sons. He showed three brothers swearing an oath to fight for Rome in The Oath of the Horatii, and painted Napoleon crossing the Alps. For 10 points, name this French Neoclassical painter of The Death of Marat, which shows a revolutionary stabbed by Charlotte Corday in his bathtub.",
+      "answer": "Jacques-Louis David",
+      "accept": [
+        "David"
+      ]
+    },
+    {
+      "id": "fa-paint-310",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 1,
+      "tags": [
+        "spanish",
+        "romanticism",
+        "war"
+      ],
+      "text": "This artist's print The Sleep of Reason Produces Monsters belongs to his series Los Caprichos, and his prints The Disasters of War show the horrors of the Peninsular War. His Black Paintings, made on the walls of his house, include Saturn Devouring His Son. For 10 points, name this Spanish painter of The Third of May, 1808.",
+      "answer": "Francisco Goya",
+      "accept": [
+        "Goya",
+        "Francisco de Goya"
+      ]
+    },
+    {
+      "id": "fa-paint-311",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 2,
+      "tags": [
+        "italian",
+        "baroque",
+        "religious art"
+      ],
+      "text": "This painter's works for the Contarelli Chapel in Rome include The Calling of Saint Matthew, in which a beam of light falls on a tax collector. He also painted Supper at Emmaus and a gruesome Judith Beheading Holofernes. He killed a man in a brawl and fled Rome. For 10 points, name this Italian Baroque painter famous for dramatic contrasts of light and dark.",
+      "answer": "Caravaggio",
+      "accept": [
+        "Michelangelo Merisi da Caravaggio",
+        "Michelangelo Merisi"
+      ]
+    },
+    {
+      "id": "fa-paint-312",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 2,
+      "tags": [
+        "netherlandish",
+        "triptychs",
+        "religious art"
+      ],
+      "text": "The closed shutters of this work show the world on the third day of creation, in shades of gray. Its right panel shows hell, with a hollow Tree Man and sinners tortured by giant musical instruments, while its left panel shows God presenting Eve to Adam in Eden. For 10 points, name this Hieronymus Bosch triptych crowded with naked figures and giant fruit.",
+      "answer": "The Garden of Earthly Delights",
+      "accept": [
+        "Garden of Earthly Delights"
+      ]
+    },
+    {
+      "id": "fa-arch-301",
+      "category": "Fine Arts",
+      "subcategory": "Architecture & Sculpture",
+      "difficulty": 2,
+      "tags": [
+        "sculpture",
+        "modernism",
+        "romania"
+      ],
+      "text": "This sculptor's memorial at Târgu Jiu includes the Table of Silence and the Endless Column. His bust Princess X, inspired by Marie Bonaparte, caused a scandal. U.S. customs officials tried to tax one of his smooth, abstract bronzes as metal rather than art. For 10 points, name this Romanian sculptor of Bird in Space.",
+      "answer": "Constantin Brâncuși",
+      "accept": [
+        "Brancusi",
+        "Constantin Brancusi"
+      ]
+    },
+    {
+      "id": "fa-arch-302",
+      "category": "Fine Arts",
+      "subcategory": "Architecture & Sculpture",
+      "difficulty": 2,
+      "tags": [
+        "sculpture",
+        "renaissance",
+        "florence"
+      ],
+      "text": "This sculptor made a bronze statue on horseback of the mercenary Erasmo da Narni, nicknamed Gattamelata, for Padua. He carved a bald prophet nicknamed Lo Zuccone and a gaunt wooden Penitent Magdalene. His bronze David, wearing only a hat and boots, is often called the first free-standing nude statue since ancient times. For 10 points, name this Florentine Renaissance sculptor.",
+      "answer": "Donatello",
+      "accept": []
+    },
+    {
+      "id": "fa-arch-303",
+      "category": "Fine Arts",
+      "subcategory": "Architecture & Sculpture",
+      "difficulty": 1,
+      "tags": [
+        "sculpture",
+        "american",
+        "mobiles"
+      ],
+      "text": "This artist's red steel Flamingo stands in Chicago's Federal Plaza. As a young man in Paris, he performed a tiny wire circus for friends. Marcel Duchamp gave the name to his best-known works. For 10 points, name this American sculptor of hanging, moving mobiles.",
+      "answer": "Alexander Calder",
+      "accept": [
+        "Calder"
+      ]
+    },
+    {
+      "id": "fa-arch-304",
+      "category": "Fine Arts",
+      "subcategory": "Architecture & Sculpture",
+      "difficulty": 2,
+      "tags": [
+        "architecture",
+        "modernism",
+        "france"
+      ],
+      "text": "This architect's book Towards a New Architecture called a house a machine for living in. He set out five points of a new architecture, which he used in the Villa Savoye at Poissy, and designed the chapel at Ronchamp. He also planned the Indian city of Chandigarh. For 10 points, name this Swiss-French modernist architect.",
+      "answer": "Le Corbusier",
+      "accept": [
+        "Charles-Édouard Jeanneret",
+        "Charles-Edouard Jeanneret"
+      ]
+    },
+    {
+      "id": "fa-arch-305",
+      "category": "Fine Arts",
+      "subcategory": "Architecture & Sculpture",
+      "difficulty": 2,
+      "tags": [
+        "architecture",
+        "american",
+        "airports"
+      ],
+      "text": "This architect designed MIT's Kresge Auditorium and the swooping TWA Flight Center at what is now JFK Airport. He also created the Tulip Chair and the main terminal at Dulles Airport. For 10 points, name this Finnish-American architect whose stainless steel Gateway Arch stands beside the Mississippi River in St. Louis.",
+      "answer": "Eero Saarinen",
+      "accept": [
+        "Saarinen"
+      ]
+    },
+    {
+      "id": "fa-arch-306",
+      "category": "Fine Arts",
+      "subcategory": "Architecture & Sculpture",
+      "difficulty": 1,
+      "tags": [
+        "architecture",
+        "contemporary",
+        "museums"
+      ],
+      "text": "This architect designed the Dancing House in Prague with Vlado Milunić; it is nicknamed Fred and Ginger. His other buildings include MIT's Stata Center and Walt Disney Concert Hall in Los Angeles. For 10 points, name this architect of the titanium-covered Guggenheim Museum in Bilbao, Spain.",
+      "answer": "Frank Gehry",
+      "accept": [
+        "Gehry"
+      ]
+    },
+    {
+      "id": "fa-arch-307",
+      "category": "Fine Arts",
+      "subcategory": "Architecture & Sculpture",
+      "difficulty": 1,
+      "tags": [
+        "architecture",
+        "museums",
+        "modernism"
+      ],
+      "text": "This architect designed the Museum of Islamic Art in Doha, Qatar, and the John F. Kennedy Presidential Library in Boston. His Mesa Laboratory in Colorado was inspired by Ancestral Puebloan cliff dwellings. For 10 points, name this Chinese-American architect who designed the glass pyramid at the Louvre.",
+      "answer": "I. M. Pei",
+      "accept": [
+        "Pei",
+        "Ieoh Ming Pei",
+        "IM Pei"
+      ]
+    },
+    {
+      "id": "fa-arch-308",
+      "category": "Fine Arts",
+      "subcategory": "Architecture & Sculpture",
+      "difficulty": 2,
+      "tags": [
+        "architecture",
+        "modernism",
+        "bauhaus"
+      ],
+      "text": "This architect designed the German pavilion at the 1929 Barcelona International Exposition and the Tugendhat House in Brno. He was the last director of the Bauhaus, and later designed the glass-walled Farnsworth House in Illinois and, with Philip Johnson, the Seagram Building in New York. For 10 points, name this modernist architect who said less is more.",
+      "answer": "Ludwig Mies van der Rohe",
+      "accept": [
+        "Mies van der Rohe",
+        "Mies"
+      ]
+    },
+    {
+      "id": "fa-music-301",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 1,
+      "tags": [
+        "romantic era",
+        "german",
+        "symphonies"
+      ],
+      "text": "This composer thanked the University of Breslau for an honorary degree with his Academic Festival Overture, which quotes the student song Gaudeamus igitur. His First Symphony was nicknamed Beethoven's Tenth. A close friend of Clara Schumann, he wrote A German Requiem on texts from the Luther Bible. For 10 points, name this German composer of a famous Lullaby.",
+      "answer": "Johannes Brahms",
+      "accept": [
+        "Brahms"
+      ]
+    },
+    {
+      "id": "fa-music-302",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 1,
+      "tags": [
+        "american",
+        "ballet",
+        "20th century"
+      ],
+      "text": "This composer's ballet Appalachian Spring, written for Martha Graham, includes variations on the Shaker tune Simple Gifts. His Lincoln Portrait has a narrator reading from Lincoln's speeches, and his ballet Rodeo ends with a lively Hoe-Down. For 10 points, name this American composer of Fanfare for the Common Man.",
+      "answer": "Aaron Copland",
+      "accept": [
+        "Copland"
+      ]
+    },
+    {
+      "id": "fa-music-303",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 1,
+      "tags": [
+        "baroque",
+        "oratorio",
+        "england"
+      ],
+      "text": "This composer's Music for the Royal Fireworks was written for King George the Second, and his Water Music was played on a barge on the River Thames. His anthem Zadok the Priest has been sung at every British coronation since 1727. For 10 points, name this German-born composer of the oratorio Messiah, which contains the Hallelujah chorus.",
+      "answer": "George Frideric Handel",
+      "accept": [
+        "Handel",
+        "Händel"
+      ]
+    },
+    {
+      "id": "fa-music-304",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 2,
+      "tags": [
+        "romantic era",
+        "art songs",
+        "vienna"
+      ],
+      "text": "This composer set poems by Wilhelm Müller in the song cycle Winterreise, and wrote a song about Gretchen at her spinning wheel. His Trout Quintet borrows the melody of his own song Die Forelle. His Eighth Symphony is called the Unfinished. For 10 points, name this Viennese composer of hundreds of lieder, who died at age thirty-one.",
+      "answer": "Franz Schubert",
+      "accept": [
+        "Schubert"
+      ]
+    },
+    {
+      "id": "fa-music-305",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 1,
+      "tags": [
+        "impressionism",
+        "french",
+        "piano"
+      ],
+      "text": "This composer's Suite bergamasque, whose title echoes a poem by Paul Verlaine, contains Clair de lune. His Children's Corner includes Golliwogg's Cakewalk, and his Preludes include The Sunken Cathedral. For 10 points, name this French composer of La Mer and Prelude to the Afternoon of a Faun, based on a poem by Stéphane Mallarmé.",
+      "answer": "Claude Debussy",
+      "accept": [
+        "Debussy"
+      ]
+    },
+    {
+      "id": "fa-music-306",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 2,
+      "tags": [
+        "romantic era",
+        "symphonies",
+        "austria"
+      ],
+      "text": "This composer's First Symphony turns Frère Jacques into a minor-key funeral march. His Eighth Symphony, the Symphony of a Thousand, sets the hymn Veni Creator Spiritus and the closing scene of Goethe's Faust. The Adagietto of his Fifth Symphony was a love letter to his wife Alma. For 10 points, name this Austrian composer of The Song of the Earth.",
+      "answer": "Gustav Mahler",
+      "accept": [
+        "Mahler"
+      ]
+    },
+    {
+      "id": "fa-music-307",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 1,
+      "tags": [
+        "french",
+        "20th century",
+        "orchestra"
+      ],
+      "text": "This composer's piano suite Gaspard de la nuit ends with the fiendishly hard Scarbo, and he wrote a Piano Concerto for the Left Hand for a pianist who lost his right arm in World War One. He orchestrated Mussorgsky's Pictures at an Exhibition. For 10 points, name this French composer of Boléro.",
+      "answer": "Maurice Ravel",
+      "accept": [
+        "Ravel"
+      ]
+    },
+    {
+      "id": "fa-music-308",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 1,
+      "tags": [
+        "british",
+        "orchestra",
+        "astronomy"
+      ],
+      "text": "This suite's movements include the Bringer of Jollity and the Bringer of War, and its last movement ends with a wordless women's choir fading away. A tune from its Jupiter movement became the hymn I Vow to Thee, My Country. Colin Matthews later added a movement for Pluto. For 10 points, name this orchestral suite by Gustav Holst.",
+      "answer": "The Planets",
+      "accept": [
+        "Planets"
+      ]
+    },
+    {
+      "id": "fa-music-309",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 2,
+      "tags": [
+        "romantic era",
+        "piano",
+        "hungary"
+      ],
+      "text": "This composer's Transcendental Études include one called Mazeppa, and his Paganini études include La Campanella. He wrote Totentanz on the Dies irae chant, and he is credited with inventing the symphonic poem. For 10 points, name this Hungarian piano virtuoso who wrote the Hungarian Rhapsodies.",
+      "answer": "Franz Liszt",
+      "accept": [
+        "Liszt"
+      ]
+    },
+    {
+      "id": "fa-music-310",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 2,
+      "tags": [
+        "finland",
+        "nationalism",
+        "orchestra"
+      ],
+      "text": "This composer's Lemminkäinen Suite includes The Swan of Tuonela, featuring a solo English horn, and his Kullervo is based on the Kalevala. He also wrote the popular Valse triste. For 10 points, name this Finnish composer of Finlandia.",
+      "answer": "Jean Sibelius",
+      "accept": [
+        "Sibelius"
+      ]
+    },
+    {
+      "id": "fa-music-311",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 1,
+      "tags": [
+        "norway",
+        "nationalism",
+        "romantic era"
+      ],
+      "text": "This composer named Wedding Day at Troldhaugen, one of his Lyric Pieces, after his own home. He wrote the Holberg Suite and a Piano Concerto in A minor. His music for a Henrik Ibsen play includes Morning Mood, Anitra's Dance and In the Hall of the Mountain King. For 10 points, name this Norwegian composer of the Peer Gynt suites.",
+      "answer": "Edvard Grieg",
+      "accept": [
+        "Grieg"
+      ]
+    },
+    {
+      "id": "fa-music-312",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 2,
+      "tags": [
+        "soviet",
+        "symphonies",
+        "20th century"
+      ],
+      "text": "This composer's opera Lady Macbeth of the Mtsensk District was attacked in a 1936 Pravda article titled Muddle Instead of Music. His Thirteenth Symphony sets Yevgeny Yevtushenko's poem Babi Yar, and he often signed his music with the notes D, S, C, H. For 10 points, name this Soviet composer whose Seventh Symphony honored Leningrad under siege.",
+      "answer": "Dmitri Shostakovich",
+      "accept": [
+        "Shostakovich"
+      ]
+    },
+    {
+      "id": "fa-music-313",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 2,
+      "tags": [
+        "romantic era",
+        "french",
+        "program music"
+      ],
+      "text": "This composer's obsession with the actress Harriet Smithson inspired a symphony whose hero dreams of a March to the Scaffold and a Witches' Sabbath. He also wrote Harold in Italy and an opera about the sculptor Benvenuto Cellini. For 10 points, name this French Romantic composer of the Symphonie fantastique.",
+      "answer": "Hector Berlioz",
+      "accept": [
+        "Berlioz"
+      ]
+    },
+    {
+      "id": "fa-music-314",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 1,
+      "tags": [
+        "jazz",
+        "american",
+        "trumpet"
+      ],
+      "text": "This musician's Hot Five recordings include Heebie Jeebies, which helped make scat singing famous, and West End Blues, which opens with a dazzling trumpet solo. He recorded albums with Ella Fitzgerald, and his Hello, Dolly! knocked the Beatles off the top of the charts in 1964. For 10 points, name this jazz trumpeter nicknamed Satchmo, who sang What a Wonderful World.",
+      "answer": "Louis Armstrong",
+      "accept": [
+        "Armstrong",
+        "Satchmo"
+      ]
+    },
+    {
+      "id": "fa-opera-301",
+      "category": "Fine Arts",
+      "subcategory": "Opera",
+      "difficulty": 2,
+      "tags": [
+        "mozart",
+        "classical era",
+        "seducers"
+      ],
+      "text": "In this opera, the servant Leporello's Catalogue Aria tallies his master's conquests country by country, with 1,003 in Spain alone. The title character woos the peasant bride Zerlina, and the statue of the Commendatore he killed drags him down to hell. For 10 points, name this Mozart opera about the legendary seducer Don Juan.",
+      "answer": "Don Giovanni",
+      "accept": []
+    },
+    {
+      "id": "fa-opera-302",
+      "category": "Fine Arts",
+      "subcategory": "Opera",
+      "difficulty": 1,
+      "tags": [
+        "verdi",
+        "romantic era",
+        "tragedy"
+      ],
+      "text": "In this opera, Giorgio Germont asks his son's lover to give him up to protect the family's reputation. Its first act includes the drinking song Libiamo and the aria Sempre libera. Its heroine, Violetta, dies of tuberculosis in Alfredo's arms. For 10 points, name this Verdi opera based on Dumas's The Lady of the Camellias.",
+      "answer": "La traviata",
+      "accept": [
+        "Traviata"
+      ]
+    },
+    {
+      "id": "fa-opera-303",
+      "category": "Fine Arts",
+      "subcategory": "Opera",
+      "difficulty": 2,
+      "tags": [
+        "verdi",
+        "romantic era",
+        "tragedy"
+      ],
+      "text": "In this opera, the assassin Sparafucile is hired to kill the Duke of Mantua, who sings La donna è mobile. The title character's daughter Gilda gives her life in the Duke's place and is delivered to her father in a sack. For 10 points, name this Verdi opera about a hunchbacked court jester.",
+      "answer": "Rigoletto",
+      "accept": []
+    },
+    {
+      "id": "fa-opera-304",
+      "category": "Fine Arts",
+      "subcategory": "Opera",
+      "difficulty": 1,
+      "tags": [
+        "puccini",
+        "china",
+        "20th century"
+      ],
+      "text": "In this opera, three ministers named Ping, Pang and Pong try to talk Prince Calaf out of answering three riddles. The slave girl Liù kills herself rather than reveal his name. Its composer died before finishing it, and Calaf sings Nessun dorma. For 10 points, name this Puccini opera about an icy Chinese princess.",
+      "answer": "Turandot",
+      "accept": []
+    },
+    {
+      "id": "fa-opera-305",
+      "category": "Fine Arts",
+      "subcategory": "Opera",
+      "difficulty": 3,
+      "tags": [
+        "wagner",
+        "german",
+        "romantic era"
+      ],
+      "text": "This opera's prelude begins with a famously unresolved chord named after it. Brangäne gives the title characters a love potion instead of a death potion, and Kurwenal is the hero's loyal servant. It ends with the heroine's Liebestod. For 10 points, name this Richard Wagner opera about an Irish princess and a knight serving King Marke.",
+      "answer": "Tristan und Isolde",
+      "accept": [
+        "Tristan and Isolde"
+      ]
+    },
+    {
+      "id": "fa-opera-306",
+      "category": "Fine Arts",
+      "subcategory": "Opera",
+      "difficulty": 2,
+      "tags": [
+        "italian",
+        "verismo",
+        "clowns"
+      ],
+      "text": "In this opera, the clown Canio sings Vesti la giubba after learning that his wife Nedda loves Silvio. During a play within the play, he stabs them both, and the opera ends with the words, The comedy is over. For 10 points, name this Ruggero Leoncavallo opera about a troupe of traveling players.",
+      "answer": "Pagliacci",
+      "accept": [
+        "I Pagliacci",
+        "Clowns"
+      ]
+    }
+  ]
+}

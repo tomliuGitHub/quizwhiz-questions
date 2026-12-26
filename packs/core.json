@@ -1,271 +1,744 @@
 {
   "id": "core",
-  "version": 1,
+  "version": 2,
   "title": "Core starter pack",
   "questions": [
     {
-      "id": "sci-bio-001", "category": "Science", "subcategory": "Biology", "difficulty": 1,
-      "tags": ["cell biology", "energy", "evolution"],
+      "id": "sci-bio-001",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 1,
+      "tags": [
+        "cell biology",
+        "energy",
+        "evolution"
+      ],
       "text": "This organelle contains its own circular DNA, which humans inherit almost entirely from their mothers. Lynn Margulis championed the theory that it descended from bacteria engulfed by an ancient cell. Its inner membrane is folded into cristae, which hold the electron transport chain. For 10 points, name this organelle where most of a cell's ATP is made, often called the powerhouse of the cell.",
-      "answer": "Mitochondrion", "accept": ["mitochondria", "mitochondrian"]
+      "answer": "Mitochondrion",
+      "accept": [
+        "mitochondria",
+        "mitochondrian"
+      ]
     },
     {
-      "id": "sci-bio-002", "category": "Science", "subcategory": "Biology", "difficulty": 1,
-      "tags": ["plants", "energy", "biochemistry"],
+      "id": "sci-bio-002",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 1,
+      "tags": [
+        "plants",
+        "energy",
+        "biochemistry"
+      ],
       "text": "During this process, the enzyme RuBisCO fixes carbon dioxide in the Calvin cycle. Its light-dependent reactions take place on thylakoid membranes and split water, releasing oxygen. C4 and CAM plants use modified versions of it to cope with hot, dry climates. For 10 points, name this process by which plants use sunlight to make sugar.",
-      "answer": "Photosynthesis", "accept": []
+      "answer": "Photosynthesis",
+      "accept": []
     },
     {
-      "id": "sci-bio-003", "category": "Science", "subcategory": "Biology", "difficulty": 2,
-      "tags": ["genetics", "scientists", "women in science"],
+      "id": "sci-bio-003",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 2,
+      "tags": [
+        "genetics",
+        "scientists",
+        "women in science"
+      ],
       "text": "Late in her career, this scientist studied the structure of the tobacco mosaic virus. At King's College London, her student Raymond Gosling took the X-ray diffraction image known as Photo 51. Maurice Wilkins showed that image to James Watson without her knowledge. For 10 points, name this British chemist whose work revealed the double helix structure of DNA.",
-      "answer": "Rosalind Franklin", "accept": ["Franklin"]
+      "answer": "Rosalind Franklin",
+      "accept": [
+        "Franklin"
+      ]
     },
     {
-      "id": "sci-bio-004", "category": "Science", "subcategory": "Biology", "difficulty": 1,
-      "tags": ["evolution", "scientists", "victorian era"],
+      "id": "sci-bio-004",
+      "category": "Science",
+      "subcategory": "Biology",
+      "difficulty": 1,
+      "tags": [
+        "evolution",
+        "scientists",
+        "victorian era"
+      ],
       "text": "This scientist spent eight years studying barnacles, and his final book was about earthworms. As the naturalist aboard HMS Beagle, he collected finches and mockingbirds in the Galápagos Islands. A letter from Alfred Russel Wallace pushed him to publish his theory. For 10 points, name this author of On the Origin of Species, who proposed natural selection.",
-      "answer": "Charles Darwin", "accept": ["Darwin"]
+      "answer": "Charles Darwin",
+      "accept": [
+        "Darwin"
+      ]
     },
     {
-      "id": "sci-chem-001", "category": "Science", "subcategory": "Chemistry", "difficulty": 1,
-      "tags": ["elements", "astronomy"],
+      "id": "sci-chem-001",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 1,
+      "tags": [
+        "elements",
+        "astronomy"
+      ],
       "text": "This element was first detected in 1868 as a yellow line in the spectrum of the Sun. Below about 2.17 kelvin, its most common isotope becomes a superfluid that can creep up the walls of its container. It has the lowest boiling point of any element. For 10 points, name this lightest noble gas, used to fill party balloons.",
-      "answer": "Helium", "accept": ["He"]
+      "answer": "Helium",
+      "accept": [
+        "He"
+      ]
     },
     {
-      "id": "sci-chem-002", "category": "Science", "subcategory": "Chemistry", "difficulty": 2,
-      "tags": ["periodic table", "scientists", "russia"],
+      "id": "sci-chem-002",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 2,
+      "tags": [
+        "periodic table",
+        "scientists",
+        "russia"
+      ],
       "text": "This scientist left gaps for undiscovered elements he called eka-aluminium and eka-silicon, which turned out to be gallium and germanium. Element number 101 is named in his honor. For 10 points, name this Russian chemist who arranged the known elements by atomic weight into the first widely recognized periodic table.",
-      "answer": "Dmitri Mendeleev", "accept": ["Mendeleev", "Mendeleyev", "Dmitri Mendeleyev"]
+      "answer": "Dmitri Mendeleev",
+      "accept": [
+        "Mendeleev",
+        "Mendeleyev",
+        "Dmitri Mendeleyev"
+      ]
     },
     {
-      "id": "sci-chem-003", "category": "Science", "subcategory": "Chemistry", "difficulty": 1,
-      "tags": ["reactions", "biochemistry", "industry"],
+      "id": "sci-chem-003",
+      "category": "Science",
+      "subcategory": "Chemistry",
+      "difficulty": 1,
+      "tags": [
+        "reactions",
+        "biochemistry",
+        "industry"
+      ],
       "text": "Zeolites and platinum act as these substances in oil refining and in cars' exhaust systems. Enzymes are biological examples of them. They work by providing a reaction pathway with a lower activation energy. For 10 points, name these substances that speed up a chemical reaction without being used up.",
-      "answer": "Catalyst", "accept": ["catalysts", "catalysis"]
+      "answer": "Catalyst",
+      "accept": [
+        "catalysts",
+        "catalysis"
+      ]
     },
     {
-      "id": "sci-phys-001", "category": "Science", "subcategory": "Physics", "difficulty": 1,
-      "tags": ["scientists", "optics", "gravity", "england"],
+      "id": "sci-phys-001",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 1,
+      "tags": [
+        "scientists",
+        "optics",
+        "gravity",
+        "england"
+      ],
       "text": "This scientist passed sunlight through a prism to show that white light is a mixture of colors, and he built the first practical reflecting telescope. He feuded bitterly with Gottfried Leibniz over who invented calculus. For 10 points, name this English physicist whose Principia stated three laws of motion and a law of universal gravitation.",
-      "answer": "Isaac Newton", "accept": ["Newton"]
+      "answer": "Isaac Newton",
+      "accept": [
+        "Newton"
+      ]
     },
     {
-      "id": "sci-phys-002", "category": "Science", "subcategory": "Physics", "difficulty": 2,
-      "tags": ["thermodynamics", "scientists"],
+      "id": "sci-phys-002",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 2,
+      "tags": [
+        "thermodynamics",
+        "scientists"
+      ],
       "text": "Rudolf Clausius coined the name of this quantity. Ludwig Boltzmann's tombstone carries an equation relating it to the logarithm of the number of microstates of a system. The second law of thermodynamics says it never decreases in an isolated system. For 10 points, name this quantity often described as a measure of disorder.",
-      "answer": "Entropy", "accept": []
+      "answer": "Entropy",
+      "accept": []
     },
     {
-      "id": "sci-phys-003", "category": "Science", "subcategory": "Physics", "difficulty": 1,
-      "tags": ["astronomy", "relativity", "gravity"],
+      "id": "sci-phys-003",
+      "category": "Science",
+      "subcategory": "Physics",
+      "difficulty": 1,
+      "tags": [
+        "astronomy",
+        "relativity",
+        "gravity"
+      ],
       "text": "Stephen Hawking predicted that these objects slowly lose mass by giving off radiation. In 2019, the Event Horizon Telescope released the first image of one, at the center of the galaxy M87. For 10 points, name these regions of space whose gravity is so strong that not even light can escape them.",
-      "answer": "Black hole", "accept": ["black holes"]
+      "answer": "Black hole",
+      "accept": [
+        "black holes"
+      ]
     },
     {
-      "id": "hist-am-001", "category": "History", "subcategory": "American History", "difficulty": 1,
-      "tags": ["napoleon", "france", "westward expansion", "presidents"],
+      "id": "hist-am-001",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "napoleon",
+        "france",
+        "westward expansion",
+        "presidents"
+      ],
       "text": "Robert Livingston and James Monroe negotiated this deal after a slave revolt in Saint-Domingue ruined one leader's plans for an American empire. Thomas Jefferson worried it was unconstitutional, but he still sent Lewis and Clark to explore it. For 10 points, name this 1803 purchase of land from Napoleon's France that roughly doubled the size of the United States.",
-      "answer": "Louisiana Purchase", "accept": ["Louisiana Territory", "Louisiana"]
+      "answer": "Louisiana Purchase",
+      "accept": [
+        "Louisiana Territory",
+        "Louisiana"
+      ]
     },
     {
-      "id": "hist-am-002", "category": "History", "subcategory": "American History", "difficulty": 1,
-      "tags": ["civil war", "presidents", "speeches"],
+      "id": "hist-am-002",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "civil war",
+        "presidents",
+        "speeches"
+      ],
       "text": "This man lost an 1858 Senate race in Illinois after seven famous debates with Stephen Douglas. During a war, he suspended habeas corpus, and his second inaugural address called for “malice toward none.” For 10 points, name this president who issued the Emancipation Proclamation and was assassinated by John Wilkes Booth.",
-      "answer": "Abraham Lincoln", "accept": ["Lincoln"]
+      "answer": "Abraham Lincoln",
+      "accept": [
+        "Lincoln"
+      ]
     },
     {
-      "id": "hist-am-003", "category": "History", "subcategory": "American History", "difficulty": 2,
-      "tags": ["civil rights", "protest"],
+      "id": "hist-am-003",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 2,
+      "tags": [
+        "civil rights",
+        "protest"
+      ],
       "text": "This event began after the December 1, 1955 arrest of the secretary of the local NAACP chapter. It ended after 381 days, once the Supreme Court upheld the ruling in Browder v. Gayle. It made a 26-year-old Martin Luther King Jr. a national figure. For 10 points, name this protest in an Alabama city sparked by Rosa Parks.",
-      "answer": "Montgomery Bus Boycott", "accept": ["Montgomery boycott", "bus boycott"]
+      "answer": "Montgomery Bus Boycott",
+      "accept": [
+        "Montgomery boycott",
+        "bus boycott"
+      ]
     },
     {
-      "id": "hist-am-004", "category": "History", "subcategory": "American History", "difficulty": 1,
-      "tags": ["great depression", "presidents", "economics"],
+      "id": "hist-am-004",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "great depression",
+        "presidents",
+        "economics"
+      ],
       "text": "The Supreme Court struck down one part of this program, the National Industrial Recovery Act, in a case about poultry. Its many “alphabet agencies” included the CCC and the TVA, and it created Social Security in 1935. For 10 points, name this set of programs launched by Franklin Roosevelt to fight the Great Depression.",
-      "answer": "New Deal", "accept": ["First New Deal", "Second New Deal"]
+      "answer": "New Deal",
+      "accept": [
+        "First New Deal",
+        "Second New Deal"
+      ]
     },
     {
-      "id": "hist-eu-001", "category": "History", "subcategory": "European History", "difficulty": 1,
-      "tags": ["napoleon", "france", "wars", "emperors"],
+      "id": "hist-eu-001",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 1,
+      "tags": [
+        "napoleon",
+        "france",
+        "wars",
+        "emperors"
+      ],
       "text": "This leader's Continental System tried to cut Britain off from European trade. He won the Battle of Austerlitz, also called the Battle of the Three Emperors. He escaped exile on Elba for a period called the Hundred Days, and he died on Saint Helena. For 10 points, name this French emperor defeated at Waterloo.",
-      "answer": "Napoleon Bonaparte", "accept": ["Napoleon", "Napoleon I", "Bonaparte"]
+      "answer": "Napoleon Bonaparte",
+      "accept": [
+        "Napoleon",
+        "Napoleon I",
+        "Bonaparte"
+      ]
     },
     {
-      "id": "hist-eu-002", "category": "History", "subcategory": "European History", "difficulty": 2,
-      "tags": ["england", "law", "medieval"],
+      "id": "hist-eu-002",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 2,
+      "tags": [
+        "england",
+        "law",
+        "medieval"
+      ],
       "text": "Pope Innocent III annulled this document within months of its signing. Its 39th clause said no free man could be imprisoned except by the lawful judgment of his peers or the law of the land. For 10 points, name this charter that rebellious barons forced King John of England to accept at Runnymede in 1215.",
-      "answer": "Magna Carta", "accept": ["Great Charter", "Magna Charta"]
+      "answer": "Magna Carta",
+      "accept": [
+        "Great Charter",
+        "Magna Charta"
+      ]
     },
     {
-      "id": "hist-eu-003", "category": "History", "subcategory": "European History", "difficulty": 1,
-      "tags": ["reformation", "germany", "christianity"],
+      "id": "hist-eu-003",
+      "category": "History",
+      "subcategory": "European History",
+      "difficulty": 1,
+      "tags": [
+        "reformation",
+        "germany",
+        "christianity"
+      ],
       "text": "At the Diet of Worms, this man supposedly said, “Here I stand, I can do no other.” While hiding at Wartburg Castle, he translated the New Testament into German. For 10 points, name this monk whose Ninety-five Theses of 1517 launched the Protestant Reformation.",
-      "answer": "Martin Luther", "accept": ["Luther"]
+      "answer": "Martin Luther",
+      "accept": [
+        "Luther"
+      ]
     },
     {
-      "id": "hist-world-001", "category": "History", "subcategory": "World History", "difficulty": 2,
-      "tags": ["japan", "emperors", "modernization"],
+      "id": "hist-world-001",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 2,
+      "tags": [
+        "japan",
+        "emperors",
+        "modernization"
+      ],
       "text": "This period began after the Boshin War toppled the Tokugawa shogunate. Its reforms took away the privileges of the samurai, provoking the Satsuma Rebellion led by Saigō Takamori. For 10 points, name this era of rapid modernization in Japan, which began in 1868 and is named for the emperor returned to power.",
-      "answer": "Meiji Restoration", "accept": ["Meiji era", "Meiji period", "Meiji"]
+      "answer": "Meiji Restoration",
+      "accept": [
+        "Meiji era",
+        "Meiji period",
+        "Meiji"
+      ]
     },
     {
-      "id": "hist-world-002", "category": "History", "subcategory": "World History", "difficulty": 2,
-      "tags": ["india", "emperors", "architecture"],
+      "id": "hist-world-002",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 2,
+      "tags": [
+        "india",
+        "emperors",
+        "architecture"
+      ],
       "text": "This ruler commissioned the jeweled Peacock Throne. In his last years he was held prisoner in Agra Fort by his son Aurangzeb. For 10 points, name this Mughal emperor who built the Taj Mahal as a tomb for his wife Mumtaz Mahal.",
-      "answer": "Shah Jahan", "accept": ["Shahjahan"]
+      "answer": "Shah Jahan",
+      "accept": [
+        "Shahjahan"
+      ]
     },
     {
-      "id": "hist-world-003", "category": "History", "subcategory": "World History", "difficulty": 1,
-      "tags": ["mongolia", "emperors", "china", "conquest"],
+      "id": "hist-world-003",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 1,
+      "tags": [
+        "mongolia",
+        "emperors",
+        "china",
+        "conquest"
+      ],
       "text": "This ruler was born with the name Temüjin. He promoted soldiers by merit and is credited with a law code called the Yassa. After his death his empire was split among his sons, and his grandson Kublai went on to found the Yuan dynasty in China. For 10 points, name this founder of the Mongol Empire.",
-      "answer": "Genghis Khan", "accept": ["Chinggis Khan", "Temujin"]
+      "answer": "Genghis Khan",
+      "accept": [
+        "Chinggis Khan",
+        "Temujin"
+      ]
     },
     {
-      "id": "lit-am-001", "category": "Literature", "subcategory": "American Literature", "difficulty": 1,
-      "tags": ["novels", "the sea", "19th century"],
-      "text": "One chapter of this novel is titled “The Whiteness of the Whale.” Its narrator befriends the harpooner Queequeg before they sail on the Pequod. That narrator opens the book by saying, “Call me Ishmael.” For 10 points, name this Herman Melville novel about Captain Ahab's hunt for a white whale.",
-      "answer": "Moby-Dick", "accept": ["Moby Dick", "The Whale"]
+      "id": "lit-am-001",
+      "category": "Literature",
+      "subcategory": "American Literature",
+      "difficulty": 1,
+      "tags": [
+        "novels",
+        "the sea",
+        "19th century"
+      ],
+      "text": "One chapter of this novel is a meditation on why the color white can be so terrifying. Its narrator befriends the harpooner Queequeg before they sail on the Pequod. That narrator opens the book by saying, “Call me Ishmael.” For 10 points, name this Herman Melville novel about Captain Ahab's hunt for a white whale.",
+      "answer": "Moby-Dick",
+      "accept": [
+        "Moby Dick",
+        "The Whale"
+      ]
     },
     {
-      "id": "lit-am-002", "category": "Literature", "subcategory": "American Literature", "difficulty": 1,
-      "tags": ["novels", "jazz age", "20th century"],
+      "id": "lit-am-002",
+      "category": "Literature",
+      "subcategory": "American Literature",
+      "difficulty": 1,
+      "tags": [
+        "novels",
+        "jazz age",
+        "20th century"
+      ],
       "text": "In this novel, a billboard showing the eyes of Doctor T. J. Eckleburg looks over the valley of ashes. Its narrator, Nick Carraway, watches his neighbor gaze at a green light at the end of Daisy Buchanan's dock. For 10 points, name this F. Scott Fitzgerald novel about a mysterious millionaire on Long Island.",
-      "answer": "The Great Gatsby", "accept": ["Great Gatsby"]
+      "answer": "The Great Gatsby",
+      "accept": [
+        "Great Gatsby"
+      ]
     },
     {
-      "id": "lit-am-003", "category": "Literature", "subcategory": "American Literature", "difficulty": 2,
-      "tags": ["novels", "slavery", "nobel laureates", "20th century"],
+      "id": "lit-am-003",
+      "category": "Literature",
+      "subcategory": "American Literature",
+      "difficulty": 2,
+      "tags": [
+        "novels",
+        "slavery",
+        "nobel laureates",
+        "20th century"
+      ],
       "text": "In this novel, Paul D arrives at a haunted house at 124 Bluestone Road. Years earlier, Sethe had killed her infant daughter rather than let her be taken back into slavery. For 10 points, name this Toni Morrison novel whose title character seems to be that daughter returned in human form.",
-      "answer": "Beloved", "accept": []
+      "answer": "Beloved",
+      "accept": []
     },
     {
-      "id": "lit-br-001", "category": "Literature", "subcategory": "British Literature", "difficulty": 1,
-      "tags": ["novels", "women writers", "19th century", "england"],
+      "id": "lit-br-001",
+      "category": "Literature",
+      "subcategory": "British Literature",
+      "difficulty": 1,
+      "tags": [
+        "novels",
+        "women writers",
+        "19th century",
+        "england"
+      ],
       "text": "In this novel, the heroine turns down a proposal from the clergyman Mr. Collins, and her sister Lydia runs off with Mr. Wickham. It opens, “It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.” For 10 points, name this Jane Austen novel about Elizabeth Bennet and Mr. Darcy.",
-      "answer": "Pride and Prejudice", "accept": []
+      "answer": "Pride and Prejudice",
+      "accept": []
     },
     {
-      "id": "lit-br-002", "category": "Literature", "subcategory": "British Literature", "difficulty": 1,
-      "tags": ["shakespeare", "plays", "tragedy"],
+      "id": "lit-br-002",
+      "category": "Literature",
+      "subcategory": "British Literature",
+      "difficulty": 1,
+      "tags": [
+        "shakespeare",
+        "plays",
+        "tragedy"
+      ],
       "text": "In this play, Laertes leaps into his sister Ophelia's grave. The title character stabs Polonius through a curtain and stages a play called The Mousetrap to test his uncle Claudius. For 10 points, name this Shakespeare tragedy about a Danish prince who asks, “To be, or not to be.”",
-      "answer": "Hamlet", "accept": ["The Tragedy of Hamlet, Prince of Denmark"]
+      "answer": "Hamlet",
+      "accept": [
+        "The Tragedy of Hamlet, Prince of Denmark"
+      ]
     },
     {
-      "id": "lit-br-003", "category": "Literature", "subcategory": "British Literature", "difficulty": 1,
-      "tags": ["novels", "gothic", "women writers", "science fiction", "19th century"],
+      "id": "lit-br-003",
+      "category": "Literature",
+      "subcategory": "British Literature",
+      "difficulty": 1,
+      "tags": [
+        "novels",
+        "gothic",
+        "women writers",
+        "science fiction",
+        "19th century"
+      ],
       "text": "This novel is framed by letters from the Arctic explorer Robert Walton. Its central creature learns to read using Paradise Lost. Its author began it during a ghost-story contest with Lord Byron at the Villa Diodati. For 10 points, name this Mary Shelley novel about a scientist who brings a creature to life.",
-      "answer": "Frankenstein", "accept": ["Frankenstein; or, The Modern Prometheus", "The Modern Prometheus"]
+      "answer": "Frankenstein",
+      "accept": [
+        "Frankenstein; or, The Modern Prometheus",
+        "The Modern Prometheus"
+      ]
     },
     {
-      "id": "lit-world-001", "category": "Literature", "subcategory": "World Literature", "difficulty": 1,
-      "tags": ["novels", "spain", "17th century"],
+      "id": "lit-world-001",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 1,
+      "tags": [
+        "novels",
+        "spain",
+        "17th century"
+      ],
       "text": "The title character of this novel devotes himself to a peasant woman he renames Dulcinea. He rides the horse Rocinante, and his practical squire is Sancho Panza. For 10 points, name this Miguel de Cervantes novel about a Spanish gentleman who reads too many chivalric romances and attacks windmills he thinks are giants.",
-      "answer": "Don Quixote", "accept": ["Don Quijote", "The Ingenious Gentleman Don Quixote of La Mancha"]
+      "answer": "Don Quixote",
+      "accept": [
+        "Don Quijote",
+        "The Ingenious Gentleman Don Quixote of La Mancha"
+      ]
     },
     {
-      "id": "lit-world-002", "category": "Literature", "subcategory": "World Literature", "difficulty": 1,
-      "tags": ["novels", "russia", "napoleon", "19th century"],
+      "id": "lit-world-002",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 1,
+      "tags": [
+        "novels",
+        "russia",
+        "napoleon",
+        "19th century"
+      ],
       "text": "One of this author's novels follows Pierre Bezukhov and Natasha Rostova during Napoleon's invasion of Russia. Another opens, “Happy families are all alike; every unhappy family is unhappy in its own way.” For 10 points, name this Russian author of War and Peace and Anna Karenina.",
-      "answer": "Leo Tolstoy", "accept": ["Tolstoy", "Lev Tolstoy"]
+      "answer": "Leo Tolstoy",
+      "accept": [
+        "Tolstoy",
+        "Lev Tolstoy"
+      ]
     },
     {
-      "id": "lit-world-003", "category": "Literature", "subcategory": "World Literature", "difficulty": 2,
-      "tags": ["novels", "latin america", "magical realism", "nobel laureates"],
+      "id": "lit-world-003",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 2,
+      "tags": [
+        "novels",
+        "latin america",
+        "magical realism",
+        "nobel laureates"
+      ],
       "text": "In this novel, Colonel Aureliano Buendía faces a firing squad and remembers the afternoon his father took him to discover ice. It traces seven generations of the Buendía family in the fictional town of Macondo. For 10 points, name this magical realist novel by Gabriel García Márquez.",
-      "answer": "One Hundred Years of Solitude", "accept": ["100 Years of Solitude", "Cien años de soledad"]
+      "answer": "One Hundred Years of Solitude",
+      "accept": [
+        "100 Years of Solitude",
+        "Cien años de soledad"
+      ]
     },
     {
-      "id": "art-paint-001", "category": "Fine Arts", "subcategory": "Painting", "difficulty": 1,
-      "tags": ["paintings", "post-impressionism", "france"],
+      "id": "art-paint-001",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 1,
+      "tags": [
+        "paintings",
+        "post-impressionism",
+        "france"
+      ],
       "text": "This painting was made in 1889 at an asylum in Saint-Rémy-de-Provence. A dark, flame-like cypress tree rises in its foreground beside a small village with a church steeple. For 10 points, name this Vincent van Gogh painting of a swirling night sky, now at the Museum of Modern Art in New York.",
-      "answer": "The Starry Night", "accept": ["Starry Night"]
+      "answer": "The Starry Night",
+      "accept": [
+        "Starry Night"
+      ]
     },
     {
-      "id": "art-paint-002", "category": "Fine Arts", "subcategory": "Painting", "difficulty": 1,
-      "tags": ["paintings", "renaissance", "italy", "france"],
+      "id": "art-paint-002",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 1,
+      "tags": [
+        "paintings",
+        "renaissance",
+        "italy",
+        "france"
+      ],
       "text": "This painting was stolen from the Louvre in 1911 by Vincenzo Peruggia and was missing for two years. Its artist used the soft blending technique called sfumato. For 10 points, name this Leonardo da Vinci portrait of a woman with a famously mysterious smile.",
-      "answer": "Mona Lisa", "accept": ["La Gioconda", "La Joconde"]
+      "answer": "Mona Lisa",
+      "accept": [
+        "La Gioconda",
+        "La Joconde"
+      ]
     },
     {
-      "id": "art-paint-003", "category": "Fine Arts", "subcategory": "Painting", "difficulty": 1,
-      "tags": ["painters", "mexico", "latin america", "women artists"],
+      "id": "art-paint-003",
+      "category": "Fine Arts",
+      "subcategory": "Painting",
+      "difficulty": 1,
+      "tags": [
+        "painters",
+        "mexico",
+        "latin america",
+        "women artists"
+      ],
       "text": "This artist painted The Two Fridas, which shows two versions of herself joined by a shared artery. A bus accident at age 18 left her in lifelong pain. She was married twice to the muralist Diego Rivera. For 10 points, name this Mexican painter known for her vivid self-portraits.",
-      "answer": "Frida Kahlo", "accept": ["Kahlo", "Frida"]
+      "answer": "Frida Kahlo",
+      "accept": [
+        "Kahlo",
+        "Frida"
+      ]
     },
     {
-      "id": "art-music-001", "category": "Fine Arts", "subcategory": "Music", "difficulty": 1,
-      "tags": ["composers", "symphonies", "germany", "napoleon"],
+      "id": "art-music-001",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 1,
+      "tags": [
+        "composers",
+        "symphonies",
+        "germany",
+        "napoleon"
+      ],
       "text": "This composer wrote the Heiligenstadt Testament about his worsening deafness. He originally dedicated his Third Symphony, the Eroica, to Napoleon. His Ninth Symphony ends with a choral setting of Schiller's “Ode to Joy.” For 10 points, name this German composer of the Moonlight Sonata.",
-      "answer": "Ludwig van Beethoven", "accept": ["Beethoven"]
+      "answer": "Ludwig van Beethoven",
+      "accept": [
+        "Beethoven"
+      ]
     },
     {
-      "id": "art-music-002", "category": "Fine Arts", "subcategory": "Music", "difficulty": 1,
-      "tags": ["composers", "opera", "austria"],
+      "id": "art-music-002",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 1,
+      "tags": [
+        "composers",
+        "opera",
+        "austria"
+      ],
       "text": "This composer's Requiem was left unfinished at his death and completed by Franz Xaver Süssmayr. His operas include Don Giovanni and The Magic Flute. For 10 points, name this child prodigy from Salzburg who composed Eine kleine Nachtmusik.",
-      "answer": "Wolfgang Amadeus Mozart", "accept": ["Mozart"]
+      "answer": "Wolfgang Amadeus Mozart",
+      "accept": [
+        "Mozart"
+      ]
     },
     {
-      "id": "art-music-003", "category": "Fine Arts", "subcategory": "Music", "difficulty": 2,
-      "tags": ["ballet", "russia", "20th century", "composers"],
+      "id": "art-music-003",
+      "category": "Fine Arts",
+      "subcategory": "Music",
+      "difficulty": 2,
+      "tags": [
+        "ballet",
+        "russia",
+        "20th century",
+        "composers"
+      ],
       "text": "The 1913 Paris premiere of this work, danced by the Ballets Russes with choreography by Vaslav Nijinsky, nearly caused a riot. It depicts a pagan ritual in which a young girl dances herself to death. For 10 points, name this ballet by Igor Stravinsky.",
-      "answer": "The Rite of Spring", "accept": ["Rite of Spring", "Le Sacre du printemps"]
+      "answer": "The Rite of Spring",
+      "accept": [
+        "Rite of Spring",
+        "Le Sacre du printemps"
+      ]
     },
     {
-      "id": "myth-001", "category": "Religion & Myth", "subcategory": "Mythology", "difficulty": 1,
-      "tags": ["greek myth", "epics", "trojan war"],
+      "id": "myth-001",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "greek myth",
+        "epics",
+        "trojan war"
+      ],
       "text": "This hero escapes the Cyclops Polyphemus after telling him his name is “Nobody.” When he returns home after twenty years, only his old dog Argos recognizes him. For 10 points, name this clever king of Ithaca and hero of Homer's Odyssey.",
-      "answer": "Odysseus", "accept": ["Ulysses"]
+      "answer": "Odysseus",
+      "accept": [
+        "Ulysses"
+      ]
     },
     {
-      "id": "myth-002", "category": "Religion & Myth", "subcategory": "Mythology", "difficulty": 1,
-      "tags": ["norse myth", "gods"],
+      "id": "myth-002",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "norse myth",
+        "gods"
+      ],
       "text": "This god once disguised himself as the goddess Freyja to win back his stolen weapon from the giant Thrym. While fishing, he hooked the World Serpent, Jörmungandr. For 10 points, name this Norse god of thunder who wields the hammer Mjölnir.",
-      "answer": "Thor", "accept": ["Donar", "Thunor"]
+      "answer": "Thor",
+      "accept": [
+        "Donar",
+        "Thunor"
+      ]
     },
     {
-      "id": "myth-003", "category": "Religion & Myth", "subcategory": "Mythology", "difficulty": 1,
-      "tags": ["egyptian myth", "gods", "egypt", "afterlife"],
+      "id": "myth-003",
+      "category": "Religion & Myth",
+      "subcategory": "Mythology",
+      "difficulty": 1,
+      "tags": [
+        "egyptian myth",
+        "gods",
+        "egypt",
+        "afterlife"
+      ],
       "text": "This god was murdered by his brother Set, who scattered the pieces of his body across Egypt. His wife Isis gathered the pieces and brought him back to life long enough to conceive their son Horus. For 10 points, name this Egyptian god who rules the underworld.",
-      "answer": "Osiris", "accept": ["Usir"]
+      "answer": "Osiris",
+      "accept": [
+        "Usir"
+      ]
     },
     {
-      "id": "geo-001", "category": "Geography", "subcategory": "Physical Geography", "difficulty": 2,
-      "tags": ["lakes", "russia", "asia"],
+      "id": "geo-001",
+      "category": "Geography",
+      "subcategory": "Physical Geography",
+      "difficulty": 2,
+      "tags": [
+        "lakes",
+        "russia",
+        "asia"
+      ],
       "text": "The nerpa, one of the few freshwater seals in the world, lives only in this lake. It holds about a fifth of the world's unfrozen fresh surface water. For 10 points, name this lake in Siberia, the deepest and oldest lake on Earth.",
-      "answer": "Lake Baikal", "accept": ["Baikal"]
+      "answer": "Lake Baikal",
+      "accept": [
+        "Baikal"
+      ]
     },
     {
-      "id": "geo-002", "category": "Geography", "subcategory": "Physical Geography", "difficulty": 1,
-      "tags": ["rivers", "europe", "austria", "germany"],
+      "id": "geo-002",
+      "category": "Geography",
+      "subcategory": "Physical Geography",
+      "difficulty": 1,
+      "tags": [
+        "rivers",
+        "europe",
+        "austria",
+        "germany"
+      ],
       "text": "This river begins in Germany's Black Forest and flows through four national capitals, including Bratislava and Belgrade, before ending in a delta on the Black Sea. For 10 points, name this river that flows through Vienna and Budapest, celebrated in a famous Johann Strauss waltz.",
-      "answer": "Danube", "accept": ["Danube River", "Donau"]
+      "answer": "Danube",
+      "accept": [
+        "Danube River",
+        "Donau"
+      ]
     },
     {
-      "id": "geo-003", "category": "Geography", "subcategory": "Physical Geography", "difficulty": 2,
-      "tags": ["deserts", "latin america", "astronomy"],
+      "id": "geo-003",
+      "category": "Geography",
+      "subcategory": "Physical Geography",
+      "difficulty": 2,
+      "tags": [
+        "deserts",
+        "latin america",
+        "astronomy"
+      ],
       "text": "The ALMA radio telescope array sits high in this desert because the air above it is so dry. Bolivia lost its access to the sea in the War of the Pacific, fought partly over this desert's nitrate deposits. For 10 points, name this desert in northern Chile, the driest nonpolar desert on Earth.",
-      "answer": "Atacama Desert", "accept": ["Atacama"]
+      "answer": "Atacama Desert",
+      "accept": [
+        "Atacama"
+      ]
     },
     {
-      "id": "rel-001", "category": "Religion & Myth", "subcategory": "Religion", "difficulty": 1,
-      "tags": ["buddhism", "india", "religious founders"],
+      "id": "rel-001",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 1,
+      "tags": [
+        "buddhism",
+        "india",
+        "religious founders"
+      ],
       "text": "This man was born a prince in Lumbini. After seeing an old man, a sick man and a corpse, he left his palace to seek an end to suffering. He reached enlightenment while meditating under the Bodhi tree, then taught the Four Noble Truths. For 10 points, name this founder of Buddhism.",
-      "answer": "Siddhartha Gautama", "accept": ["the Buddha", "Buddha", "Gautama Buddha", "Siddhartha", "Gautama"]
+      "answer": "Siddhartha Gautama",
+      "accept": [
+        "the Buddha",
+        "Buddha",
+        "Gautama Buddha",
+        "Siddhartha",
+        "Gautama"
+      ]
     },
     {
-      "id": "rel-002", "category": "Religion & Myth", "subcategory": "Religion", "difficulty": 1,
-      "tags": ["islam", "holidays", "fasting"],
+      "id": "rel-002",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 1,
+      "tags": [
+        "islam",
+        "holidays",
+        "fasting"
+      ],
       "text": "Laylat al-Qadr, the Night of Power, falls during the last ten days of this period. It ends with the festival of Eid al-Fitr. For 10 points, name this ninth month of the Islamic calendar, when Muslims fast from dawn to sunset.",
-      "answer": "Ramadan", "accept": ["Ramazan"]
+      "answer": "Ramadan",
+      "accept": [
+        "Ramazan"
+      ]
     },
     {
-      "id": "rel-003", "category": "Religion & Myth", "subcategory": "Religion", "difficulty": 1,
-      "tags": ["judaism", "christianity", "egypt", "prophets"],
+      "id": "rel-003",
+      "category": "Religion & Myth",
+      "subcategory": "Religion",
+      "difficulty": 1,
+      "tags": [
+        "judaism",
+        "christianity",
+        "egypt",
+        "prophets"
+      ],
       "text": "As a baby, this man was hidden in a basket among the reeds of the Nile and found by Pharaoh's daughter. God spoke to him from a burning bush. For 10 points, name this prophet who led the Israelites out of Egypt and received the Ten Commandments on Mount Sinai.",
-      "answer": "Moses", "accept": ["Moshe", "Musa"]
+      "answer": "Moses",
+      "accept": [
+        "Moshe",
+        "Musa"
+      ]
     }
   ]
 }

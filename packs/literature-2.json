@@ -1,0 +1,1117 @@
+{
+  "id": "literature-2",
+  "version": 1,
+  "title": "Literature: Tournament Topics",
+  "questions": [
+    {
+      "id": "lit-poet-301",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 2,
+      "tags": [
+        "american",
+        "confessional poetry",
+        "20th century"
+      ],
+      "text": "This poet compared her father to a Fascist and a vampire in the poem Daddy, and boasted of rising from the dead in Lady Lazarus. Her collections include The Colossus and Ariel, which appeared after her death. Her only novel, The Bell Jar, follows Esther Greenwood. For 10 points, name this American poet who was married to Ted Hughes.",
+      "answer": "Sylvia Plath",
+      "accept": [
+        "Plath"
+      ]
+    },
+    {
+      "id": "lit-poet-302",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 2,
+      "tags": [
+        "american",
+        "imagism",
+        "20th century"
+      ],
+      "text": "This poet named a long poem after Paterson, New Jersey, near the town where he worked as a doctor. His 1923 book Spring and All mixed prose with poems. In one poem he apologizes for eating plums that were so sweet and so cold. For 10 points, name this poet who wrote that so much depends upon a red wheelbarrow.",
+      "answer": "William Carlos Williams",
+      "accept": [
+        "W. C. Williams",
+        "Williams"
+      ]
+    },
+    {
+      "id": "lit-poet-303",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 2,
+      "tags": [
+        "american",
+        "beat generation",
+        "20th century"
+      ],
+      "text": "This poem is dedicated to Carl Solomon and repeats the line I'm with you in Rockland. Its second part attacks a monster called Moloch. Its author first read it at the Six Gallery in San Francisco in 1955, and its publisher, Lawrence Ferlinghetti, was later tried for obscenity. For 10 points, name this Allen Ginsberg poem that begins, I saw the best minds of my generation destroyed by madness.",
+      "answer": "Howl",
+      "accept": []
+    },
+    {
+      "id": "lit-poet-304",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 1,
+      "tags": [
+        "american",
+        "19th century",
+        "narrative poetry"
+      ],
+      "text": "This poet described the exile of the Acadians in Evangeline and wrote about the hero Hiawatha and his wife Minnehaha. Another of his poems tells of a lantern signal from the Old North Church: one if by land, and two if by sea. For 10 points, name this New England poet of Paul Revere's Ride.",
+      "answer": "Henry Wadsworth Longfellow",
+      "accept": [
+        "Longfellow"
+      ]
+    },
+    {
+      "id": "lit-poet-305",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 2,
+      "tags": [
+        "american",
+        "modernism",
+        "20th century"
+      ],
+      "text": "This poet's first book was Harmonium, and he worked for decades as an insurance executive in Hartford, Connecticut. In one of his poems, a jar placed on a hill in Tennessee takes dominion over the wilderness. His poem Sunday Morning explores a woman's doubts about religion. For 10 points, name this poet of Thirteen Ways of Looking at a Blackbird.",
+      "answer": "Wallace Stevens",
+      "accept": [
+        "Stevens"
+      ]
+    },
+    {
+      "id": "lit-poet-306",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 2,
+      "tags": [
+        "american",
+        "colonial era",
+        "puritans"
+      ],
+      "text": "John Berryman wrote a long homage to this poet. In one poem she compares her book to an ill-formed child sent out into the world. She wrote To My Dear and Loving Husband and a poem about the burning of her house in 1666. For 10 points, name this Puritan writer, the first published poet of England's North American colonies, whose book The Tenth Muse appeared in 1650.",
+      "answer": "Anne Bradstreet",
+      "accept": [
+        "Bradstreet"
+      ]
+    },
+    {
+      "id": "lit-poet-307",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 1,
+      "tags": [
+        "irish",
+        "modernism",
+        "nobel prize"
+      ],
+      "text": "This poet asked what rough beast slouches towards Bethlehem to be born in The Second Coming. He wrote of a terrible beauty in Easter, 1916, and longed to go to The Lake Isle of Innisfree. For 10 points, name this Irish poet and Nobel laureate who wrote Sailing to Byzantium.",
+      "answer": "William Butler Yeats",
+      "accept": [
+        "Yeats",
+        "W. B. Yeats"
+      ]
+    },
+    {
+      "id": "lit-poet-308",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 1,
+      "tags": [
+        "british",
+        "romanticism",
+        "18th century"
+      ],
+      "text": "This poet's Songs of Innocence and of Experience include two poems called The Chimney Sweeper, and pair The Lamb with a poem asking what immortal hand or eye could frame a fearful creature. He also wrote The Marriage of Heaven and Hell and illustrated his own books. For 10 points, name this English poet of The Tyger.",
+      "answer": "William Blake",
+      "accept": [
+        "Blake"
+      ]
+    },
+    {
+      "id": "lit-poet-309",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 2,
+      "tags": [
+        "british",
+        "metaphysical poetry",
+        "17th century"
+      ],
+      "text": "In one of this poet's Holy Sonnets, he tells Death, be not proud, and in another he asks God to batter his heart. In The Flea, a speaker uses an insect bite to argue for seduction. He also wrote that no man is an island. For 10 points, name this English metaphysical poet who became dean of Saint Paul's Cathedral.",
+      "answer": "John Donne",
+      "accept": [
+        "Donne"
+      ]
+    },
+    {
+      "id": "lit-poet-310",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 1,
+      "tags": [
+        "british",
+        "victorian",
+        "19th century"
+      ],
+      "text": "This poet wrote In Memoriam after the death of his friend Arthur Hallam; it says it is better to have loved and lost than never to have loved at all. His poem Crossing the Bar faces death calmly. For 10 points, name this Victorian poet laureate who wrote Ulysses and The Charge of the Light Brigade.",
+      "answer": "Alfred, Lord Tennyson",
+      "accept": [
+        "Tennyson",
+        "Alfred Tennyson",
+        "Lord Tennyson"
+      ]
+    },
+    {
+      "id": "lit-poet-311",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 2,
+      "tags": [
+        "british",
+        "victorian",
+        "dramatic monologue"
+      ],
+      "text": "In this poet's best-known dramatic monologue, a duke shows a visitor a portrait painted by Fra Pandolf and hints that he had his wife killed. Another of his speakers strangles his lover with her own hair. He wrote Childe Roland to the Dark Tower Came and married the poet Elizabeth Barrett. For 10 points, name this Victorian author of My Last Duchess.",
+      "answer": "Robert Browning",
+      "accept": [
+        "Browning"
+      ]
+    },
+    {
+      "id": "lit-poet-312",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 1,
+      "tags": [
+        "british",
+        "romanticism",
+        "19th century"
+      ],
+      "text": "This poet said a person from Porlock interrupted him as he wrote down a dream about Xanadu and Kubla Khan. He published Lyrical Ballads with William Wordsworth. In his most famous poem, a sailor is cursed for shooting an albatross. For 10 points, name this English Romantic poet of The Rime of the Ancient Mariner.",
+      "answer": "Samuel Taylor Coleridge",
+      "accept": [
+        "Coleridge"
+      ]
+    },
+    {
+      "id": "lit-poet-313",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 1,
+      "tags": [
+        "british",
+        "romanticism",
+        "sonnets"
+      ],
+      "text": "This poem came out of a friendly contest with Horace Smith, who wrote a sonnet on the same subject. It describes two vast and trunkless legs of stone standing in the desert. Its pedestal reads, Look on my works, ye Mighty, and despair! For 10 points, name this Percy Bysshe Shelley sonnet about the ruined statue of a pharaoh.",
+      "answer": "Ozymandias",
+      "accept": []
+    },
+    {
+      "id": "lit-poet-314",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 2,
+      "tags": [
+        "italian",
+        "renaissance",
+        "sonnets"
+      ],
+      "text": "This poet described climbing Mont Ventoux while reading Saint Augustine, and wrote a Latin epic called Africa about Scipio. He said he first saw his beloved Laura in a church on Good Friday in 1327. For 10 points, name this Italian poet of the Canzoniere, whose name is given to a sonnet form with an octave and a sestet.",
+      "answer": "Petrarch",
+      "accept": [
+        "Francesco Petrarca",
+        "Petrarca"
+      ]
+    },
+    {
+      "id": "lit-poet-315",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 3,
+      "tags": [
+        "german",
+        "modernism",
+        "20th century"
+      ],
+      "text": "This poet ended his sonnet Archaic Torso of Apollo with the line, You must change your life. Another of his poems describes a caged panther whose gaze has grown so tired from the passing bars that it holds nothing anymore. His Duino Elegies begin by asking who among the angelic orders would hear him if he cried out. For 10 points, name this German-language poet of Letters to a Young Poet.",
+      "answer": "Rainer Maria Rilke",
+      "accept": [
+        "Rilke"
+      ]
+    },
+    {
+      "id": "lit-poet-316",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 2,
+      "tags": [
+        "french",
+        "symbolism",
+        "19th century"
+      ],
+      "text": "This poet compared a poet to an albatross, clumsy on a ship's deck but a prince of the clouds. His only collection of verse opens with a poem To the Reader about boredom, and has sections called Spleen and Ideal and Parisian Scenes. He was fined for obscenity after it appeared in 1857. For 10 points, name this French poet of The Flowers of Evil.",
+      "answer": "Charles Baudelaire",
+      "accept": [
+        "Baudelaire"
+      ]
+    },
+    {
+      "id": "lit-poet-317",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 1,
+      "tags": [
+        "chile",
+        "latin america",
+        "nobel prize"
+      ],
+      "text": "This poet wrote an epic of Latin American history, Canto General, which includes The Heights of Macchu Picchu. He wrote Elemental Odes to everyday things such as onions and socks. His early book Twenty Love Poems and a Song of Despair includes the line, Tonight I can write the saddest lines. For 10 points, name this Chilean poet who won the 1971 Nobel Prize.",
+      "answer": "Pablo Neruda",
+      "accept": [
+        "Neruda"
+      ]
+    },
+    {
+      "id": "lit-poet-318",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 2,
+      "tags": [
+        "china",
+        "tang dynasty",
+        "classical poetry"
+      ],
+      "text": "Ezra Pound loosely translated this poet's The River-Merchant's Wife: A Letter in the book Cathay. In his Quiet Night Thought, moonlight before the bed looks like frost on the ground, and in another poem he drinks alone with the moon and his own shadow. For 10 points, name this Tang dynasty poet, a friend of Du Fu.",
+      "answer": "Li Bai",
+      "accept": [
+        "Li Po",
+        "Li Bo"
+      ]
+    },
+    {
+      "id": "lit-poet-319",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 2,
+      "tags": [
+        "persia",
+        "translations",
+        "quatrains"
+      ],
+      "text": "Edward FitzGerald's English version of this work praises a jug of wine, a loaf of bread, and thou, beside me singing in the wilderness. It also says that the moving finger writes, and having writ, moves on. For 10 points, name this collection of Persian quatrains attributed to the astronomer Omar Khayyam.",
+      "answer": "The Rubaiyat of Omar Khayyam",
+      "accept": [
+        "Rubaiyat",
+        "The Rubaiyat"
+      ]
+    },
+    {
+      "id": "lit-poet-320",
+      "category": "Literature",
+      "subcategory": "Poetry",
+      "difficulty": 2,
+      "tags": [
+        "caribbean",
+        "epic",
+        "nobel prize"
+      ],
+      "text": "This poet's epic Omeros retells Homeric stories through Caribbean fishermen named Achille and Hector, rivals for a woman named Helen. He also wrote the play Dream on Monkey Mountain. For 10 points, name this poet from Saint Lucia who won the 1992 Nobel Prize in Literature.",
+      "answer": "Derek Walcott",
+      "accept": [
+        "Walcott"
+      ]
+    },
+    {
+      "id": "lit-drama-301",
+      "category": "Literature",
+      "subcategory": "Drama",
+      "difficulty": 1,
+      "tags": [
+        "american",
+        "20th century",
+        "chicago"
+      ],
+      "text": "In this play, Karl Lindner offers to buy out a family so they will not move into Clybourne Park. Walter loses much of the family's insurance money when Willy Harris runs off with it, and his sister Beneatha is courted by the Nigerian student Joseph Asagai. For 10 points, name this Lorraine Hansberry play about the Younger family, titled after a line by Langston Hughes.",
+      "answer": "A Raisin in the Sun",
+      "accept": [
+        "Raisin in the Sun"
+      ]
+    },
+    {
+      "id": "lit-drama-302",
+      "category": "Literature",
+      "subcategory": "Drama",
+      "difficulty": 1,
+      "tags": [
+        "american",
+        "20th century",
+        "memory play"
+      ],
+      "text": "In this play, the gentleman caller Jim O'Connor remembers a shy young woman by the nickname Blue Roses and accidentally breaks her glass unicorn. Its narrator, Tom Wingfield, calls it a memory play. For 10 points, name this Tennessee Williams play about Amanda Wingfield and her daughter Laura.",
+      "answer": "The Glass Menagerie",
+      "accept": [
+        "Glass Menagerie"
+      ]
+    },
+    {
+      "id": "lit-drama-303",
+      "category": "Literature",
+      "subcategory": "Drama",
+      "difficulty": 1,
+      "tags": [
+        "american",
+        "salem",
+        "mccarthyism"
+      ],
+      "text": "In this play, the enslaved woman Tituba is among the first accused, and Giles Corey is pressed to death under stones while asking for more weight. Abigail Williams accuses Elizabeth Proctor, and John Proctor refuses to sign a false confession to save his name. For 10 points, name this Arthur Miller play about the Salem witch trials, an allegory of McCarthyism.",
+      "answer": "The Crucible",
+      "accept": [
+        "Crucible"
+      ]
+    },
+    {
+      "id": "lit-drama-304",
+      "category": "Literature",
+      "subcategory": "Drama",
+      "difficulty": 1,
+      "tags": [
+        "british",
+        "comedy",
+        "language"
+      ],
+      "text": "In this play, Colonel Pickering wagers that a phonetics professor cannot pass off a Cockney flower girl from Covent Garden as a duchess. The heroine's father is the dustman Alfred Doolittle, and she finally walks out on her teacher, Henry Higgins. For 10 points, name this George Bernard Shaw play, later adapted into the musical My Fair Lady.",
+      "answer": "Pygmalion",
+      "accept": []
+    },
+    {
+      "id": "lit-drama-305",
+      "category": "Literature",
+      "subcategory": "Drama",
+      "difficulty": 2,
+      "tags": [
+        "british",
+        "elizabethan",
+        "tragedy"
+      ],
+      "text": "This playwright created the scheming Barabas in The Jew of Malta and the conqueror Tamburlaine. His most famous hero sells his soul to Mephistopheles and asks whether Helen of Troy's was the face that launched a thousand ships. He was stabbed to death in a tavern in Deptford in 1593. For 10 points, name this Elizabethan author of Doctor Faustus.",
+      "answer": "Christopher Marlowe",
+      "accept": [
+        "Marlowe"
+      ]
+    },
+    {
+      "id": "lit-drama-306",
+      "category": "Literature",
+      "subcategory": "Drama",
+      "difficulty": 1,
+      "tags": [
+        "shakespeare",
+        "tragedy",
+        "kings"
+      ],
+      "text": "In this play, Edgar disguises himself as the madman Poor Tom, while his half-brother Edmund plots against their father Gloucester, who is later blinded. Its title character rages on a heath during a storm with his Fool. For 10 points, name this Shakespeare tragedy in which a king divides his realm between Goneril and Regan and banishes his honest daughter Cordelia.",
+      "answer": "King Lear",
+      "accept": [
+        "Lear"
+      ]
+    },
+    {
+      "id": "lit-drama-307",
+      "category": "Literature",
+      "subcategory": "Drama",
+      "difficulty": 1,
+      "tags": [
+        "norway",
+        "realism",
+        "19th century"
+      ],
+      "text": "In this play, the bank clerk Krogstad threatens to reveal that the heroine forged her father's signature to get a loan. Doctor Rank and Kristine Linde are friends of the family. It ends with the heroine walking out on her husband Torvald and slamming the door. For 10 points, name this Henrik Ibsen play about Nora Helmer.",
+      "answer": "A Doll's House",
+      "accept": [
+        "Doll's House",
+        "A Dolls House"
+      ]
+    },
+    {
+      "id": "lit-drama-308",
+      "category": "Literature",
+      "subcategory": "Drama",
+      "difficulty": 2,
+      "tags": [
+        "german",
+        "epic theater",
+        "20th century"
+      ],
+      "text": "In one of this playwright's works, a canteen woman loses her children Eilif, Swiss Cheese and Kattrin during the Thirty Years' War. He also wrote The Caucasian Chalk Circle and The Good Person of Szechwan, and used an alienation effect to keep audiences thinking critically. For 10 points, name this German playwright of Mother Courage and Her Children and The Threepenny Opera.",
+      "answer": "Bertolt Brecht",
+      "accept": [
+        "Brecht"
+      ]
+    },
+    {
+      "id": "lit-drama-309",
+      "category": "Literature",
+      "subcategory": "Drama",
+      "difficulty": 3,
+      "tags": [
+        "italian",
+        "20th century",
+        "theater"
+      ],
+      "text": "In one of this author's plays, a man who believes he is a medieval German emperor turns out to have recovered long ago and kept pretending to be mad. In his most famous play, a Father, a Stepdaughter and their family interrupt a rehearsal and demand that their story be staged. For 10 points, name this Italian playwright of Henry the Fourth and Six Characters in Search of an Author.",
+      "answer": "Luigi Pirandello",
+      "accept": [
+        "Pirandello"
+      ]
+    },
+    {
+      "id": "lit-drama-310",
+      "category": "Literature",
+      "subcategory": "Drama",
+      "difficulty": 2,
+      "tags": [
+        "spanish",
+        "20th century",
+        "tragedy"
+      ],
+      "text": "In one of this author's plays, a Bride runs off with Leonardo on her wedding day. Another of his plays ends with the youngest daughter, Adela, hanging herself, and his poem Lament for Ignacio Sánchez Mejías mourns a bullfighter. For 10 points, name this Spanish poet and playwright of Blood Wedding and The House of Bernarda Alba, who was killed early in the Spanish Civil War.",
+      "answer": "Federico García Lorca",
+      "accept": [
+        "Lorca",
+        "Garcia Lorca",
+        "Federico Garcia Lorca"
+      ]
+    },
+    {
+      "id": "lit-drama-311",
+      "category": "Literature",
+      "subcategory": "Drama",
+      "difficulty": 2,
+      "tags": [
+        "nigeria",
+        "africa",
+        "nobel prize"
+      ],
+      "text": "In one of this writer's plays, the British officer Simon Pilkings stops Elesin from completing a ritual suicide, and Elesin's son Olunde dies in his place. In another, the village beauty Sidi chooses the old chief Baroka over the schoolteacher Lakunle. For 10 points, name this author of Death and the King's Horseman and The Lion and the Jewel, the first African to win the Nobel Prize in Literature.",
+      "answer": "Wole Soyinka",
+      "accept": [
+        "Soyinka"
+      ]
+    },
+    {
+      "id": "lit-am-301",
+      "category": "Literature",
+      "subcategory": "American Literature",
+      "difficulty": 1,
+      "tags": [
+        "novels",
+        "world war two",
+        "satire"
+      ],
+      "text": "In this novel, Milo Minderbinder runs a trading syndicate that even bombs its own squadron for profit, and Major Major Major Major will see visitors only when he is out. Its hero is haunted by the death of Snowden. For 10 points, name this Joseph Heller novel about the bombardier Yossarian, whose title rule traps airmen who want to stop flying.",
+      "answer": "Catch-22",
+      "accept": [
+        "Catch 22"
+      ]
+    },
+    {
+      "id": "lit-am-302",
+      "category": "Literature",
+      "subcategory": "American Literature",
+      "difficulty": 2,
+      "tags": [
+        "novels",
+        "women writers",
+        "louisiana"
+      ],
+      "text": "In this novel, Mademoiselle Reisz plays piano for the heroine, who has an affair with Alcée Arobin after Robert Lebrun leaves for Mexico. It begins at a resort on Grand Isle and ends with the heroine swimming out into the Gulf of Mexico. For 10 points, name this Kate Chopin novel about Edna Pontellier.",
+      "answer": "The Awakening",
+      "accept": [
+        "Awakening"
+      ]
+    },
+    {
+      "id": "lit-am-303",
+      "category": "Literature",
+      "subcategory": "American Literature",
+      "difficulty": 2,
+      "tags": [
+        "naturalism",
+        "civil war",
+        "short stories"
+      ],
+      "text": "This author wrote about four men in a lifeboat in The Open Boat and about a doomed Swede in The Blue Hotel. His first novel follows Maggie, a girl of the streets. For 10 points, name this author of The Red Badge of Courage, which follows the young Civil War soldier Henry Fleming.",
+      "answer": "Stephen Crane",
+      "accept": [
+        "Crane"
+      ]
+    },
+    {
+      "id": "lit-am-304",
+      "category": "Literature",
+      "subcategory": "American Literature",
+      "difficulty": 2,
+      "tags": [
+        "southern gothic",
+        "short stories",
+        "georgia"
+      ],
+      "text": "In one of this author's stories, a Bible salesman named Manley Pointer steals a woman's wooden leg. In another, an escaped convict called the Misfit murders a family on a road trip. For 10 points, name this Southern Gothic writer from Georgia, author of Wise Blood and A Good Man Is Hard to Find.",
+      "answer": "Flannery O'Connor",
+      "accept": [
+        "O'Connor"
+      ]
+    },
+    {
+      "id": "lit-am-305",
+      "category": "Literature",
+      "subcategory": "American Literature",
+      "difficulty": 1,
+      "tags": [
+        "short stories",
+        "19th century",
+        "new york"
+      ],
+      "text": "This author wrote under pen names such as Geoffrey Crayon and Diedrich Knickerbocker, and wrote Tales of the Alhambra while living in Spain. In one of his stories, a man sleeps for twenty years in the Catskill Mountains. In another, Brom Bones scares off the schoolteacher Ichabod Crane. For 10 points, name this author of Rip Van Winkle and The Legend of Sleepy Hollow.",
+      "answer": "Washington Irving",
+      "accept": [
+        "Irving"
+      ]
+    },
+    {
+      "id": "lit-am-306",
+      "category": "Literature",
+      "subcategory": "American Literature",
+      "difficulty": 2,
+      "tags": [
+        "novels",
+        "great plains",
+        "immigrants"
+      ],
+      "text": "This author's novel My Ántonia is narrated by Jim Burden, who remembers a Bohemian immigrant girl on the Nebraska prairie. She also wrote O Pioneers! and Death Comes for the Archbishop, set in New Mexico. For 10 points, name this American novelist of the Great Plains.",
+      "answer": "Willa Cather",
+      "accept": [
+        "Cather"
+      ]
+    },
+    {
+      "id": "lit-am-307",
+      "category": "Literature",
+      "subcategory": "American Literature",
+      "difficulty": 1,
+      "tags": [
+        "novels",
+        "coming of age",
+        "new york"
+      ],
+      "text": "In this novel, the narrator fights his roommate Stradlater over Jane Gallagher and is punched by the pimp Maurice. He wonders where the ducks in Central Park go in winter and mourns his dead brother Allie. It ends with his sister Phoebe riding a carousel. For 10 points, name this J. D. Salinger novel narrated by Holden Caulfield.",
+      "answer": "The Catcher in the Rye",
+      "accept": [
+        "Catcher in the Rye"
+      ]
+    },
+    {
+      "id": "lit-am-308",
+      "category": "Literature",
+      "subcategory": "American Literature",
+      "difficulty": 1,
+      "tags": [
+        "novels",
+        "dystopia",
+        "science fiction"
+      ],
+      "text": "In this novel, a robotic Mechanical Hound hunts the hero. Captain Beatty explains the history of the hero's job, and a retired professor named Faber helps him. At the end he joins Granger's band of drifters, each of whom has memorized a book. For 10 points, name this Ray Bradbury novel about Guy Montag, a fireman who burns books.",
+      "answer": "Fahrenheit 451",
+      "accept": []
+    },
+    {
+      "id": "lit-am-309",
+      "category": "Literature",
+      "subcategory": "American Literature",
+      "difficulty": 2,
+      "tags": [
+        "novels",
+        "frontier",
+        "19th century"
+      ],
+      "text": "Mark Twain mocked this author's literary offenses. His characters include the Mohican chief Chingachgook and his son Uncas, who battles the villain Magua. His Leatherstocking Tales follow the frontiersman Natty Bumppo. For 10 points, name this author of The Last of the Mohicans.",
+      "answer": "James Fenimore Cooper",
+      "accept": [
+        "Cooper"
+      ]
+    },
+    {
+      "id": "lit-brit-301",
+      "category": "Literature",
+      "subcategory": "British Literature",
+      "difficulty": 1,
+      "tags": [
+        "old english",
+        "epic",
+        "monsters"
+      ],
+      "text": "In this poem, Unferth taunts the hero about a swimming match with Breca, and later lends him the sword Hrunting. Its first monster, a descendant of Cain, attacks King Hrothgar's mead hall, Heorot. At the end, only Wiglaf stays to help the aging hero fight a dragon. For 10 points, name this Old English epic about a Geat who kills Grendel.",
+      "answer": "Beowulf",
+      "accept": []
+    },
+    {
+      "id": "lit-brit-302",
+      "category": "Literature",
+      "subcategory": "British Literature",
+      "difficulty": 1,
+      "tags": [
+        "irish",
+        "victorian",
+        "aestheticism"
+      ],
+      "text": "This author wrote The Ballad of Reading Gaol after being imprisoned for gross indecency, and wrote a long letter from prison later published as De Profundis. His comedies include Lady Windermere's Fan. In his only novel, the painter Basil Hallward makes a portrait that ages in place of its subject. For 10 points, name this Irish wit who wrote The Picture of Dorian Gray.",
+      "answer": "Oscar Wilde",
+      "accept": [
+        "Wilde"
+      ]
+    },
+    {
+      "id": "lit-brit-303",
+      "category": "Literature",
+      "subcategory": "British Literature",
+      "difficulty": 1,
+      "tags": [
+        "novellas",
+        "colonialism",
+        "africa"
+      ],
+      "text": "Chinua Achebe attacked this novella as racist in his lecture An Image of Africa. It is told aboard a boat on the Thames, where a sailor recalls a journey up the Congo River to find an ivory trader. That trader scrawls Exterminate all the brutes and dies saying, The horror! The horror! For 10 points, name this Joseph Conrad novella about Marlow and Kurtz.",
+      "answer": "Heart of Darkness",
+      "accept": []
+    },
+    {
+      "id": "lit-brit-304",
+      "category": "Literature",
+      "subcategory": "British Literature",
+      "difficulty": 1,
+      "tags": [
+        "novels",
+        "20th century",
+        "allegory"
+      ],
+      "text": "In this novel, a pig's head on a stick seems to speak to Simon. Roger kills Piggy with a boulder at Castle Rock, and Jack's hunters turn savage. A naval officer rescues Ralph at the end. For 10 points, name this William Golding novel about British schoolboys stranded on an island.",
+      "answer": "Lord of the Flies",
+      "accept": []
+    },
+    {
+      "id": "lit-brit-305",
+      "category": "Literature",
+      "subcategory": "British Literature",
+      "difficulty": 1,
+      "tags": [
+        "novels",
+        "dystopia",
+        "20th century"
+      ],
+      "text": "In this novel, Mustapha Mond is one of ten World Controllers, and people calm themselves with the drug soma. Bernard Marx brings John the Savage from a reservation in New Mexico to London. Its society mass-produces identical people with the Bokanovsky Process. For 10 points, name this dystopian novel by Aldous Huxley.",
+      "answer": "Brave New World",
+      "accept": []
+    },
+    {
+      "id": "lit-brit-306",
+      "category": "Literature",
+      "subcategory": "British Literature",
+      "difficulty": 1,
+      "tags": [
+        "novels",
+        "victorian",
+        "dickens"
+      ],
+      "text": "In this novel, the escaped convict Abel Magwitch turns out to be the hero's secret benefactor. Miss Havisham still wears her wedding dress at Satis House and raises Estella to break men's hearts. For 10 points, name this Charles Dickens novel narrated by the orphan Pip.",
+      "answer": "Great Expectations",
+      "accept": []
+    },
+    {
+      "id": "lit-brit-307",
+      "category": "Literature",
+      "subcategory": "British Literature",
+      "difficulty": 1,
+      "tags": [
+        "irish",
+        "modernism",
+        "dublin"
+      ],
+      "text": "This author's story The Dead ends with Gabriel Conroy watching snow fall all over Ireland, and appears in his collection Dubliners. His novel A Portrait of the Artist as a Young Man follows Stephen Dedalus. For 10 points, name this Irish author of Ulysses, which follows Leopold Bloom through Dublin on June 16, 1904.",
+      "answer": "James Joyce",
+      "accept": [
+        "Joyce"
+      ]
+    },
+    {
+      "id": "lit-brit-308",
+      "category": "Literature",
+      "subcategory": "British Literature",
+      "difficulty": 1,
+      "tags": [
+        "novels",
+        "18th century",
+        "castaways"
+      ],
+      "text": "J. M. Coetzee retold this novel in Foe through a castaway named Susan Barton. Its hero escapes slavery in Sallee with the boy Xury and later runs a plantation in Brazil. Shipwrecked near the mouth of the Orinoco River, he rescues a man he names Friday. For 10 points, name this Daniel Defoe novel, partly inspired by the real castaway Alexander Selkirk.",
+      "answer": "Robinson Crusoe",
+      "accept": []
+    },
+    {
+      "id": "lit-world-301",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 2,
+      "tags": [
+        "french",
+        "short stories",
+        "19th century"
+      ],
+      "text": "In one of this author's stories, a prostitute nicknamed Ball of Fat is pressured by her fellow coach passengers to sleep with a Prussian officer. In another, Mathilde Loisel spends ten years paying for a borrowed diamond necklace that turns out to have been fake. For 10 points, name this French short-story writer of The Necklace.",
+      "answer": "Guy de Maupassant",
+      "accept": [
+        "Maupassant"
+      ]
+    },
+    {
+      "id": "lit-world-302",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 1,
+      "tags": [
+        "russian",
+        "novels",
+        "19th century"
+      ],
+      "text": "In this novel, Count Vronsky's horse Frou-Frou breaks her back during a race. Konstantin Levin courts Kitty, and Stiva cheats on his wife Dolly. It opens by saying that happy families are all alike, but every unhappy family is unhappy in its own way. For 10 points, name this Leo Tolstoy novel whose heroine throws herself under a train.",
+      "answer": "Anna Karenina",
+      "accept": []
+    },
+    {
+      "id": "lit-world-303",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 2,
+      "tags": [
+        "german",
+        "novels",
+        "20th century"
+      ],
+      "text": "In one of this author's novels, Harry Haller enters a Magic Theater and meets Hermine and Pablo. In another, a young Brahmin parts from his friend Govinda and learns from the ferryman Vasudeva. For 10 points, name this German author of Steppenwolf, Siddhartha and The Glass Bead Game.",
+      "answer": "Hermann Hesse",
+      "accept": [
+        "Hesse"
+      ]
+    },
+    {
+      "id": "lit-world-304",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 1,
+      "tags": [
+        "german",
+        "world war one",
+        "novels"
+      ],
+      "text": "In this novel, the schoolmaster Kantorek urges his students to enlist. The narrator stabs the French soldier Gérard Duval in a shell hole, and his friend Kat is killed near the end. For 10 points, name this Erich Maria Remarque novel about Paul Bäumer, a German soldier in World War One.",
+      "answer": "All Quiet on the Western Front",
+      "accept": []
+    },
+    {
+      "id": "lit-world-305",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 2,
+      "tags": [
+        "italian",
+        "medieval",
+        "frame stories"
+      ],
+      "text": "In this work, patient Griselda endures cruel tests from her husband, the Marquis of Saluzzo. Its storytellers include Dioneo and Fiammetta, and a king or queen sets a theme for each day. For 10 points, name this Giovanni Boccaccio collection of one hundred tales told by ten young people fleeing the Black Death in Florence.",
+      "answer": "The Decameron",
+      "accept": [
+        "Decameron"
+      ]
+    },
+    {
+      "id": "lit-world-306",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 2,
+      "tags": [
+        "german",
+        "novels",
+        "nobel prize"
+      ],
+      "text": "In one of this author's novellas, Gustav von Aschenbach becomes obsessed with a Polish boy named Tadzio in a plague-stricken city. In one of his novels, Hans Castorp spends seven years at a sanatorium in the Swiss Alps. For 10 points, name this German author of Death in Venice, The Magic Mountain and Buddenbrooks.",
+      "answer": "Thomas Mann",
+      "accept": [
+        "Mann"
+      ]
+    },
+    {
+      "id": "lit-world-307",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 1,
+      "tags": [
+        "french",
+        "novels",
+        "revenge"
+      ],
+      "text": "In this novel, the Abbé Faria educates the hero and tells him of a hidden treasure while both are imprisoned in the Château d'If. Danglars, Fernand Mondego and Villefort had betrayed the hero, who later uses names such as Sinbad the Sailor. For 10 points, name this Alexandre Dumas novel about Edmond Dantès's revenge.",
+      "answer": "The Count of Monte Cristo",
+      "accept": [
+        "Count of Monte Cristo"
+      ]
+    },
+    {
+      "id": "lit-world-308",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 2,
+      "tags": [
+        "russian",
+        "satire",
+        "19th century"
+      ],
+      "text": "In one of this author's stories, a poor clerk named Akaky Akakievich saves for a new overcoat, which is stolen on the first night he wears it. In another, Major Kovalyov's nose leaves his face and parades around Saint Petersburg. His novel Dead Souls follows the swindler Chichikov. For 10 points, name this Russian author of The Inspector General.",
+      "answer": "Nikolai Gogol",
+      "accept": [
+        "Gogol"
+      ]
+    },
+    {
+      "id": "lit-world-309",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 2,
+      "tags": [
+        "russian",
+        "poetry",
+        "19th century"
+      ],
+      "text": "In this author's novel in verse, the title character kills his friend Lensky in a duel after rejecting the love of Tatyana. In another of his poems, the clerk Evgenii imagines he is chased through Saint Petersburg by a statue of Peter the Great. For 10 points, name this Russian poet of Eugene Onegin and The Bronze Horseman, who was himself killed in a duel in 1837.",
+      "answer": "Alexander Pushkin",
+      "accept": [
+        "Pushkin"
+      ]
+    },
+    {
+      "id": "lit-world-310",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 1,
+      "tags": [
+        "french",
+        "children's books",
+        "fables"
+      ],
+      "text": "In this book, the narrator is a pilot stranded in the Sahara Desert. The title character comes from Asteroid B-612, where he cared for a vain rose. A fox teaches him that what is essential is invisible to the eye. For 10 points, name this illustrated tale by Antoine de Saint-Exupéry.",
+      "answer": "The Little Prince",
+      "accept": [
+        "Little Prince",
+        "Le Petit Prince"
+      ]
+    },
+    {
+      "id": "lit-world-311",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 2,
+      "tags": [
+        "south africa",
+        "novels",
+        "apartheid"
+      ],
+      "text": "In this novel, Absalom shoots Arthur Jarvis, a white man who fought for racial justice. The Reverend Theophilus Msimangu helps the main character search Johannesburg for his son and his sister Gertrude. For 10 points, name this Alan Paton novel about the Zulu pastor Stephen Kumalo.",
+      "answer": "Cry, the Beloved Country",
+      "accept": [
+        "Cry the Beloved Country"
+      ]
+    },
+    {
+      "id": "lit-world-312",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 2,
+      "tags": [
+        "argentina",
+        "short stories",
+        "latin america"
+      ],
+      "text": "In one of this author's stories, the spy Yu Tsun murders Stephen Albert, a scholar of the labyrinth novel written by Yu Tsun's ancestor Ts'ui Pên. In another, Pierre Menard tries to write Don Quixote again, word for word. For 10 points, name this Argentine author of Ficciones, The Aleph and The Garden of Forking Paths.",
+      "answer": "Jorge Luis Borges",
+      "accept": [
+        "Borges"
+      ]
+    },
+    {
+      "id": "lit-world-313",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 1,
+      "tags": [
+        "india",
+        "bengal",
+        "nobel prize"
+      ],
+      "text": "W. B. Yeats wrote the introduction to the English version of this author's Gitanjali, or Song Offerings. In his novel The Home and the World, Bimala is torn between her husband Nikhil and the radical Sandip. He wrote the national anthems of both India and Bangladesh. For 10 points, name this Bengali writer who in 1913 became the first non-European to win the Nobel Prize in Literature.",
+      "answer": "Rabindranath Tagore",
+      "accept": [
+        "Tagore"
+      ]
+    },
+    {
+      "id": "lit-world-314",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 2,
+      "tags": [
+        "japan",
+        "novels",
+        "nobel prize"
+      ],
+      "text": "In this author's novel Snow Country, Shimamura visits the geisha Komako at a hot-spring town. He also wrote The Master of Go, about the champion Honinbo Shusai, and The Dancing Girl of Izu. For 10 points, name this author who in 1968 became the first Japanese writer to win the Nobel Prize in Literature.",
+      "answer": "Yasunari Kawabata",
+      "accept": [
+        "Kawabata"
+      ]
+    },
+    {
+      "id": "lit-world-315",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 1,
+      "tags": [
+        "japan",
+        "novels",
+        "contemporary"
+      ],
+      "text": "In this author's novel Norwegian Wood, Toru Watanabe loves the troubled Naoko. In another of his novels, Toru Okada searches for his missing cat and then his missing wife. For 10 points, name this Japanese author of The Wind-Up Bird Chronicle, Kafka on the Shore and 1Q84.",
+      "answer": "Haruki Murakami",
+      "accept": [
+        "Murakami"
+      ]
+    },
+    {
+      "id": "lit-world-316",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 1,
+      "tags": [
+        "canada",
+        "dystopia",
+        "novels"
+      ],
+      "text": "In this novel, the narrator secretly plays Scrabble with the Commander, whose wife Serena Joy arranges for her to meet Nick. Her friend Moira escapes the Red Center but ends up at a club called Jezebel's. An epilogue presents the story as a historical record discussed by Professor Pieixoto. For 10 points, name this Margaret Atwood novel narrated by Offred in the Republic of Gilead.",
+      "answer": "The Handmaid's Tale",
+      "accept": [
+        "Handmaid's Tale",
+        "The Handmaids Tale"
+      ]
+    },
+    {
+      "id": "lit-world-317",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 2,
+      "tags": [
+        "india",
+        "novels",
+        "magical realism"
+      ],
+      "text": "In this novel, the nurse Mary Pereira swaps two babies, so that Saleem Sinai grows up rich while his rival Shiva grows up poor. Every child born in the first hour of India's independence has a magical gift. For 10 points, name this Booker Prize-winning novel by Salman Rushdie.",
+      "answer": "Midnight's Children",
+      "accept": [
+        "Midnights Children"
+      ]
+    },
+    {
+      "id": "lit-world-318",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 1,
+      "tags": [
+        "china",
+        "novels",
+        "buddhism"
+      ],
+      "text": "In this novel, the bodhisattva Guanyin helps the monk Xuanzang gather disciples, including Pigsy and Sandy, for a journey to India to bring back Buddhist scriptures. Its most famous character crosses his name out of the Book of Life and Death and is trapped under a mountain by the Buddha. For 10 points, name this Chinese novel starring the stone-born trickster Sun Wukong.",
+      "answer": "Journey to the West",
+      "accept": [
+        "Monkey",
+        "Xiyouji"
+      ]
+    },
+    {
+      "id": "lit-world-319",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 2,
+      "tags": [
+        "chile",
+        "novels",
+        "magical realism"
+      ],
+      "text": "In this novel, the green-haired Rosa the Beautiful dies from poisoned brandy meant for her father. Her sister Clara can move objects with her mind and marries Esteban Trueba, owner of the estate Tres Marías. Their granddaughter Alba is tortured after a military coup. For 10 points, name this Isabel Allende novel about the Trueba family.",
+      "answer": "The House of the Spirits",
+      "accept": [
+        "House of the Spirits"
+      ]
+    },
+    {
+      "id": "lit-world-320",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 2,
+      "tags": [
+        "japan",
+        "novels",
+        "20th century"
+      ],
+      "text": "In one of this author's novels, the stuttering acolyte Mizoguchi burns down the Temple of the Golden Pavilion. He also wrote Confessions of a Mask, and his four-novel cycle The Sea of Fertility follows Shigekuni Honda. For 10 points, name this Japanese author who killed himself by ritual suicide in 1970 after a failed coup attempt.",
+      "answer": "Yukio Mishima",
+      "accept": [
+        "Mishima"
+      ]
+    },
+    {
+      "id": "lit-world-321",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 2,
+      "tags": [
+        "egypt",
+        "arabic",
+        "nobel prize"
+      ],
+      "text": "In this author's novel The Thief and the Dogs, Said Mahran seeks revenge after getting out of prison. His Cairo Trilogy, made up of Palace Walk, Palace of Desire and Sugar Street, follows the family of Ahmad Abd al-Jawad. For 10 points, name this Egyptian writer who in 1988 became the first Arab to win the Nobel Prize in Literature.",
+      "answer": "Naguib Mahfouz",
+      "accept": [
+        "Mahfouz"
+      ]
+    },
+    {
+      "id": "lit-world-322",
+      "category": "Literature",
+      "subcategory": "World Literature",
+      "difficulty": 3,
+      "tags": [
+        "japan",
+        "short stories",
+        "20th century"
+      ],
+      "text": "In one of this author's stories, the sinner Kandata climbs out of hell on a spider's thread but falls when he tries to keep others off it. In another, a woodcutter, a bandit named Tajomaru, and a dead samurai speaking through a medium give conflicting accounts of a killing. For 10 points, name this Japanese author of In a Grove and Rashomon, namesake of Japan's top literary prize.",
+      "answer": "Ryūnosuke Akutagawa",
+      "accept": [
+        "Akutagawa",
+        "Ryunosuke Akutagawa"
+      ]
+    }
+  ]
+}

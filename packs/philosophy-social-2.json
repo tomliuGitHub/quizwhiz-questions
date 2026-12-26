@@ -1,0 +1,637 @@
+{
+  "id": "philosophy-social-2",
+  "version": 1,
+  "title": "Philosophy & Social Science",
+  "questions": [
+    {
+      "id": "phil-phil-301",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 2,
+      "tags": [
+        "scottish",
+        "empiricism",
+        "enlightenment"
+      ],
+      "text": "In this philosopher's Dialogues Concerning Natural Religion, the skeptic Philo argues with Cleanthes and Demea about whether the world shows signs of design. His essay Of Miracles argues that testimony can almost never justify believing in a miracle. Kant said this man woke him from his dogmatic slumber. For 10 points, name this Scottish empiricist who wrote A Treatise of Human Nature and questioned our idea of cause and effect.",
+      "answer": "David Hume",
+      "accept": [
+        "Hume"
+      ]
+    },
+    {
+      "id": "phil-phil-302",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 2,
+      "tags": [
+        "american",
+        "movements"
+      ],
+      "text": "Charles Sanders Peirce launched this movement with the essay How to Make Our Ideas Clear. William James subtitled a book about it A New Name for Some Old Ways of Thinking, and John Dewey and Richard Rorty later carried it forward. For 10 points, name this American school of philosophy that judges ideas by their practical consequences.",
+      "answer": "Pragmatism",
+      "accept": []
+    },
+    {
+      "id": "phil-phil-303",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 1,
+      "tags": [
+        "french",
+        "enlightenment",
+        "politics"
+      ],
+      "text": "This thinker's Discourse on Inequality blamed private property for human misery, and his novel Emile describes the ideal education of a boy. His Confessions helped invent modern autobiography. For 10 points, name this Geneva-born author of The Social Contract, which opens, Man is born free, and everywhere he is in chains.",
+      "answer": "Jean-Jacques Rousseau",
+      "accept": [
+        "Rousseau"
+      ]
+    },
+    {
+      "id": "phil-phil-304",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 1,
+      "tags": [
+        "greek",
+        "roman",
+        "ethics"
+      ],
+      "text": "This school was founded by Zeno of Citium, who taught at the Painted Porch in Athens. Its later followers included the freed slave Epictetus, whose teachings Arrian recorded, and the emperor Marcus Aurelius, author of the Meditations. For 10 points, name this philosophy that teaches calm acceptance of what we cannot control.",
+      "answer": "Stoicism",
+      "accept": [
+        "Stoics",
+        "Stoic philosophy"
+      ]
+    },
+    {
+      "id": "phil-phil-305",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 2,
+      "tags": [
+        "german",
+        "idealism"
+      ],
+      "text": "This philosopher wrote that the owl of Minerva spreads its wings only with the falling of dusk, in his Elements of the Philosophy of Right. His Phenomenology of Spirit includes a famous struggle between master and slave, and he described history as the unfolding of Geist, or spirit. For 10 points, name this German idealist whose dialectical method deeply influenced Karl Marx.",
+      "answer": "Georg Wilhelm Friedrich Hegel",
+      "accept": [
+        "Hegel",
+        "G. W. F. Hegel"
+      ]
+    },
+    {
+      "id": "phil-phil-306",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 2,
+      "tags": [
+        "british",
+        "logic",
+        "20th century"
+      ],
+      "text": "This philosopher's essay On Denoting analyzed the sentence, The present King of France is bald. He imagined a teapot orbiting the Sun between Earth and Mars to argue about the burden of proof, and wrote Why I Am Not a Christian. With Alfred North Whitehead, he wrote Principia Mathematica. For 10 points, name this British philosopher whose paradox concerns the set of all sets that do not contain themselves.",
+      "answer": "Bertrand Russell",
+      "accept": [
+        "Russell"
+      ]
+    },
+    {
+      "id": "phil-phil-307",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 2,
+      "tags": [
+        "austrian",
+        "language",
+        "20th century"
+      ],
+      "text": "This philosopher's later book Philosophical Investigations opens by quoting Augustine's Confessions and discusses language games and a beetle in a box. His earlier Tractatus Logico-Philosophicus ends, Whereof one cannot speak, thereof one must be silent. For 10 points, name this Austrian-born philosopher who taught at Cambridge.",
+      "answer": "Ludwig Wittgenstein",
+      "accept": [
+        "Wittgenstein"
+      ]
+    },
+    {
+      "id": "phil-phil-308",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 1,
+      "tags": [
+        "ethics",
+        "british"
+      ],
+      "text": "Henry Sidgwick defended this theory in The Methods of Ethics, and Peter Singer is a leading modern supporter. Jeremy Bentham founded it and proposed a felicific calculus for measuring pleasure and pain. For 10 points, name this ethical theory, defended by John Stuart Mill, that judges actions by whether they produce the greatest happiness for the greatest number.",
+      "answer": "Utilitarianism",
+      "accept": []
+    },
+    {
+      "id": "phil-phil-309",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 1,
+      "tags": [
+        "greek",
+        "ancient"
+      ],
+      "text": "This philosopher traveled to Syracuse to advise the tyrant Dionysius the Younger, as described in his Seventh Letter. He told the story of Atlantis in the Timaeus and the Critias. His Symposium includes Aristophanes's speech about humans who were split in half. For 10 points, name this founder of the Academy, the author of The Republic.",
+      "answer": "Plato",
+      "accept": []
+    },
+    {
+      "id": "phil-phil-310",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 2,
+      "tags": [
+        "french",
+        "20th century",
+        "power"
+      ],
+      "text": "This thinker opened The Order of Things with an analysis of Velázquez's Las Meninas. He described a Great Confinement of the mad in Madness and Civilization, and used Jeremy Bentham's Panopticon as a model of modern power in Discipline and Punish. For 10 points, name this French thinker who also wrote The History of Sexuality.",
+      "answer": "Michel Foucault",
+      "accept": [
+        "Foucault"
+      ]
+    },
+    {
+      "id": "phil-phil-311",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 1,
+      "tags": [
+        "italian",
+        "renaissance",
+        "politics"
+      ],
+      "text": "This book praises Cesare Borgia and is dedicated to Lorenzo de' Medici. It advises a ruler to be both a fox, to recognize traps, and a lion, to frighten off wolves, and says it is safer to be feared than loved. For 10 points, name this political treatise by Niccolò Machiavelli.",
+      "answer": "The Prince",
+      "accept": [
+        "Il Principe",
+        "Prince"
+      ]
+    },
+    {
+      "id": "phil-phil-312",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 2,
+      "tags": [
+        "irish",
+        "idealism",
+        "18th century"
+      ],
+      "text": "This philosopher's Three Dialogues Between Hylas and Philonous argue that material things exist only as ideas in minds. His book The Analyst mocked Newton's calculus for relying on ghosts of departed quantities. He summed up his view as esse est percipi, to be is to be perceived. For 10 points, name this Irish bishop, for whom a city in California is named.",
+      "answer": "George Berkeley",
+      "accept": [
+        "Berkeley",
+        "Bishop Berkeley"
+      ]
+    },
+    {
+      "id": "phil-phil-313",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 1,
+      "tags": [
+        "french",
+        "existentialism",
+        "20th century"
+      ],
+      "text": "In one of this author's plays, Garcin, Inès and Estelle discover that hell is other people. His novel Nausea follows Antoine Roquentin, and his lecture Existentialism Is a Humanism says that existence precedes essence. He turned down the 1964 Nobel Prize. For 10 points, name this French author of No Exit and Being and Nothingness.",
+      "answer": "Jean-Paul Sartre",
+      "accept": [
+        "Sartre"
+      ]
+    },
+    {
+      "id": "phil-phil-314",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 2,
+      "tags": [
+        "german",
+        "pessimism",
+        "19th century"
+      ],
+      "text": "This philosopher's doctoral thesis was On the Fourfold Root of the Principle of Sufficient Reason. He admired the Upanishads, and he scheduled his lectures at the same hour as Hegel's, but few students came. His main work says the world is driven by a blind, endless striving. For 10 points, name this pessimistic German author of The World as Will and Representation.",
+      "answer": "Arthur Schopenhauer",
+      "accept": [
+        "Schopenhauer"
+      ]
+    },
+    {
+      "id": "phil-phil-315",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 2,
+      "tags": [
+        "german",
+        "phenomenology",
+        "20th century"
+      ],
+      "text": "This philosopher's essay The Origin of the Work of Art discusses Van Gogh's painting of a pair of shoes. As rector of the University of Freiburg he joined the Nazi Party, and his private Black Notebooks later caused controversy. His main work centers on the term Dasein. For 10 points, name this German author of Being and Time.",
+      "answer": "Martin Heidegger",
+      "accept": [
+        "Heidegger"
+      ]
+    },
+    {
+      "id": "phil-phil-316",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 1,
+      "tags": [
+        "medieval",
+        "christianity",
+        "scholasticism"
+      ],
+      "text": "This thinker called Aristotle simply the Philosopher and Averroes the Commentator, and he studied under Albertus Magnus. He wrote the Summa Contra Gentiles, and his longer Summa offers Five Ways to prove that God exists. For 10 points, name this Dominican friar and scholastic philosopher, author of the Summa Theologica.",
+      "answer": "Thomas Aquinas",
+      "accept": [
+        "Aquinas",
+        "Saint Thomas Aquinas"
+      ]
+    },
+    {
+      "id": "phil-phil-317",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 1,
+      "tags": [
+        "french",
+        "feminism",
+        "existentialism"
+      ],
+      "text": "This author wrote The Ethics of Ambiguity and won the Prix Goncourt for The Mandarins. Her Memoirs of a Dutiful Daughter describe her youth, and she was Jean-Paul Sartre's lifelong partner. For 10 points, name this French author of The Second Sex, who wrote that one is not born, but rather becomes, a woman.",
+      "answer": "Simone de Beauvoir",
+      "accept": [
+        "de Beauvoir",
+        "Beauvoir"
+      ]
+    },
+    {
+      "id": "phil-phil-318",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 2,
+      "tags": [
+        "german",
+        "rationalism",
+        "17th century"
+      ],
+      "text": "This thinker's Monadology describes the world as made of simple substances called monads. His Theodicy argued that we live in the best of all possible worlds, an idea mocked through the tutor Pangloss in Voltaire's Candide. He developed calculus independently of Newton. For 10 points, name this German philosopher and mathematician.",
+      "answer": "Gottfried Wilhelm Leibniz",
+      "accept": [
+        "Leibniz"
+      ]
+    },
+    {
+      "id": "phil-phil-319",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 2,
+      "tags": [
+        "greek",
+        "ancient",
+        "schools"
+      ],
+      "text": "This school's founder is often said to be Antisthenes, a student of Socrates, and Crates of Thebes and his wife Hipparchia followed it. Its most famous member lived in a large jar in Athens and told Alexander the Great to stand out of his sunlight. For 10 points, name this Greek school of Diogenes of Sinope, whose name comes from the Greek word for dog.",
+      "answer": "Cynicism",
+      "accept": [
+        "Cynics"
+      ]
+    },
+    {
+      "id": "phil-phil-320",
+      "category": "Philosophy",
+      "subcategory": "Philosophy",
+      "difficulty": 1,
+      "tags": [
+        "greek",
+        "mathematics",
+        "ancient"
+      ],
+      "text": "This thinker founded a secretive community at Croton in southern Italy whose members refused to eat beans. Legend says his follower Hippasus was drowned for revealing that the square root of two is irrational. For 10 points, name this Greek philosopher and mathematician, for whom a theorem about right triangles is named.",
+      "answer": "Pythagoras",
+      "accept": []
+    },
+    {
+      "id": "soc-anth-301",
+      "category": "Social Science",
+      "subcategory": "Anthropology & Sociology",
+      "difficulty": 1,
+      "tags": [
+        "anthropology",
+        "pacific",
+        "american"
+      ],
+      "text": "This anthropologist compared the Arapesh, the Mundugumor and the Tchambuli in Sex and Temperament in Three Primitive Societies. Derek Freeman attacked her most famous book after her death, and she recorded A Rap on Race with James Baldwin. For 10 points, name this American anthropologist, a student of Franz Boas, who wrote Coming of Age in Samoa.",
+      "answer": "Margaret Mead",
+      "accept": [
+        "Mead"
+      ]
+    },
+    {
+      "id": "soc-anth-302",
+      "category": "Social Science",
+      "subcategory": "Anthropology & Sociology",
+      "difficulty": 2,
+      "tags": [
+        "sociology",
+        "french"
+      ],
+      "text": "This sociologist's study Suicide found that Protestants took their own lives more often than Catholics, and he coined the term anomie. He wrote The Division of Labor in Society and The Elementary Forms of Religious Life, and his nephew Marcel Mauss wrote The Gift. For 10 points, name this French founder of sociology.",
+      "answer": "Émile Durkheim",
+      "accept": [
+        "Durkheim",
+        "Emile Durkheim"
+      ]
+    },
+    {
+      "id": "soc-anth-303",
+      "category": "Social Science",
+      "subcategory": "Anthropology & Sociology",
+      "difficulty": 2,
+      "tags": [
+        "anthropology",
+        "american",
+        "culture"
+      ],
+      "text": "This anthropologist compared the Zuni of the Pueblo, the Kwakiutl and the people of Dobu in Patterns of Culture. During World War Two she wrote a study of Japan called The Chrysanthemum and the Sword, and with Gene Weltfish she wrote the pamphlet The Races of Mankind. For 10 points, name this American anthropologist, a student of Franz Boas and mentor of Margaret Mead.",
+      "answer": "Ruth Benedict",
+      "accept": [
+        "Benedict"
+      ]
+    },
+    {
+      "id": "soc-anth-304",
+      "category": "Social Science",
+      "subcategory": "Anthropology & Sociology",
+      "difficulty": 2,
+      "tags": [
+        "sociology",
+        "german",
+        "religion"
+      ],
+      "text": "This sociologist's lecture Politics as a Vocation defines the state as holding a monopoly on the legitimate use of force. He argued for verstehen, or interpretive understanding. He linked Calvinism to the rise of capitalism in The Protestant Ethic and the Spirit of Capitalism. For 10 points, name this German sociologist.",
+      "answer": "Max Weber",
+      "accept": [
+        "Weber"
+      ]
+    },
+    {
+      "id": "soc-anth-305",
+      "category": "Social Science",
+      "subcategory": "Anthropology & Sociology",
+      "difficulty": 2,
+      "tags": [
+        "anthropology",
+        "pacific",
+        "fieldwork"
+      ],
+      "text": "This anthropologist was stranded in the Trobriand Islands during World War One and pioneered long-term fieldwork there. He described the Kula ring, an exchange of shell necklaces and armbands, in Argonauts of the Western Pacific, and also wrote Magic, Science and Religion. For 10 points, name this Polish-born anthropologist, a founder of functionalism.",
+      "answer": "Bronisław Malinowski",
+      "accept": [
+        "Malinowski",
+        "Bronislaw Malinowski"
+      ]
+    },
+    {
+      "id": "soc-anth-306",
+      "category": "Social Science",
+      "subcategory": "Anthropology & Sociology",
+      "difficulty": 3,
+      "tags": [
+        "anthropology",
+        "french",
+        "structuralism"
+      ],
+      "text": "This anthropologist's four-volume Mythologiques begins with The Raw and the Cooked, which starts from a myth of the Bororo people. His memoir Tristes Tropiques describes fieldwork in Brazil, and he also wrote The Savage Mind. For 10 points, name this French founder of structuralist anthropology.",
+      "answer": "Claude Lévi-Strauss",
+      "accept": [
+        "Levi-Strauss",
+        "Claude Levi-Strauss",
+        "Lévi-Strauss"
+      ]
+    },
+    {
+      "id": "soc-anth-307",
+      "category": "Social Science",
+      "subcategory": "Anthropology & Sociology",
+      "difficulty": 2,
+      "tags": [
+        "anthropology",
+        "american",
+        "native americans"
+      ],
+      "text": "This anthropologist began his career studying the Inuit of Baffin Island and later worked among the Kwakiutl of British Columbia. His paper On Alternating Sounds examined how listeners mishear unfamiliar languages. At Columbia University he trained Margaret Mead and Ruth Benedict. For 10 points, name this German-American scholar called the father of American anthropology.",
+      "answer": "Franz Boas",
+      "accept": [
+        "Boas"
+      ]
+    },
+    {
+      "id": "soc-anth-308",
+      "category": "Social Science",
+      "subcategory": "Anthropology & Sociology",
+      "difficulty": 1,
+      "tags": [
+        "primatology",
+        "africa",
+        "british"
+      ],
+      "text": "This scientist saw a chimpanzee she named David Greybeard use a grass stem to fish for termites, showing that apes make tools. Louis Leakey sent her to Gombe Stream in Tanzania, where she later recorded a four-year war between two chimpanzee groups. For 10 points, name this British primatologist.",
+      "answer": "Jane Goodall",
+      "accept": [
+        "Goodall"
+      ]
+    },
+    {
+      "id": "soc-psych-301",
+      "category": "Social Science",
+      "subcategory": "Psychology",
+      "difficulty": 2,
+      "tags": [
+        "linguistics",
+        "cognitive science",
+        "american"
+      ],
+      "text": "This scholar attacked B. F. Skinner's book Verbal Behavior in a famous 1959 review. He wrote the sentence Colorless green ideas sleep furiously to show that grammar is separate from meaning, and with Edward Herman he wrote Manufacturing Consent. For 10 points, name this MIT linguist who proposed a universal grammar in Syntactic Structures.",
+      "answer": "Noam Chomsky",
+      "accept": [
+        "Chomsky"
+      ]
+    },
+    {
+      "id": "soc-psych-302",
+      "category": "Social Science",
+      "subcategory": "Psychology",
+      "difficulty": 2,
+      "tags": [
+        "austrian",
+        "personality"
+      ],
+      "text": "This psychologist broke with Sigmund Freud in 1911 and founded a school called individual psychology. He studied how birth order shapes personality and wrote Understanding Human Nature. For 10 points, name this Austrian psychologist best known for the idea of the inferiority complex.",
+      "answer": "Alfred Adler",
+      "accept": [
+        "Adler"
+      ]
+    },
+    {
+      "id": "soc-psych-303",
+      "category": "Social Science",
+      "subcategory": "Psychology",
+      "difficulty": 2,
+      "tags": [
+        "development",
+        "identity"
+      ],
+      "text": "This psychologist wrote psychological biographies called Young Man Luther and Gandhi's Truth. In Childhood and Society, he described eight stages of life, each built around a conflict such as trust versus mistrust. For 10 points, name this psychologist who coined the phrase identity crisis.",
+      "answer": "Erik Erikson",
+      "accept": [
+        "Erikson"
+      ]
+    },
+    {
+      "id": "soc-psych-304",
+      "category": "Social Science",
+      "subcategory": "Psychology",
+      "difficulty": 2,
+      "tags": [
+        "social learning",
+        "experiments"
+      ],
+      "text": "This psychologist developed social learning theory and the idea of self-efficacy. In his best-known experiment, children who watched an adult hit an inflatable clown were more likely to hit it themselves. For 10 points, name this Canadian-American psychologist of the Bobo doll experiment.",
+      "answer": "Albert Bandura",
+      "accept": [
+        "Bandura"
+      ]
+    },
+    {
+      "id": "soc-psych-305",
+      "category": "Social Science",
+      "subcategory": "Psychology",
+      "difficulty": 2,
+      "tags": [
+        "schools",
+        "conditioning"
+      ],
+      "text": "John B. Watson launched this school with a 1913 manifesto, and he and Rosalie Rayner conditioned a baby called Little Albert to fear a white rat. Edward Tolman's studies of rats in mazes challenged its strictest form. For 10 points, name this school of psychology, championed by B. F. Skinner, that studies only observable behavior.",
+      "answer": "Behaviorism",
+      "accept": []
+    },
+    {
+      "id": "soc-psych-306",
+      "category": "Social Science",
+      "subcategory": "Psychology",
+      "difficulty": 1,
+      "tags": [
+        "social psychology",
+        "experiments"
+      ],
+      "text": "Muzafer Sherif studied this behavior using a still dot of light that seems to move in a dark room. In Solomon Asch's experiments at Swarthmore College, people gave obviously wrong answers about the lengths of lines after actors in the room did. For 10 points, name this tendency to change one's behavior or beliefs to match a group.",
+      "answer": "Conformity",
+      "accept": [
+        "conforming",
+        "peer pressure"
+      ]
+    },
+    {
+      "id": "soc-econ-301",
+      "category": "Social Science",
+      "subcategory": "Economics",
+      "difficulty": 2,
+      "tags": [
+        "microeconomics",
+        "markets"
+      ],
+      "text": "Giffen goods and Veblen goods break the usual law of this concept. The Slutsky equation splits a price change's effect on it into an income effect and a substitution effect. For 10 points, name this amount of a good that buyers want at each price, whose curve slopes downward and crosses the supply curve at equilibrium.",
+      "answer": "Demand",
+      "accept": [
+        "quantity demanded",
+        "demand curve"
+      ]
+    },
+    {
+      "id": "soc-econ-302",
+      "category": "Social Science",
+      "subcategory": "Economics",
+      "difficulty": 2,
+      "tags": [
+        "macroeconomics",
+        "labor"
+      ],
+      "text": "Okun's law links this quantity to lost output, and the Phillips curve shows a trade-off between it and inflation. Its natural rate is sometimes called the NAIRU. For 10 points, name this measure of the share of the labor force that is looking for work but has no job.",
+      "answer": "Unemployment",
+      "accept": [
+        "unemployment rate",
+        "jobless rate"
+      ]
+    },
+    {
+      "id": "soc-econ-303",
+      "category": "Social Science",
+      "subcategory": "Economics",
+      "difficulty": 2,
+      "tags": [
+        "economists",
+        "trade",
+        "british"
+      ],
+      "text": "This economist used the example of England trading cloth for Portuguese wine to explain comparative advantage. He opposed the Corn Laws and developed a law of rent in On the Principles of Political Economy and Taxation. For 10 points, name this British economist who made a fortune as a stockbroker before turning to economics.",
+      "answer": "David Ricardo",
+      "accept": [
+        "Ricardo"
+      ]
+    },
+    {
+      "id": "soc-econ-304",
+      "category": "Social Science",
+      "subcategory": "Economics",
+      "difficulty": 2,
+      "tags": [
+        "macroeconomics",
+        "money"
+      ],
+      "text": "The Taylor rule suggests how central banks should set these. The Fisher equation says the nominal one roughly equals the real one plus inflation, and the zero lower bound limits how far they can be cut. For 10 points, name these prices of borrowing money, which the Federal Reserve raises to fight inflation.",
+      "answer": "Interest rates",
+      "accept": [
+        "interest rate",
+        "interest"
+      ]
+    },
+    {
+      "id": "soc-econ-305",
+      "category": "Social Science",
+      "subcategory": "Economics",
+      "difficulty": 3,
+      "tags": [
+        "taxes",
+        "american",
+        "policy"
+      ],
+      "text": "Jude Wanniski popularized this idea in The Way the World Works, and it shaped the tax cuts of 1981. Its namesake is said to have first sketched it on a napkin for Dick Cheney and Donald Rumsfeld. For 10 points, name this curve suggesting that tax revenue can fall when tax rates are set too high.",
+      "answer": "Laffer curve",
+      "accept": []
+    },
+    {
+      "id": "soc-econ-306",
+      "category": "Social Science",
+      "subcategory": "Economics",
+      "difficulty": 1,
+      "tags": [
+        "economists",
+        "population",
+        "british"
+      ],
+      "text": "This economist opposed the English Poor Laws and supported the Corn Laws, debating his friend David Ricardo. He argued that population grows geometrically while food supply grows only arithmetically, so famine and disease must hold population in check. For 10 points, name this English author of An Essay on the Principle of Population.",
+      "answer": "Thomas Malthus",
+      "accept": [
+        "Malthus",
+        "Thomas Robert Malthus"
+      ]
+    }
+  ]
+}

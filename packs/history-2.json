@@ -1,0 +1,668 @@
+{
+  "id": "history-2",
+  "version": 1,
+  "title": "History: Tournament Topics",
+  "questions": [
+    {
+      "id": "hist-am-201",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 2,
+      "tags": [
+        "progressive era",
+        "politicians",
+        "speeches"
+      ],
+      "text": "This man resigned as Secretary of State in 1915 because he feared Woodrow Wilson's response to the sinking of the Lusitania would lead to war. He published a newspaper called The Commoner. Near the end of his life he helped prosecute John Scopes, and Clarence Darrow questioned him on the witness stand. For 10 points, name this three-time Democratic nominee for president who warned against crucifying mankind upon a cross of gold.",
+      "answer": "William Jennings Bryan",
+      "accept": [
+        "Bryan"
+      ]
+    },
+    {
+      "id": "hist-am-202",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "founding fathers",
+        "treasury",
+        "federalist papers"
+      ],
+      "text": "This man's Report on Manufactures called for tariffs and subsidies to build up American industry, and his Report on Public Credit proposed that the national government take over the states' war debts. Writing as Publius alongside John Jay and James Madison, he produced most of the Federalist Papers. For 10 points, name this first Secretary of the Treasury, fatally shot by Aaron Burr in a duel at Weehawken, New Jersey.",
+      "answer": "Alexander Hamilton",
+      "accept": [
+        "Hamilton"
+      ]
+    },
+    {
+      "id": "hist-am-203",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "wars",
+        "britain",
+        "star-spangled banner"
+      ],
+      "text": "The British general Isaac Brock and the Shawnee leader Tecumseh both died in this war. After the Battle of Lake Erie, Oliver Hazard Perry reported, We have met the enemy and they are ours. The bombardment of Fort McHenry during it inspired Francis Scott Key to write The Star-Spangled Banner. For 10 points, name this war between the United States and Britain, ended by the Treaty of Ghent.",
+      "answer": "War of 1812",
+      "accept": []
+    },
+    {
+      "id": "hist-am-204",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "presidents",
+        "banking",
+        "native americans"
+      ],
+      "text": "This president fought Nicholas Biddle and vetoed the recharter of the Second Bank of the United States. His supporters blamed a corrupt bargain for his loss of the 1824 election to John Quincy Adams. He signed the Indian Removal Act, which led to the Trail of Tears. For 10 points, name this seventh president, nicknamed Old Hickory, who earlier won the Battle of New Orleans.",
+      "answer": "Andrew Jackson",
+      "accept": [
+        "Jackson"
+      ]
+    },
+    {
+      "id": "hist-am-205",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "presidents",
+        "great depression",
+        "supreme court"
+      ],
+      "text": "This president's 1937 court-packing plan would have let him add up to six justices to the Supreme Court. He spoke to the nation in radio fireside chats, and at his first inauguration he said the only thing we have to fear is fear itself. For 10 points, name this only president elected four times, who fought the Great Depression with the New Deal.",
+      "answer": "Franklin Delano Roosevelt",
+      "accept": [
+        "FDR",
+        "Franklin Roosevelt",
+        "Franklin D. Roosevelt"
+      ]
+    },
+    {
+      "id": "hist-am-206",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "wars",
+        "spain",
+        "imperialism"
+      ],
+      "text": "The Teller Amendment promised that the United States would not annex Cuba after this war. George Dewey destroyed a Spanish fleet at Manila Bay, and Theodore Roosevelt's Rough Riders charged up Kettle Hill during it. It began after the battleship Maine exploded in Havana Harbor. For 10 points, name this 1898 war that gave the United States Puerto Rico, Guam and the Philippines.",
+      "answer": "Spanish-American War",
+      "accept": [
+        "Spanish American War"
+      ]
+    },
+    {
+      "id": "hist-am-207",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 2,
+      "tags": [
+        "civil war",
+        "battles",
+        "emancipation"
+      ],
+      "text": "Before this battle, Union soldiers found a copy of Robert E. Lee's Special Order 191 wrapped around three cigars. Fighting raged through Miller's Cornfield, around the Dunker Church, and along a sunken road later called Bloody Lane. Five days later, Abraham Lincoln issued the preliminary Emancipation Proclamation. For 10 points, name this 1862 battle in Maryland, the bloodiest single day in American history.",
+      "answer": "Battle of Antietam",
+      "accept": [
+        "Antietam",
+        "Battle of Sharpsburg",
+        "Sharpsburg"
+      ]
+    },
+    {
+      "id": "hist-am-208",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "american revolution",
+        "traitors",
+        "generals"
+      ],
+      "text": "This man helped Ethan Allen capture Fort Ticonderoga and led a grueling march through the Maine wilderness to attack Quebec. He was badly wounded at Saratoga. His wife Peggy Shippen helped him plot with the British officer John André. For 10 points, name this American general who tried to hand West Point to the British in 1780, and whose name became another word for traitor.",
+      "answer": "Benedict Arnold",
+      "accept": [
+        "Arnold"
+      ]
+    },
+    {
+      "id": "hist-am-209",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 2,
+      "tags": [
+        "politicians",
+        "compromises",
+        "kentucky"
+      ],
+      "text": "This man's American System combined a protective tariff, a national bank, and federally funded roads and canals. After he backed John Quincy Adams in the 1824 House vote and became Secretary of State, Jacksonians cried corrupt bargain. He helped pass both the Missouri Compromise and the Compromise of 1850. For 10 points, name this Kentucky senator called the Great Compromiser.",
+      "answer": "Henry Clay",
+      "accept": [
+        "Clay"
+      ]
+    },
+    {
+      "id": "hist-am-210",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "presidents",
+        "foreign policy",
+        "florida"
+      ],
+      "text": "This man and Robert Livingston negotiated the Louisiana Purchase in Paris. As president, he acquired Florida from Spain in the Adams-Onís Treaty and signed the Missouri Compromise, during a time called the Era of Good Feelings. For 10 points, name this fifth president, whose 1823 doctrine warned European powers against new colonies in the Americas.",
+      "answer": "James Monroe",
+      "accept": [
+        "Monroe"
+      ]
+    },
+    {
+      "id": "hist-am-211",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "abolition",
+        "kansas",
+        "raids"
+      ],
+      "text": "This man and his sons killed five pro-slavery settlers in the Pottawatomie Massacre during Bleeding Kansas. A group of Northern backers called the Secret Six funded his next plan. Robert E. Lee commanded the Marines who captured him. For 10 points, name this abolitionist hanged in 1859 after his raid on the federal armory at Harpers Ferry, Virginia.",
+      "answer": "John Brown",
+      "accept": [
+        "Brown"
+      ]
+    },
+    {
+      "id": "hist-am-212",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "presidents",
+        "civil rights",
+        "vietnam"
+      ],
+      "text": "After the Gulf of Tonkin incident, this president won broad power from Congress to escalate the Vietnam War. He signed the Civil Rights Act of 1964 and the Voting Rights Act of 1965, and created Medicare as part of his Great Society. For 10 points, name this Texan who became president after John F. Kennedy was assassinated.",
+      "answer": "Lyndon Baines Johnson",
+      "accept": [
+        "LBJ",
+        "Lyndon Johnson",
+        "Lyndon B. Johnson"
+      ]
+    },
+    {
+      "id": "hist-am-213",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "amendments",
+        "temperance",
+        "1920s"
+      ],
+      "text": "Maine passed an early statewide version of this policy in 1851, pushed by Portland mayor Neal Dow. Carrie Nation smashed saloons with a hatchet in support of it, and the Anti-Saloon League made it a national cause. The Volstead Act enforced it, and the Twenty-first Amendment ended it in 1933. For 10 points, name this national ban on alcohol created by the Eighteenth Amendment.",
+      "answer": "Prohibition",
+      "accept": [
+        "the Eighteenth Amendment",
+        "18th Amendment"
+      ]
+    },
+    {
+      "id": "hist-am-214",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 2,
+      "tags": [
+        "gilded age",
+        "industrialists",
+        "labor"
+      ],
+      "text": "This man's essay The Gospel of Wealth argued that the rich should give their fortunes away. His partner Henry Clay Frick called in Pinkerton guards during the 1892 Homestead Strike. In 1901 he sold his company to J. P. Morgan, who used it to form U.S. Steel. For 10 points, name this Scottish-born steel magnate who paid for thousands of public libraries.",
+      "answer": "Andrew Carnegie",
+      "accept": [
+        "Carnegie"
+      ]
+    },
+    {
+      "id": "hist-am-215",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "american revolution",
+        "boston",
+        "colonial era"
+      ],
+      "text": "Paul Revere made a famous engraving of this event, copied from a picture by Henry Pelham. John Adams defended Captain Thomas Preston and his soldiers at their trials afterward. Crispus Attucks was among the five colonists killed in it on King Street. For 10 points, name this March 1770 event in which British soldiers fired into a crowd in Massachusetts.",
+      "answer": "Boston Massacre",
+      "accept": []
+    },
+    {
+      "id": "hist-am-216",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "colonial era",
+        "virginia",
+        "settlements"
+      ],
+      "text": "This settlement nearly collapsed during the Starving Time of 1609 and 1610. John Rolfe grew tobacco here and married Pocahontas, daughter of the chief Powhatan. Nathaniel Bacon's rebels burned it in 1676. For 10 points, name this Virginia colony founded in 1607, the first permanent English settlement in North America.",
+      "answer": "Jamestown",
+      "accept": [
+        "Jamestown Colony",
+        "Jamestown Settlement"
+      ]
+    },
+    {
+      "id": "hist-am-217",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "wars",
+        "mexico",
+        "westward expansion"
+      ],
+      "text": "Nicholas Trist negotiated the treaty that ended this war even after he had been ordered home. Congressman Abraham Lincoln's spot resolutions questioned where its first blood was shed, and the Wilmot Proviso tried to ban slavery from the land it won. Zachary Taylor and Winfield Scott led American armies in it. For 10 points, name this 1846 to 1848 war ended by the Treaty of Guadalupe Hidalgo.",
+      "answer": "Mexican-American War",
+      "accept": [
+        "Mexican War",
+        "Mexican American War"
+      ]
+    },
+    {
+      "id": "hist-am-218",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "civil rights",
+        "religion",
+        "speeches"
+      ],
+      "text": "This man gave a 1964 speech called The Ballot or the Bullet. That year he broke with Elijah Muhammad and the Nation of Islam, then made a pilgrimage to Mecca. He was assassinated at the Audubon Ballroom in New York in 1965. For 10 points, name this Black leader whose autobiography was written with Alex Haley.",
+      "answer": "Malcolm X",
+      "accept": [
+        "Malcolm Little",
+        "El-Hajj Malik El-Shabazz"
+      ]
+    },
+    {
+      "id": "hist-am-219",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 1,
+      "tags": [
+        "presidents",
+        "civil war",
+        "scandals"
+      ],
+      "text": "This president's private secretary Orville Babcock was caught up in the Whiskey Ring scandal. During his first term, Jay Gould and James Fisk tried to corner the gold market, causing Black Friday in 1869. Earlier, he captured Vicksburg and accepted Robert E. Lee's surrender at Appomattox. For 10 points, name this Union general who became the eighteenth president.",
+      "answer": "Ulysses S. Grant",
+      "accept": [
+        "Grant",
+        "Ulysses Grant"
+      ]
+    },
+    {
+      "id": "hist-am-220",
+      "category": "History",
+      "subcategory": "American History",
+      "difficulty": 2,
+      "tags": [
+        "colonial era",
+        "virginia",
+        "rebellions"
+      ],
+      "text": "Governor William Berkeley's refusal to wage war on Native peoples such as the Doeg set off this uprising. Its leader issued a Declaration in the Name of the People. After that leader died of dysentery, John Ingram briefly took over. For 10 points, name this 1676 Virginia revolt in which rebels burned Jamestown.",
+      "answer": "Bacon's Rebellion",
+      "accept": [
+        "Bacons Rebellion"
+      ]
+    },
+    {
+      "id": "hist-world-201",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 2,
+      "tags": [
+        "africa",
+        "empires",
+        "gold"
+      ],
+      "text": "This empire's founder defeated Sumanguru of the Sosso at the Battle of Kirina. One of its rulers handed out so much gold in Cairo on his way to Mecca that the metal lost value there. Its cities included Timbuktu, home of the Sankore mosque. For 10 points, name this West African empire founded by Sundiata Keita and ruled by Mansa Musa.",
+      "answer": "Mali Empire",
+      "accept": [
+        "Mali"
+      ]
+    },
+    {
+      "id": "hist-world-202",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 2,
+      "tags": [
+        "china",
+        "dynasties",
+        "exploration"
+      ],
+      "text": "Mongols captured this dynasty's Emperor Yingzong in the Tumu Crisis. Its Yongle Emperor moved the capital to Beijing, built the Forbidden City, and sent Zheng He's treasure fleets across the Indian Ocean. It was founded by the former peasant Zhu Yuanzhang, the Hongwu Emperor. For 10 points, name this Chinese dynasty that ruled from 1368 to 1644, between the Yuan and the Qing.",
+      "answer": "Ming dynasty",
+      "accept": [
+        "Ming"
+      ]
+    },
+    {
+      "id": "hist-world-203",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 3,
+      "tags": [
+        "south america",
+        "wars",
+        "paraguay"
+      ],
+      "text": "This war began after one country's dictator intervened in Uruguay's struggle between the Blancos and the Colorados. Its key moments included the naval Battle of Riachuelo and the long siege of the fortress of Humaitá. It ended with the death of Francisco Solano López at Cerro Corá in 1870. For 10 points, name this war in which Brazil, Argentina and Uruguay devastated Paraguay.",
+      "answer": "War of the Triple Alliance",
+      "accept": [
+        "Paraguayan War",
+        "Great War (Paraguay)"
+      ]
+    },
+    {
+      "id": "hist-world-204",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 1,
+      "tags": [
+        "india",
+        "empires",
+        "islam"
+      ],
+      "text": "This empire's founder Babur defeated Ibrahim Lodi at the First Battle of Panipat in 1526. Its emperor Akbar built a capital at Fatehpur Sikri and promoted a new faith called Din-i Ilahi. Aurangzeb expanded it to its greatest size. For 10 points, name this Muslim empire in India whose emperor Shah Jahan built the Taj Mahal.",
+      "answer": "Mughal Empire",
+      "accept": [
+        "Mughals",
+        "Mogul Empire",
+        "Moghul Empire"
+      ]
+    },
+    {
+      "id": "hist-world-205",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 2,
+      "tags": [
+        "africa",
+        "countries",
+        "colonialism"
+      ],
+      "text": "Rock-hewn churches were carved at Lalibela in this country under the Zagwe dynasty. Its emperor Menelik II defeated Italy at the Battle of Adwa in 1896. Its last emperor, Haile Selassie, was overthrown in 1974 by a Marxist group called the Derg. For 10 points, name this East African country whose capital is Addis Ababa.",
+      "answer": "Ethiopia",
+      "accept": [
+        "Abyssinia"
+      ]
+    },
+    {
+      "id": "hist-world-206",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 2,
+      "tags": [
+        "middle east",
+        "cities",
+        "islamic golden age"
+      ],
+      "text": "Hulagu Khan's Mongols sacked this city in 1258, and the Tigris was said to run black with the ink of its books. The caliph al-Mansur founded it as a Round City, and scholars at its House of Wisdom translated Greek works into Arabic. For 10 points, name this capital of the Abbasid Caliphate, today the capital of Iraq.",
+      "answer": "Baghdad",
+      "accept": []
+    },
+    {
+      "id": "hist-world-207",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 2,
+      "tags": [
+        "pacific",
+        "new zealand",
+        "colonialism"
+      ],
+      "text": "These people fought one another with European firearms in the Musket Wars of the early 1800s. Their chief Hone Heke cut down the British flagstaff at Kororareka again and again. In 1840, hundreds of their chiefs signed the Treaty of Waitangi with William Hobson. For 10 points, name these Polynesian people of New Zealand.",
+      "answer": "Māori",
+      "accept": [
+        "Maori"
+      ]
+    },
+    {
+      "id": "hist-world-208",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 1,
+      "tags": [
+        "south america",
+        "empires",
+        "conquest"
+      ],
+      "text": "This empire's ruler Pachacuti expanded it rapidly in the fifteenth century. Its people kept records on knotted cords called quipu and built roads across the Andes. Francisco Pizarro captured its emperor Atahualpa at Cajamarca in 1532. For 10 points, name this South American empire whose capital was Cusco.",
+      "answer": "Inca Empire",
+      "accept": [
+        "Incas",
+        "Inca",
+        "Incan Empire",
+        "Tawantinsuyu"
+      ]
+    },
+    {
+      "id": "hist-world-209",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 2,
+      "tags": [
+        "china",
+        "dynasties",
+        "poetry"
+      ],
+      "text": "Wu Zetian, the only woman to rule China as emperor in her own name, briefly interrupted this dynasty. Emperor Xuanzong's devotion to his consort Yang Guifei ended in disaster when An Lushan rebelled. The poets Li Bai and Du Fu wrote during it, and its capital was Chang'an. For 10 points, name this Chinese dynasty that followed the Sui in 618.",
+      "answer": "Tang dynasty",
+      "accept": [
+        "Tang",
+        "T'ang"
+      ]
+    },
+    {
+      "id": "hist-world-210",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 2,
+      "tags": [
+        "india",
+        "empires",
+        "buddhism"
+      ],
+      "text": "The Greek ambassador Megasthenes described this empire's capital, Pataliputra. Its founder rose to power with the help of his adviser Kautilya, who is credited with the Arthashastra. One of its rulers turned to Buddhism after his bloody conquest of Kalinga and carved edicts on rocks and pillars. For 10 points, name this Indian empire founded by Chandragupta and later ruled by Ashoka.",
+      "answer": "Maurya Empire",
+      "accept": [
+        "Mauryan Empire",
+        "Mauryas"
+      ]
+    },
+    {
+      "id": "hist-world-211",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 1,
+      "tags": [
+        "empires",
+        "turkey",
+        "middle east"
+      ],
+      "text": "Sultan Mahmud the Second destroyed this empire's Janissaries in the 1826 Auspicious Incident, and its Tanzimat reforms began in 1839. Suleiman the Magnificent besieged Vienna for it in 1529, and Mehmed the Second conquered Constantinople for it in 1453. For 10 points, name this Turkish empire later mocked as the Sick Man of Europe.",
+      "answer": "Ottoman Empire",
+      "accept": [
+        "Ottomans",
+        "Ottoman Turkey"
+      ]
+    },
+    {
+      "id": "hist-world-212",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 2,
+      "tags": [
+        "china",
+        "dynasties",
+        "silk road"
+      ],
+      "text": "Wang Mang briefly interrupted this dynasty with his own Xin dynasty. Sima Qian wrote the Records of the Grand Historian during it, and the Yellow Turban Rebellion helped bring it down. Its founder Liu Bang defeated his rival Xiang Yu. For 10 points, name this Chinese dynasty that followed the Qin and opened trade along the Silk Road.",
+      "answer": "Han dynasty",
+      "accept": [
+        "Han"
+      ]
+    },
+    {
+      "id": "hist-world-213",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 2,
+      "tags": [
+        "middle east",
+        "islam",
+        "caliphates"
+      ],
+      "text": "This dynasty took power after defeating Marwan the Second at the Battle of the Zab in 750. A year later, its army beat Tang China at the Battle of Talas. Its caliph Harun al-Rashid sent an elephant as a gift to Charlemagne. For 10 points, name this caliphate that replaced the Umayyads and ruled from Baghdad until the Mongols took it in 1258.",
+      "answer": "Abbasid Caliphate",
+      "accept": [
+        "Abbasids",
+        "Abbasid dynasty"
+      ]
+    },
+    {
+      "id": "hist-world-214",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 2,
+      "tags": [
+        "china",
+        "rebellions",
+        "imperialism"
+      ],
+      "text": "The German minister Clemens von Ketteler was killed during this uprising, which led to a siege of the Legation Quarter in Beijing. Empress Dowager Cixi backed it, and an Eight-Nation Alliance crushed it. For 10 points, name this anti-foreign, anti-Christian uprising of 1899 to 1901, led by the Society of Righteous and Harmonious Fists.",
+      "answer": "Boxer Rebellion",
+      "accept": [
+        "Boxer Uprising",
+        "Yihetuan Movement"
+      ]
+    },
+    {
+      "id": "hist-world-215",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 1,
+      "tags": [
+        "india",
+        "independence",
+        "prime ministers"
+      ],
+      "text": "This leader seized Goa from Portugal in 1961 and lost a border war with China in 1962. He was a founder of the Non-Aligned Movement. On the eve of independence in 1947, he gave the Tryst with Destiny speech. For 10 points, name this first prime minister of India, the father of Indira Gandhi.",
+      "answer": "Jawaharlal Nehru",
+      "accept": [
+        "Nehru"
+      ]
+    },
+    {
+      "id": "hist-world-216",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 1,
+      "tags": [
+        "mesoamerica",
+        "empires",
+        "conquest"
+      ],
+      "text": "This empire grew out of a Triple Alliance of three city-states, and it fought ritual Flower Wars to take captives for sacrifice. Its people spoke Nahuatl and built their capital on an island in Lake Texcoco. Hernán Cortés's men fled that capital on La Noche Triste in 1520, but captured it the next year. For 10 points, name this Mesoamerican empire ruled from Tenochtitlan.",
+      "answer": "Aztec Empire",
+      "accept": [
+        "Aztecs",
+        "Mexica",
+        "Aztec"
+      ]
+    },
+    {
+      "id": "hist-world-217",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 2,
+      "tags": [
+        "china",
+        "dynasties",
+        "opium wars"
+      ],
+      "text": "The Kangxi Emperor of this dynasty crushed the Revolt of the Three Feudatories. It lost the Opium Wars to Britain and nearly fell during the Taiping Rebellion. Its last emperor, the child Puyi, gave up the throne after the Xinhai Revolution. For 10 points, name this Manchu dynasty, the last to rule China.",
+      "answer": "Qing dynasty",
+      "accept": [
+        "Qing",
+        "Ch'ing",
+        "Manchu dynasty"
+      ]
+    },
+    {
+      "id": "hist-world-218",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 2,
+      "tags": [
+        "wars",
+        "japan",
+        "russia"
+      ],
+      "text": "During this war, a Russian fleet heading out from the Baltic fired on British fishing boats in the Dogger Bank incident. Admiral Togo destroyed that fleet at the Battle of Tsushima. Port Arthur fell during it, and Theodore Roosevelt won the Nobel Peace Prize for helping end it with the Treaty of Portsmouth. For 10 points, name this 1904 to 1905 war won by Japan.",
+      "answer": "Russo-Japanese War",
+      "accept": [
+        "Russo Japanese War"
+      ]
+    },
+    {
+      "id": "hist-world-219",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 2,
+      "tags": [
+        "africa",
+        "wars",
+        "british empire"
+      ],
+      "text": "Robert Baden-Powell held out during the Siege of Mafeking in this war. Emily Hobhouse exposed the deadly British concentration camps used in it, and Lord Kitchener burned farms to defeat guerrilla fighters. It ended with the Treaty of Vereeniging in 1902. For 10 points, name this war in which Britain defeated the Transvaal and the Orange Free State.",
+      "answer": "Second Boer War",
+      "accept": [
+        "Boer War",
+        "South African War"
+      ]
+    },
+    {
+      "id": "hist-world-220",
+      "category": "History",
+      "subcategory": "World History",
+      "difficulty": 1,
+      "tags": [
+        "india",
+        "prime ministers",
+        "assassinations"
+      ],
+      "text": "This leader's government tested India's first nuclear device, code-named Smiling Buddha, in 1974. She suspended elections and civil liberties during the Emergency from 1975 to 1977. After she ordered Operation Blue Star against Sikh militants in the Golden Temple at Amritsar, two of her Sikh bodyguards assassinated her in 1984. For 10 points, name this prime minister of India, the daughter of Jawaharlal Nehru.",
+      "answer": "Indira Gandhi",
+      "accept": [
+        "Indira"
+      ]
+    }
+  ]
+}
